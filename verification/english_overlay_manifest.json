@@ -1,0 +1,35 @@
+{
+  "purpose": "English presentation overlays; numerical source preserved as described in receipts",
+  "files": [
+    {
+      "path": "notebooks/03_competitive_demand_v31_offline_60m.ipynb",
+      "before_sha256": "ced053ae745681f7f5b935d5e312ed0ae0418da73f668b8a0d6e20efa10b279f",
+      "after_sha256": "ef43fd5f77a611d9bbfdcea29c4600f6d703ff8ba7be1b1b74fb27845407473b"
+    },
+    {
+      "path": "notebooks/03b_us_revenue_bridge_v1.ipynb",
+      "before_sha256": "b75edcdd738d37d3b6570f5c0601a194e9ceb371ca0581e3ad251bfd67065948",
+      "after_sha256": "e649ee31fc4cf97a43f918999a5db9b6d9d9773121fe1ab5229c7aaa09f18d08"
+    },
+    {
+      "path": "notebooks/03g_appkittie_v2_3.ipynb",
+      "before_sha256": "a2dd07fc6923080a731dd870a24d139f4f420833cb424a04a2891d564c2f2e5c",
+      "after_sha256": "a0d90d5249e15db801d0a22d20d57a111e6cf390f12d0e6f680b20c492a48ebf"
+    },
+    {
+      "path": "notebooks/04B_dxcm_feature_evidence_alpha_lab.ipynb",
+      "before_sha256": "53c3409c2b3c9632d0e0f3dc7a61ee3bf3c61d8f5bd28929a486cb0bfef2187f",
+      "after_sha256": "802fd02a23653fe1ee1328d1f6d1eef2e3fbc018f7f15bf7431b55222971fee1"
+    },
+    {
+      "path": "notebooks/05B_dxcm_search_increment_v1.ipynb",
+      "before_sha256": "e44f7d8f154fc46e1fe93feb3fedef296d21c571f43abaefcce75151962c1763",
+      "after_sha256": "2ff8e7a552500e70087ce14e1df4e57dd6bcd3de69bb0c13c4a0859f0d8c6b65"
+    },
+    {
+      "path": "notebooks/05C_dxcm_midpoint_existing_data_vs_v1.ipynb",
+      "before_sha256": "2a93b5545b95ab63fa28eb5652afbff03f9a904c9de13b6d90ec1d6ef6c11572",
+      "after_sha256": "290092fdfe1043daaf6d2397db1eea1b6cc609e73bcbcc050ccc08df0c077296"
+    }
+  ]
+}

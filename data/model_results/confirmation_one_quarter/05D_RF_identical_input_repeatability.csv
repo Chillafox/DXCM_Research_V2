@@ -1,0 +1,3 @@
+target_quarter,variant,maximum_point_or_interval_difference_usd_m,same_training_identity,same_features,independent_fit_caches,scope
+2026Q3,F,0.0,True,True,True,CURRENT_RUNTIME_IDENTICAL_INPUTS_ORIGIN_AND_SEED_ONLY
+2026Q3,F_SEARCH_YOUTUBE_APPLE_AMAZON,0.0,True,True,True,CURRENT_RUNTIME_IDENTICAL_INPUTS_ORIGIN_AND_SEED_ONLY

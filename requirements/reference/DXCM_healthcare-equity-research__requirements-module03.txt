@@ -1,0 +1,9 @@
+requests>=2.31,<3
+pandas>=2.0,<3
+ipykernel>=6.0
+# Optional and unofficial for public Android listing metadata (NOT exact downloads):
+# google-play-scraper>=1.2
+# Official Google Ads REST OAuth (only needed for live authorized access)
+google-auth>=2.30,<3
+google-auth-oauthlib>=1.2,<2
+python-dotenv>=1.0,<2

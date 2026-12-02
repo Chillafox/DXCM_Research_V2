@@ -1,0 +1,2 @@
+# Optional: regenerate the delivered PDF from the local English HTML report.
+weasyprint==70.0

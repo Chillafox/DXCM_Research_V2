@@ -1,0 +1,146 @@
+[
+  {
+    "source_id": "keepa_product",
+    "url": "https://keepa.com/api-docs/product.html",
+    "retrieval_ref": "turn598869478view1",
+    "checked_on": "2026-11-29",
+    "purpose": "Historical product request flags and token charges.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "keepa_product_object",
+    "url": "https://keepa.com/api-docs/product-object.html",
+    "retrieval_ref": "turn598869478view0",
+    "checked_on": "2026-11-29",
+    "purpose": "History arrays, rating versus review counts, change-event and price-definition semantics.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "keepa_finder",
+    "url": "https://keepa.com/api-docs/product-finder.html",
+    "retrieval_ref": "turn598869478view2",
+    "checked_on": "2026-11-29",
+    "purpose": "Provider database paging and source limits.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "keepa_search",
+    "url": "https://keepa.com/api-docs/product-search.html",
+    "retrieval_ref": "turn738296048view1",
+    "checked_on": "2026-11-29",
+    "purpose": "20-result search limitation.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "keepa_tokens",
+    "url": "https://keepa.com/api-docs/plans-tokens.html",
+    "retrieval_ref": "turn876333805view2",
+    "checked_on": "2026-11-29",
+    "purpose": "Subscription and token lifecycle.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "keepa_pricing",
+    "url": "https://keepa.com/api/pricing",
+    "retrieval_ref": "turn738296048view0",
+    "checked_on": "2026-11-29",
+    "purpose": "Current dollar/euro fee NOT verified from renderer.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "keepa_statistics",
+    "url": "https://keepa.com/api-docs/statistics-object.html",
+    "retrieval_ref": "turn738296048view3",
+    "checked_on": "2026-11-29",
+    "purpose": "Interval stock/rank-drop measures.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "amazon_badge",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/144c8912-02b6-442a-bb7c-663f5e27125d",
+    "retrieval_ref": "turn876333805search0",
+    "checked_on": "2026-11-29",
+    "purpose": "Amazon staff describes bought badge as broad recent-customer estimate.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "amazon_sp_access",
+    "url": "https://developer-docs.amazon/sp-api/lang-us/docs/amazon-seller-data-access",
+    "retrieval_ref": "turn876333805search3",
+    "checked_on": "2026-11-29",
+    "purpose": "Authorized seller access.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "amazon_sp_analytics",
+    "url": "https://developer-docs.amazon/sp-api/docs/report-type-values-analytics",
+    "retrieval_ref": "turn876333805search2",
+    "checked_on": "2026-11-29",
+    "purpose": "Seller sales-and-traffic report.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "amazon_creators",
+    "url": "https://affiliate-program.amazon.com/creatorsapi/docs/",
+    "retrieval_ref": "turn592692370search7",
+    "checked_on": "2026-11-29",
+    "purpose": "Affiliate catalog API.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "amazon_pa_deprecation",
+    "url": "https://affiliate-program.amazon.com/creatorsapi/docs/en-us/paapiv5-deprecation",
+    "retrieval_ref": "turn592692370search8",
+    "checked_on": "2026-11-29",
+    "purpose": "PA API5 deprecated successor guidance.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "rainforest_docs",
+    "url": "https://docs.trajectdata.com/rainforestapi/",
+    "retrieval_ref": "turn592692370search0",
+    "checked_on": "2026-11-29",
+    "purpose": "Real-time API and scheduled collections.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "rainforest_updates",
+    "url": "https://docs.trajectdata.com/rainforestapi/product-updates",
+    "retrieval_ref": "turn592692370search2",
+    "checked_on": "2026-11-29",
+    "purpose": "Vendor sales-estimation algorithm.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "rainforest_pricing",
+    "url": "https://trajectdata.com/ecommerce/rainforest-api/",
+    "retrieval_ref": "turn479650961view3",
+    "checked_on": "2026-11-29",
+    "purpose": "Pricing display differs by source/toggle; current quote required.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "dexcom_overpatch",
+    "url": "https://www.dexcom.com/en-us/faqs/where-can-i-insert-my-dexcom-g7-sensor",
+    "retrieval_ref": "turn738296048search1",
+    "checked_on": "2026-11-29",
+    "purpose": "Current included G7/G7 15Day overpatch policy.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "dexcom_g6_overpatch",
+    "url": "https://www.dexcom.com/en-us/faqs/how-to-keep-sensor-on-for-full-10-day-wear",
+    "retrieval_ref": "turn738296048search4",
+    "checked_on": "2026-11-29",
+    "purpose": "Current free G6 overpatch policy.",
+    "source_type": "OFFICIAL_PRIMARY"
+  },
+  {
+    "source_id": "stelo_contents",
+    "url": "https://www.stelo.com/en-us/buy-stelo-one-time-nuvia",
+    "retrieval_ref": "turn738296048search7",
+    "checked_on": "2026-11-29",
+    "purpose": "Current product contents include overpatch.",
+    "source_type": "OFFICIAL_PRIMARY"
+  }
+]

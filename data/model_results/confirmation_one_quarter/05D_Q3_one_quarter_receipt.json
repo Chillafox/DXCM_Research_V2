@@ -1,0 +1,79 @@
+{
+  "status": "COMPLETED",
+  "computed_at_utc": "2026-12-02T19:35:35.516374+00:00",
+  "confirmation_target": "2026Q3",
+  "feature_quarter": "2026Q2",
+  "lead": 1,
+  "forecast_origin": "2026-08-24T16:00:00+00:00",
+  "origin_basis": "ORIGINAL_MAKE_EXAMPLES_FIXED_QUARTERLY_SCHEDULE_VALIDATED_AGAINST_RELEASE_AVAILABILITY",
+  "training_n": 17,
+  "training_first_target": "2022Q2",
+  "training_last_target": "2026Q2",
+  "latest_training_label_available": "2026-07-31T04:00:00+00:00",
+  "target_label_available": "2026-10-30T04:00:00+00:00",
+  "feature_selection_cutoff": "2026Q1",
+  "feature_reselection_performed": false,
+  "target_used_for_fit_seed_or_selection": false,
+  "previously_seen_confirmation_not_blind": true,
+  "q3_prediction_rows": 77,
+  "reused_q2_prediction_rows": 77,
+  "confirmation_fit_calls": 77,
+  "confirmation_cache_hits": 0,
+  "additional_rf_diagnostic_fit_calls": 4,
+  "source_api_calls": 0,
+  "preserved_notebook_sha256": "ebba2d8d7730271c5f07d690f55e8d72093419dd4f9fce0f9e5a3c19e63c8c20",
+  "input_sha256": {
+    "05D_input_quarterly.csv": "9aef45bcb4cfbb9f1e08274d483196fe4c96bdef2024f1ee76f3c5b73ea73413",
+    "05D_input_financial.csv": "10527da7c06adb967f46530bcf5d7dd2eda4f75f1b85decb629972d408242ada",
+    "05D_input_dictionary.csv": "c8b53b3eff1f84b9bc95646f766b5a4461fc27fd6daee06debf7ca57ce829795"
+  },
+  "frozen_plans_sha256": "678b5a6a1743c39e5b0a9b1bd00173c659485abda95e2621f1e3d718b7ef7c03",
+  "script_sha256": "55423538849022596c028e2433dca8fac34f885102a811daa139cc6729bb2071",
+  "runtime_loader_sha256": "e9200c59bd13300a4a95be51a4f82b3e99cc281a28a74dcdbfa997e9340ece31",
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "python_version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "rf_current_runtime_repeatability": [
+    {
+      "target_quarter": "2026Q3",
+      "variant": "F",
+      "maximum_point_or_interval_difference_usd_m": 0.0,
+      "same_training_identity": true,
+      "same_features": true,
+      "independent_fit_caches": true,
+      "scope": "CURRENT_RUNTIME_IDENTICAL_INPUTS_ORIGIN_AND_SEED_ONLY"
+    },
+    {
+      "target_quarter": "2026Q3",
+      "variant": "F_SEARCH_YOUTUBE_APPLE_AMAZON",
+      "maximum_point_or_interval_difference_usd_m": 0.0,
+      "same_training_identity": true,
+      "same_features": true,
+      "independent_fit_caches": true,
+      "scope": "CURRENT_RUNTIME_IDENTICAL_INPUTS_ORIGIN_AND_SEED_ONLY"
+    }
+  ],
+  "rf_parser_sensitivity": {
+    "model_id": "RF",
+    "lead": 3,
+    "variant": "F_YOUTUBE_AMAZON",
+    "target_quarter": "2025Q4",
+    "submitted_point_usd_m": 851.25183213796,
+    "saved_replay_point_usd_m": 849.5817521586366,
+    "current_round_trip_point_usd_m": 849.5817521586366,
+    "current_default_parser_point_usd_m": 849.5817521586366,
+    "parser_change_absolute_point_difference_usd_m": 0.0,
+    "max_training_feature_difference": 4.440892098500626e-16,
+    "max_training_target_difference": 0.0,
+    "max_forecast_feature_difference": 4.440892098500626e-16,
+    "scope": "ONE_PREVIOUSLY_DIFFERING_FIXED_ARM_PARSER_DIAGNOSTIC_NOT_A_GLOBAL_CAUSE_PROOF"
+  },
+  "cross_environment_rf_cause": "NOT_UNIQUELY_ESTABLISHED",
+  "historical_source_point_in_time_established": false,
+  "elapsed_seconds": 17.269436970000015
+}

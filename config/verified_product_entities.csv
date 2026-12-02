@@ -1,0 +1,22 @@
+entity_id,entity_name,entity_type,parent_company_id,role_vs_dxcm,product_category,official_source_url,verification_note,verified_on,verification_basis
+DEXCOM,DexCom,COMPANY,DEXCOM,SUBJECT,CGM_COMPANY,https://www.dexcom.com/en-US,DexCom company and CGM platform,2026-11-16,MANUAL_PRIMARY_SOURCE
+DEXCOM_G7,Dexcom G7,PRODUCT,DEXCOM,SUBJECT,CGM_SENSOR,https://www.dexcom.com/en-us/glucose-sensing,Dexcom G7 CGM product,2026-11-16,MANUAL_PRIMARY_SOURCE
+DEXCOM_G7_15D,Dexcom G7 15 Day,PRODUCT,DEXCOM,SUBJECT,CGM_SENSOR,https://www.dexcom.com/en-us/glucose-sensing,Distinct G7 15 Day variant,2026-11-16,MANUAL_PRIMARY_SOURCE
+DEXCOM_G6,Dexcom G6,PRODUCT,DEXCOM,SUBJECT,CGM_SENSOR,https://www.omnipod.com/current-podders/resources/omnipod-5/faqs/dexcom-g7,Dexcom G6 CGM supported by Omnipod source,2026-11-16,MANUAL_PRIMARY_SOURCE
+DEXCOM_STELO,Stelo,PRODUCT,DEXCOM,SUBJECT_ADJACENT,OTC_CGM,https://www.stelo.com/,DexCom OTC glucose biosensor,2026-11-16,MANUAL_PRIMARY_SOURCE
+ABBOTT,Abbott,COMPANY,ABBOTT,DIRECT_CGM_RIVAL,CGM_COMPANY,https://www.freestyle.abbott/en-us/home.html,Abbott FreeStyle CGM business,2026-11-16,MANUAL_PRIMARY_SOURCE
+ABBOTT_LIBRE_FAMILY,FreeStyle Libre,BRAND_FAMILY,ABBOTT,DIRECT_CGM_RIVAL,CGM_FAMILY,https://www.freestyle.abbott/en-us/home.html,Libre brand family not specific model,2026-11-16,MANUAL_PRIMARY_SOURCE
+ABBOTT_LIBRE_2,FreeStyle Libre 2,PRODUCT,ABBOTT,DIRECT_CGM_RIVAL,CGM_SENSOR,https://www.freestyle.abbott/en-us/transition.html,Libre 2 is distinct sensor generation,2026-11-16,MANUAL_PRIMARY_SOURCE
+ABBOTT_LIBRE_2_PLUS,FreeStyle Libre 2 Plus,PRODUCT,ABBOTT,DIRECT_CGM_RIVAL,CGM_SENSOR,https://www.freestyle.abbott/en-us/transition.html,Libre 2 Plus distinct product variant,2026-11-16,MANUAL_PRIMARY_SOURCE
+ABBOTT_LIBRE_3,FreeStyle Libre 3,PRODUCT,ABBOTT,DIRECT_CGM_RIVAL,CGM_SENSOR,https://www.freestyle.abbott/en-us/support/faq/sensor/whats-new-in-the-freestyle-libre-3-plus-sensor.html,Libre 3 distinct from Libre 3 Plus,2026-11-16,MANUAL_PRIMARY_SOURCE
+ABBOTT_LIBRE_3_PLUS,FreeStyle Libre 3 Plus,PRODUCT,ABBOTT,DIRECT_CGM_RIVAL,CGM_SENSOR,https://www.freestyle.abbott/en-us/support/faq/sensor/whats-new-in-the-freestyle-libre-3-plus-sensor.html,Libre 3 Plus distinct product,2026-11-16,MANUAL_PRIMARY_SOURCE
+MEDTRONIC,Medtronic,COMPANY,MEDTRONIC,DIRECT_CGM_RIVAL,CGM_COMPANY,https://origin.medtronicdiabetes.com/customer-support/sensors-and-transmitters-support/compare-sensors,Medtronic CGM product range,2026-11-16,MANUAL_PRIMARY_SOURCE
+MEDTRONIC_SIMPLERA,Simplera CGM,PRODUCT,MEDTRONIC,DIRECT_CGM_RIVAL,CGM_SENSOR,https://origin.medtronicdiabetes.com/customer-support/sensors-and-transmitters-support/compare-sensors,Simplera CGM distinct from Simplera Sync,2026-11-16,MANUAL_PRIMARY_SOURCE
+MEDTRONIC_SIMPLERA_SYNC,Simplera Sync,PRODUCT,MEDTRONIC,DIRECT_CGM_RIVAL,CGM_SENSOR,https://origin.medtronicdiabetes.com/customer-support/sensors-and-transmitters-support/compare-sensors,Simplera Sync compatible system distinct,2026-11-16,MANUAL_PRIMARY_SOURCE
+MEDTRONIC_GUARDIAN4,Guardian 4,PRODUCT,MEDTRONIC,DIRECT_CGM_RIVAL,CGM_SENSOR,https://origin.medtronicdiabetes.com/customer-support/sensors-and-transmitters-support/compare-sensors,Guardian 4 CGM sensor,2026-11-16,MANUAL_PRIMARY_SOURCE
+SENSEONICS,Senseonics,COMPANY,SENSEONICS,DIRECT_CGM_RIVAL,CGM_COMPANY,https://www.senseonics.com/,Senseonics implantable CGM manufacturer,2026-11-16,MANUAL_PRIMARY_SOURCE
+SENSEONICS_EVERSENSE,Eversense,BRAND_FAMILY,SENSEONICS,DIRECT_CGM_RIVAL,CGM_FAMILY,https://www.senseonics.com/,Eversense family brand,2026-11-16,MANUAL_PRIMARY_SOURCE
+SENSEONICS_EVERSENSE365,Eversense 365,PRODUCT,SENSEONICS,DIRECT_CGM_RIVAL,IMPLANTABLE_CGM,https://www.senseonics.com/investor-relations/news-releases/2026/09-14-2026-120147109,Eversense 365 one year implantable CGM,2026-11-16,MANUAL_PRIMARY_SOURCE
+INSULET,Insulet,COMPANY,INSULET,COMPLEMENT_AID,INSULIN_DELIVERY_COMPANY,https://www.omnipod.com/what-is-omnipod/omnipod-5/sensors/dexcom,Insulet Omnipod product family and Dexcom integration,2026-11-16,MANUAL_PRIMARY_SOURCE
+INSULET_OMNIPOD,Omnipod,BRAND_FAMILY,INSULET,COMPLEMENT_AID,AID_FAMILY,https://www.omnipod.com/what-is-omnipod/omnipod-5/sensors/dexcom,Omnipod insulin delivery family,2026-11-16,MANUAL_PRIMARY_SOURCE
+INSULET_OMNIPOD5,Omnipod 5,PRODUCT,INSULET,COMPLEMENT_AID,AID_SYSTEM,https://www.omnipod.com/current-podders/resources/omnipod-5/faqs/dexcom-g7,Omnipod 5 automated insulin delivery system integrated with Dexcom,2026-11-16,MANUAL_PRIMARY_SOURCE

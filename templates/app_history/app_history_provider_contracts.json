@@ -1,0 +1,70 @@
+{
+  "version": "APP_HISTORY_PREP_1.0",
+  "checked_on": "2026-11-29",
+  "network_execution_enabled": false,
+  "target": {
+    "country": "US",
+    "first_month": "2021-10",
+    "last_month": "2026-09",
+    "months": 60
+  },
+  "registry_hash": "dd19bb0900ed3c69b3bbfc385c30b52d8683d639de6e10cdf52e1fc6363ea8db",
+  "providers": [
+    {
+      "provider": "APPFIGURES",
+      "download_endpoint": "https://api.appfigures.com/v2/reports/estimates",
+      "documented_metric": "download_estimates",
+      "usage_endpoint_verified": false,
+      "device_scope": "UNCONFIRMED_ENDPOINT_SPECIFIC_PROVIDER_CONFIRMATION_REQUIRED",
+      "generic_history_start": "2017-01-01",
+      "individual_app_history_verified": false,
+      "cash_price_usd": null,
+      "credits": {
+        "currency_price_usd": null,
+        "cash_quote_status": "UNKNOWN_ACCOUNT_QUOTE_REQUIRED",
+        "documented_estimate_request_credits": 30,
+        "documented_metadata_request_credits": 2,
+        "conditional_estimate_request_credits": 0,
+        "conditional_metadata_request_credits": 34,
+        "basis": "Single-app bounded requests; confirm account entitlement and metering before execution.",
+        "maus_api_access": "NOT_ESTABLISHED_BY_APPFIGURES_ESTIMATES_ENDPOINT",
+        "documentation_url": "https://help.appfigures.com/en/article/appfigures-api-cli-and-mcp-access-limits-and-public-data-1seiibo/"
+      },
+      "documentation": {
+        "estimates": "https://docs.appfigures.com/reference/estimates/",
+        "products": "https://docs.appfigures.com/reference/products/",
+        "credits": "https://help.appfigures.com/en/article/appfigures-api-cli-and-mcp-access-limits-and-public-data-1seiibo/",
+        "coverage": "https://help.appfigures.com/en/article/how-to-compare-your-downloads-and-revenue-with-estimates-in-competitor-intelligence-ey4pid/"
+      }
+    },
+    {
+      "provider": "SENSOR_TOWER",
+      "joint_download_usage_offering_verified": true,
+      "point_in_time_feed_offering_verified": true,
+      "public_endpoint_schema_verified": false,
+      "exact_app_coverage_verified": false,
+      "cash_price_usd": null,
+      "documentation": "https://sensortower.com/solutions/finance"
+    },
+    {
+      "provider": "SIMILARWEB",
+      "ios_mau_endpoint": "https://api.similarweb.com/v5/apps/apple/active-users",
+      "android_mau_endpoint": "https://api.similarweb.com/v5/apps/Google/active-users",
+      "documented_max_months": 37,
+      "meets_60_month_requirement_alone": false,
+      "documented_credits_per_result": 1,
+      "cash_price_usd": null,
+      "documentation": "https://developers.similarweb.com/reference/apps-active-users-ios"
+    },
+    {
+      "provider": "APPTWEAK",
+      "endpoint": "https://public-api.apptweak.com/api/public/store/apps/metrics/history.json",
+      "date_chunk_policy": "ANNUAL_OR_SHORTER",
+      "credits_per_app_metric": 50,
+      "null_metrics_charged": true,
+      "account_estimates_entitlement_required": true,
+      "cash_price_usd": null,
+      "documentation": "https://developers.apptweak.com/reference/app-metrics-history"
+    }
+  ]
+}

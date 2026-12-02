@@ -1,0 +1,4 @@
+# Optional dependencies for the offline source-data checks.
+-r requirements.txt
+# Original source-project constraint, preserved from requirements/reference/.
+requests>=2.31,<3

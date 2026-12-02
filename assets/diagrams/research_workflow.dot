@@ -1,0 +1,27 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",pad="0.3",nodesep="0.35",ranksep="0.42",fontname="DejaVu Sans",label="From a company question to a testable forecast",labelloc=t,fontsize=22,fontcolor="#17334b"];
+ node [shape=box,style="rounded,filled",fillcolor="#eef4f7",color="#c1d0da",fontname="DejaVu Sans",fontsize=14,fontcolor="#17334b",margin="0.2,0.14"];
+ edge [color="#6e8799",arrowsize=.7,penwidth=1.4];
+ q [label="QUESTION
+Can product signals improve Dexcom revenue estimates?",fillcolor="#17334b",fontcolor="white",color="#17334b"];
+ f [label="FINANCIAL BASE
+Reported revenue, growth and release dates"];
+ d [label="PRODUCT SIGNALS
+Search, YouTube comments, Apple reviews, accessories"];
+ c [label="CLEAN AND ALIGN
+Match products, dates and quarters; keep gaps visible"];
+ x [label="BUILD SMALL FEATURES
+Levels, changes, spread, activity and coverage"];
+ b [label="FINANCIAL REFERENCE
+What can the simpler data predict?"];
+ j [label="JOINT MODELS
+4 algorithms; 16 source sets; RF feature selection"];
+ t [label="COMPARE FAIRLY
+Same historical quarters; then Q2/Q3 confirmation",fillcolor="#e0efed",color="#168a8b"];
+ r [label="V2 RESULT
+Q4 estimate + intervals + useful and failed signals",fillcolor="#168a8b",fontcolor="white",color="#168a8b"];
+ v [label="NEXT RESEARCH
+Financial scenarios, valuation and broader company tests",style="rounded,dashed",fillcolor="white",color="#d18b32"];
+ {rank=same;f;d;} {rank=same;b;j;}
+ q->f; q->d; f->c;d->c;c->x;x->b;x->j;b->t;j->t;t->r;r->v[style=dashed];
+}

@@ -1,0 +1,13 @@
+model_id,lead,source,eligible,retained,retained_features,scope
+RF,1,SEARCH,3,3,search_purchase | search_use | search_competition,FINAL_PRE_Q2_FROZEN_SET
+RF,1,YOUTUBE,9,7,yt_top_log | yt_reply_share | yt_video_log | yt_hhi | yt_iqr_log | yt_monthly_cv | yt_top_ewma05,FINAL_PRE_Q2_FROZEN_SET
+RF,1,APPLE,5,5,app_all_log | app_all_low_rating | app_all_mean_rating | app_reporting_log | app_reporting_low_rating,FINAL_PRE_Q2_FROZEN_SET
+RF,1,AMAZON,7,6,amazon_rating_log_level | amazon_rating_dlog | amazon_review_log_level | amazon_review_dlog | amazon_star_rating | amazon_badge_log_level,FINAL_PRE_Q2_FROZEN_SET
+RF,2,SEARCH,3,3,search_purchase | search_use | search_competition,FINAL_PRE_Q2_FROZEN_SET
+RF,2,YOUTUBE,9,4,yt_top_log | yt_iqr_log | yt_monthly_cv | yt_top_dlog,FINAL_PRE_Q2_FROZEN_SET
+RF,2,APPLE,5,3,app_all_low_rating | app_reporting_log | app_reporting_low_rating,FINAL_PRE_Q2_FROZEN_SET
+RF,2,AMAZON,6,4,amazon_rating_dlog | amazon_review_log_level | amazon_star_rating | amazon_rank_improvement,FINAL_PRE_Q2_FROZEN_SET
+RF,3,SEARCH,3,3,search_purchase | search_use | search_competition,FINAL_PRE_Q2_FROZEN_SET
+RF,3,YOUTUBE,9,6,yt_top_log | yt_reply_share | yt_hhi | yt_persistence | yt_iqr_log | yt_monthly_cv,FINAL_PRE_Q2_FROZEN_SET
+RF,3,APPLE,5,3,app_all_log | app_reporting_log | app_reporting_low_rating,FINAL_PRE_Q2_FROZEN_SET
+RF,3,AMAZON,6,3,amazon_rating_dlog | amazon_review_log_level | amazon_star_rating,FINAL_PRE_Q2_FROZEN_SET

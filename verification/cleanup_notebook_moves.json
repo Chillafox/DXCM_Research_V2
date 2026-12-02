@@ -1,0 +1,355 @@
+{
+  "scope": "Professional notebook organization only",
+  "supporting_workflows": 14,
+  "historical_notebooks": 9,
+  "current_05D_path": "notebooks/05D_dxcm_joint_feature_model.ipynb",
+  "current_05D_sha256": "5cf77dd212ff028b88ca7c0b041190d32feba27c4a8d32740ad25f4df939b0ed",
+  "current_05D_bytes_unchanged": true,
+  "bootstrap_code_cells_compiled": 4,
+  "notebooks_executed": 0,
+  "preserved_guards": [
+    "01_financial_data_qa raw-input and override rules",
+    "03G original-project identity and source-input rules"
+  ],
+  "moves": [
+    {
+      "old_path": "notebooks/01_dxcm_financial_data_preparation.ipynb",
+      "new_path": "notebooks/workflows/01_dxcm_financial_data_preparation.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "b48c98292bce47f47a7f357295fad413d470854390a8c60ac6f4c5eba1363525",
+      "after_sha256": "5313ed2dc0be8062e073ab3f438c8b50358ad644a92c626307ec529552b460cd",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": false
+        },
+        {
+          "cell": 3,
+          "type": "code",
+          "reason": "Root discovery only; ancestor search for existing src/research",
+          "compiled": true
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/01_financial_data_qa.ipynb",
+      "new_path": "notebooks/workflows/01_financial_data_qa.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "a900e5593eaf3fb25bd07817c4b57a38f99a98b673c859e6862628a9b36b0190",
+      "after_sha256": "dd5bb1085e3bd6eb5c1aa21ae382f42dfaeaf10b614504963af63e1f2175029b",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": false
+        },
+        {
+          "cell": 2,
+          "type": "markdown",
+          "reason": "Updated notebook save and launch location"
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/02_business_and_financial_analysis.ipynb",
+      "new_path": "notebooks/workflows/02_business_and_financial_analysis.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "bc28d5b391c46235481bda6ae1f4ea000b9f83a901ace6805aa76fce32d5e398",
+      "after_sha256": "ccd554ec852aac6c33591495b86ba2a45b52ccd0a61024f610bc849a7b00b740",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": false
+        },
+        {
+          "cell": 1,
+          "type": "markdown",
+          "reason": "Updated notebook save and launch location"
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/02b_dxcm_excel_report.ipynb",
+      "new_path": "notebooks/workflows/02b_dxcm_excel_report.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "a8677af5ea25ff2df022dd7a1cfc6fdf462fe4efaed682efb32523a74a10d709",
+      "after_sha256": "6d0273f06193e95a13242b8941f88a32eacd01effceab230efd396b746b6fe7d",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": false
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/03_competitive_demand_v31_offline_60m.ipynb",
+      "new_path": "notebooks/workflows/03_competitive_demand_v31_offline_60m.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "ef43fd5f77a611d9bbfdcea29c4600f6d703ff8ba7be1b1b74fb27845407473b",
+      "after_sha256": "20bd8b32e063299dd58cb73c33df8e6756374991091246bd013037dd6160acd6",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": true
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/03b_us_revenue_bridge_v1.ipynb",
+      "new_path": "notebooks/workflows/03b_us_revenue_bridge_v1.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "e649ee31fc4cf97a43f918999a5db9b6d9d9773121fe1ab5229c7aaa09f18d08",
+      "after_sha256": "26abf057d0537a43d6304ac2c8108c2afe70b541a233be70c171c9ae04719cac",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": true
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/03c_verified_competitive_intelligence.ipynb",
+      "new_path": "notebooks/workflows/03c_verified_competitive_intelligence.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "b906e6dacaa6e775f697fe71491ecf1fe75225506de800b8a4d0e1072878ebbe",
+      "after_sha256": "e539f9721f0c0c78b3aeacb0598b7ded1b2374fafc7dad94df48e2452c1d27bd",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": false
+        },
+        {
+          "cell": 2,
+          "type": "code",
+          "reason": "Root discovery only; ancestor search for existing src/research",
+          "compiled": true
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/03d_comparative_demand_timeseries.ipynb",
+      "new_path": "notebooks/workflows/03d_comparative_demand_timeseries.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "07bbb26fe9b4a55374712eaebbafbf88150b893dc17aebf44bc79502fdc7833a",
+      "after_sha256": "3fcd154933a38a547f6d8d9e31cfbb2255e2cddd2f924c64256f1298986d0c62",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": false
+        },
+        {
+          "cell": 2,
+          "type": "code",
+          "reason": "Root discovery only; ancestor search for existing src/research",
+          "compiled": true
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/03e_crossplatform_evidence.ipynb",
+      "new_path": "notebooks/workflows/03e_crossplatform_evidence.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "2fdef0b573d5cb1b36d619a2521d6e2648061297ac48922b89030593341f7098",
+      "after_sha256": "61cab989e587b86fcd472df0fd76de0db64b6439e53cf5ce5a95ba20f44f0475",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": false
+        },
+        {
+          "cell": 2,
+          "type": "code",
+          "reason": "Root discovery only; ancestor search for existing src/research",
+          "compiled": true
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/03e_review_apple_evidence.ipynb",
+      "new_path": "notebooks/workflows/03e_review_apple_evidence.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "3d0836d1afdb9fb41db0415bf47f6418c14e4a08ae5a83091fbbba5f3402ec04",
+      "after_sha256": "92967ab195c1962d168f5862ae8853e2e3e6560620d8e81c7e3c4bf334460c51",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": false
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/03e_verified_app_registry.ipynb",
+      "new_path": "notebooks/workflows/03e_verified_app_registry.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "1d76ba4d03b99fb9ba2f253bb997be1e84c8ed07b07f91569eb4be8b2baa949a",
+      "after_sha256": "1feee50bcf192f492d4510228a035db35d7c5bbb17414d46561cf3b760f8c556",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": false
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/03f_youtube_full_scope_v4.ipynb",
+      "new_path": "notebooks/workflows/03f_youtube_full_scope_v4.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "aa1ce5d8244355f80dd5d793f82ce71233c86494f600dca0216fd2392f9a8a8d",
+      "after_sha256": "62cb5a0d36d90282048a3ae6f594a87ea320acd994457d6bf1e765c486af19b0",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": false
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/03g_appkittie_v2_3.ipynb",
+      "new_path": "notebooks/workflows/03g_appkittie_v2_3.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "a0d90d5249e15db801d0a22d20d57a111e6cf390f12d0e6f680b20c492a48ebf",
+      "after_sha256": "1f4a5f0ac08d7275b2c705b4de041f35b43ae47917dc8b34ab8bcba85d53c554",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": true
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/04_dxcm_joint_feature_pipeline_v3_1_full_scope.ipynb",
+      "new_path": "notebooks/workflows/04_dxcm_joint_feature_pipeline_v3_1_full_scope.ipynb",
+      "classification": "supporting_workflow",
+      "before_sha256": "8b8a1d87e355a46996cad5e85378e470af53d3d086466c4b1e03504341c88450",
+      "after_sha256": "166bd8603d883ae9007fa939f29d51a23533ffe779d6621dc6ff53f0f75e8da1",
+      "bytes_preserved": false,
+      "changed_cells": [
+        {
+          "cell": 0,
+          "type": "markdown",
+          "reason": "Supporting-workflow purpose and current walkthrough link",
+          "replaces_old_packaging_guide": false
+        }
+      ]
+    },
+    {
+      "old_path": "notebooks/04B_dxcm_feature_evidence_alpha_lab.ipynb",
+      "new_path": "archive/notebooks/04B_dxcm_feature_evidence_alpha_lab.ipynb",
+      "classification": "historical_archive",
+      "before_sha256": "802fd02a23653fe1ee1328d1f6d1eef2e3fbc018f7f15bf7431b55222971fee1",
+      "after_sha256": "802fd02a23653fe1ee1328d1f6d1eef2e3fbc018f7f15bf7431b55222971fee1",
+      "bytes_preserved": true,
+      "changed_cells": []
+    },
+    {
+      "old_path": "notebooks/05_dxcm_multisource_forecast_v3.ipynb",
+      "new_path": "archive/notebooks/05_dxcm_multisource_forecast_v3.ipynb",
+      "classification": "historical_archive",
+      "before_sha256": "d5d6bddd55ad8ed8d28f3b55d3e1a1863a508c66a1ce6dcf15f1e380f0ce1df0",
+      "after_sha256": "d5d6bddd55ad8ed8d28f3b55d3e1a1863a508c66a1ce6dcf15f1e380f0ce1df0",
+      "bytes_preserved": true,
+      "changed_cells": []
+    },
+    {
+      "old_path": "notebooks/05B_dxcm_search_increment_v1.ipynb",
+      "new_path": "archive/notebooks/05B_dxcm_search_increment_v1.ipynb",
+      "classification": "historical_archive",
+      "before_sha256": "2ff8e7a552500e70087ce14e1df4e57dd6bcd3de69bb0c13c4a0859f0d8c6b65",
+      "after_sha256": "2ff8e7a552500e70087ce14e1df4e57dd6bcd3de69bb0c13c4a0859f0d8c6b65",
+      "bytes_preserved": true,
+      "changed_cells": []
+    },
+    {
+      "old_path": "notebooks/05C_dxcm_midpoint_existing_data_vs_v1.ipynb",
+      "new_path": "archive/notebooks/05C_dxcm_midpoint_existing_data_vs_v1.ipynb",
+      "classification": "historical_archive",
+      "before_sha256": "290092fdfe1043daaf6d2397db1eea1b6cc609e73bcbcc050ccc08df0c077296",
+      "after_sha256": "290092fdfe1043daaf6d2397db1eea1b6cc609e73bcbcc050ccc08df0c077296",
+      "bytes_preserved": true,
+      "changed_cells": []
+    },
+    {
+      "old_path": "notebooks/06_07_dxcm_investment_case_v1_original_project.ipynb",
+      "new_path": "archive/notebooks/06_07_dxcm_investment_case_v1_original_project.ipynb",
+      "classification": "historical_archive",
+      "before_sha256": "77fb88c6f46530d77ac8b79355f511f39af6ab76c111e821248ad6da0f8961a5",
+      "after_sha256": "77fb88c6f46530d77ac8b79355f511f39af6ab76c111e821248ad6da0f8961a5",
+      "bytes_preserved": true,
+      "changed_cells": []
+    },
+    {
+      "old_path": "notebooks/08_dxcm_digital_operating_bridge_v2_1_full_scope.ipynb",
+      "new_path": "archive/notebooks/08_dxcm_digital_operating_bridge_v2_1_full_scope.ipynb",
+      "classification": "historical_archive",
+      "before_sha256": "f9423cf9a77e581d2c9c508fe98e336ccc79eff6275f6bd67b8f0d819a444633",
+      "after_sha256": "f9423cf9a77e581d2c9c508fe98e336ccc79eff6275f6bd67b8f0d819a444633",
+      "bytes_preserved": true,
+      "changed_cells": []
+    },
+    {
+      "old_path": "notebooks/reference/03_dynamic_market_discovery.ipynb",
+      "new_path": "archive/notebooks/reference/03_dynamic_market_discovery.ipynb",
+      "classification": "historical_reference",
+      "before_sha256": "734bfa8a3c11f20f03fa1641e25d353b4692d55ab1692230a1954acdffc51923",
+      "after_sha256": "734bfa8a3c11f20f03fa1641e25d353b4692d55ab1692230a1954acdffc51923",
+      "bytes_preserved": true,
+      "changed_cells": []
+    },
+    {
+      "old_path": "notebooks/reference/03a_google_ads_oauth_setup.ipynb",
+      "new_path": "archive/notebooks/reference/03a_google_ads_oauth_setup.ipynb",
+      "classification": "historical_reference",
+      "before_sha256": "c544c54b2722383cb680ec73eee9e0e1faff34276a4e84ac42d90c996138fad6",
+      "after_sha256": "c544c54b2722383cb680ec73eee9e0e1faff34276a4e84ac42d90c996138fad6",
+      "bytes_preserved": true,
+      "changed_cells": []
+    },
+    {
+      "old_path": "notebooks/reference/03b_cgm_market_intelligence.ipynb",
+      "new_path": "archive/notebooks/reference/03b_cgm_market_intelligence.ipynb",
+      "classification": "historical_reference",
+      "before_sha256": "b7226ef6bb468f8cda2bbcc5dd38999b90856ac43d67cd13f5b3113e7570f356",
+      "after_sha256": "b7226ef6bb468f8cda2bbcc5dd38999b90856ac43d67cd13f5b3113e7570f356",
+      "bytes_preserved": true,
+      "changed_cells": []
+    }
+  ]
+}

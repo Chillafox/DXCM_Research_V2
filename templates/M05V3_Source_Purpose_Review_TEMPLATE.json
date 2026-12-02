@@ -1,0 +1,30 @@
+{
+  "schema_version": "M05V3_SOURCE_PURPOSE_REVIEW_V1",
+  "template_only": true,
+  "m04_manifest_sha256": "COPY_ACTUAL_04_MANIFEST_SHA_AFTER_PREPARE",
+  "assessments": [
+    {
+      "family": "youtube",
+      "status": "PENDING_SPECIFIC_SOURCE_USE_BASIS",
+      "reason": "Template only; record an actual applicable basis before this source is used.",
+      "permitted_operations": [],
+      "specific_use_basis": "",
+      "reviewed_at": "",
+      "authority_type": "",
+      "evidence_file": "",
+      "evidence_sha256": ""
+    },
+    {
+      "family": "apple",
+      "status": "PENDING_SPECIFIC_SOURCE_USE_BASIS",
+      "reason": "Template only; record an actual applicable basis before this source is used.",
+      "permitted_operations": [],
+      "specific_use_basis": "",
+      "reviewed_at": "",
+      "authority_type": "",
+      "evidence_file": "",
+      "evidence_sha256": ""
+    }
+  ],
+  "instruction": "Do not turn pending into allowed merely to get a fit. Evidence must actually cover the source, current scope, local aggregation and issuer-revenue modeling. Platform permission is not created by a local file."
+}

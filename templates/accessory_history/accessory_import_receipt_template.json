@@ -1,0 +1,15 @@
+{
+  "template_status": "TEMPLATE_NOT_A_REAL_RECEIPT",
+  "provider": "KEEPA",
+  "marketplace": "amazon.com",
+  "receipt_id": null,
+  "retrieved_at": null,
+  "source_file_sha256": null,
+  "license_status": "UNVERIFIED",
+  "publication_rights": "UNVERIFIED",
+  "provider_schema_version": null,
+  "request_parameters_without_credentials": {},
+  "charged_tokens": null,
+  "subscription_quote": null,
+  "approved_new_spend_usd": 0
+}

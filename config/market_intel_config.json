@@ -1,0 +1,17 @@
+{
+  "focus": "dexcom",
+  "topic": "continuous glucose monitor",
+  "geo_code": 2840,
+  "geo_country": "us",
+  "language": "en",
+  "max_autocomplete_calls": 2,
+  "max_app_queries": 15,
+  "max_keyword_rows": 300,
+  "allow_paid_search": false,
+  "allow_apple_search": true,
+  "allow_unofficial_play_metadata": false,
+  "search_provider": "disabled",
+  "google_ads_max_pages": 3,
+  "google_ads_page_size": 100,
+  "google_ads_cache_hours": 168
+}

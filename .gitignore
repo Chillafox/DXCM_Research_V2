@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+data/replay_outputs/
+data/my_replay/
+data/raw/
+data/cache/
+*.log
+.DS_Store

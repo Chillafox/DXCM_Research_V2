@@ -1,0 +1,572 @@
+{
+  "schema_version": "1.0",
+  "registry_version": "03E-app-registry-2026-11-16-v1",
+  "reviewed_on": "2026-11-16",
+  "scope": "Selected US Apple apps in the supplied 03E catalog; not a complete CGM universe.",
+  "source_catalog_filename": "03e_review_apple_evidence.html",
+  "source_review_id": "f2f9983a6a3126c63a6a",
+  "source_v7_run_id": "ccd41e922b851adf3109",
+  "limitations": [
+    "No download counts, active users, patients, revenue or investment scores are inferred.",
+    "Source reviews are current observations, not historical point-in-time evidence.",
+    "No raw web pages are bundled. Evidence references and short analyst paraphrases are recorded.",
+    "Numeric IDs and bundles are pinned from the supplied catalog; current publisher names/roles were checked on primary sources.",
+    "Shared-app metrics remain app-level; relationship tables must not multiply observations.",
+    "Apps outside this short registry stay pending, not irrelevant or zero-demand."
+  ],
+  "sources": [
+    {
+      "source_id": "G6_STORE",
+      "url": "https://apps.apple.com/us/app/dexcom-g6/id1209262925",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_SEARCH_RESULT",
+      "supported_claim": "Dexcom publishes the G6 app; its description covers both G6 and G6 Pro.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "G6_MFR",
+      "url": "https://www.dexcom.com/en-us/faqs/how-to-set-up-dexcom-g6-app-with-phone",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_SEARCH_RESULT",
+      "supported_claim": "The manufacturer identifies the Dexcom G6 app and the Apple/Google distribution channels.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "G7_STORE",
+      "url": "https://apps.apple.com/us/app/dexcom-g7/id1569432518",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "Dexcom G7 is a sensor-system app published by Dexcom.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "G7_15_MFR",
+      "url": "https://www.dexcom.com/en-us/all-access/dexcom-cgm-explained/new-g7-15-day-cgm",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "G7 and G7 15 Day use the same app; Clarity also remains part of the ecosystem.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "STELO_STORE",
+      "url": "https://apps.apple.com/us/app/stelo-by-dexcom/id6475610406",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_SEARCH_RESULT",
+      "supported_claim": "Stelo by Dexcom is published by Dexcom and requires the Stelo biosensor.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "LIBRE_STORE",
+      "url": "https://apps.apple.com/us/app/libre-by-abbott/id6670330506",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_SEARCH_RESULT",
+      "supported_claim": "Abbott Labs publishes Libre by Abbott; the listing supports Libre 2, Libre 2 Plus, Libre 3 and Libre 3 Plus.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "LIBRE3_STORE",
+      "url": "https://apps.apple.com/us/app/freestyle-libre-3-us/id1524572429",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "Abbott Labs publishes the Libre 3 app. Its description covers Libre 3-system and Libre Select sensors, not Libre 2-system sensors.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "LIBRELINK_STORE",
+      "url": "https://apps.apple.com/us/app/freestyle-librelink-us/id1325992472",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "Abbott Labs publishes LibreLink US; its description identifies original 10-day and 14-day sensors.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "EVERSENSE365_STORE",
+      "url": "https://apps.apple.com/us/app/eversense-365/id6502610344",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_SEARCH_RESULT",
+      "supported_claim": "Senseonics publishes this US Eversense 365 sensor/transmitter app; the description also references Eversense NOW.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "MINIMED_STORE",
+      "url": "https://apps.apple.com/us/app/minimed-mobile-us/id1533456796",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "Medtronic publishes this secondary pump display. It does not receive data directly from a CGM sensor/transmitter.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "CLARITY_STORE",
+      "url": "https://apps.apple.com/us/app/dexcom-clarity/id1019225730",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "Dexcom Clarity provides retrospective glucose analysis and reports.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "FOLLOW_STORE",
+      "url": "https://apps.apple.com/us/app/dexcom-follow/id6746294350",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "Dexcom Follow remotely displays data shared by another CGM user.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "SIMULATOR_STORE",
+      "url": "https://apps.apple.com/us/app/dexcom-g6-simulator/id1352389740",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "The Dexcom-published simulator presents sample scenarios, not live CGM data.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "LIBRELINKUP_STORE",
+      "url": "https://apps.apple.com/us/app/librelinkup/id1234323923",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "The listed developer is Newyu, Inc; LibreLinkUp is a follower/companion app for FreeStyle Libre users.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "LIBRELINKUP_MFR",
+      "url": "https://www.freestyle.abbott/en-us/support/faq/apps/connecting-with-a-freestyle-libre-user-using-the-librelinkup-app.html",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_SEARCH_RESULT",
+      "supported_claim": "Abbott documents using LibreLinkUp to receive another person’s shared Libre data.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "EVERSENSE_NOW_STORE",
+      "url": "https://apps.apple.com/us/app/eversense-now-us/id1364986337",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "Senseonics publishes Eversense NOW US for remote monitoring by friends and family.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "STELO_MENTAL_STORE",
+      "url": "https://apps.apple.com/us/app/stelo-mental-health/id6502106101",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "GENOTROBUS publishes a psychology-support app, not the Dexcom biosensor app.",
+      "raw_web_response_archived": false
+    },
+    {
+      "source_id": "STELO_THERAPIST_STORE",
+      "url": "https://apps.apple.com/us/app/stelo-therapist/id6502113136",
+      "reviewed_on": "2026-11-16",
+      "access_method": "PRIMARY_PAGE_OPENED",
+      "supported_claim": "GENOTROBUS publishes an app for psychologists; it is not the Dexcom biosensor app.",
+      "raw_web_response_archived": false
+    }
+  ],
+  "apps": [
+    {
+      "app_id": "1209262925",
+      "storefront": "us",
+      "snapshot_title": "Dexcom G6",
+      "expected_publisher_name": "Dexcom",
+      "expected_publisher_id_from_snapshot": "457035738",
+      "expected_bundle_id_from_snapshot": "com.dexcom.G6",
+      "ecosystem": "Dexcom",
+      "role": "PRIMARY_CGM_APP",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "Dexcom G6",
+        "Dexcom G6 Pro"
+      ],
+      "source_ids": [
+        "G6_STORE",
+        "G6_MFR"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Shared G6/G6 Pro app. Do not split app activity by model."
+    },
+    {
+      "app_id": "1569432518",
+      "storefront": "us",
+      "snapshot_title": "Dexcom G7",
+      "expected_publisher_name": "Dexcom",
+      "expected_publisher_id_from_snapshot": "457035738",
+      "expected_bundle_id_from_snapshot": "com.dexcom.g7app",
+      "ecosystem": "Dexcom",
+      "role": "PRIMARY_CGM_APP",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "Dexcom G7",
+        "Dexcom G7 15 Day"
+      ],
+      "source_ids": [
+        "G7_STORE",
+        "G7_15_MFR"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "One app serves both models. Never count its ratings twice or allocate them to either model without independent data."
+    },
+    {
+      "app_id": "6475610406",
+      "storefront": "us",
+      "snapshot_title": "Stelo by Dexcom",
+      "expected_publisher_name": "Dexcom",
+      "expected_publisher_id_from_snapshot": "457035738",
+      "expected_bundle_id_from_snapshot": "com.dexcom.stelo",
+      "ecosystem": "Dexcom / Stelo",
+      "role": "PRIMARY_CGM_APP",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "Stelo biosensor"
+      ],
+      "source_ids": [
+        "STELO_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Exact App ID resolves collisions with unrelated apps called Stelo."
+    },
+    {
+      "app_id": "6670330506",
+      "storefront": "us",
+      "snapshot_title": "Libre by Abbott",
+      "expected_publisher_name": "Abbott Labs",
+      "expected_publisher_id_from_snapshot": "1027177119",
+      "expected_bundle_id_from_snapshot": "com.abbott.adc.freestyle.libre.us",
+      "ecosystem": "Abbott / FreeStyle Libre",
+      "role": "PRIMARY_CGM_APP",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "FreeStyle Libre 2",
+        "FreeStyle Libre 2 Plus",
+        "FreeStyle Libre 3",
+        "FreeStyle Libre 3 Plus"
+      ],
+      "source_ids": [
+        "LIBRE_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Unified app; keep a single app-level observation. Current source knowledge is not backdated."
+    },
+    {
+      "app_id": "1524572429",
+      "storefront": "us",
+      "snapshot_title": "FreeStyle Libre 3 – US",
+      "expected_publisher_name": "Abbott Labs",
+      "expected_publisher_id_from_snapshot": "1027177119",
+      "expected_bundle_id_from_snapshot": "com.abbott.libre3.us",
+      "ecosystem": "Abbott / FreeStyle Libre",
+      "role": "PRIMARY_CGM_APP",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "FreeStyle Libre 3 system",
+        "FreeStyle Libre Select"
+      ],
+      "source_ids": [
+        "LIBRE3_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Keep separate from the unified Libre app. Do not infer Libre 2 compatibility. These are source-described targets, not a rewrite of Module 03C entities."
+    },
+    {
+      "app_id": "1325992472",
+      "storefront": "us",
+      "snapshot_title": "FreeStyle LibreLink - US",
+      "expected_publisher_name": "Abbott Labs",
+      "expected_publisher_id_from_snapshot": "1027177119",
+      "expected_bundle_id_from_snapshot": "com.abbott.librelink.us",
+      "ecosystem": "Abbott / FreeStyle Libre",
+      "role": "PRIMARY_CGM_APP",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "Original FreeStyle Libre 10-day sensor",
+        "Original FreeStyle Libre 14-day sensor"
+      ],
+      "source_ids": [
+        "LIBRELINK_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "US scope only. Do not automatically map this listing to Libre 2 or Libre 3."
+    },
+    {
+      "app_id": "6502610344",
+      "storefront": "us",
+      "snapshot_title": "Eversense 365",
+      "expected_publisher_name": "Senseonics, Incorporated",
+      "expected_publisher_id_from_snapshot": "973493920",
+      "expected_bundle_id_from_snapshot": "com.senseonics.eversense365.us",
+      "ecosystem": "Senseonics / Eversense",
+      "role": "PRIMARY_CGM_APP",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "Eversense 365"
+      ],
+      "source_ids": [
+        "EVERSENSE365_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Metadata and rating observations are not installations, active users, or sensor revenue."
+    },
+    {
+      "app_id": "1533456796",
+      "storefront": "us",
+      "snapshot_title": "MiniMed™ Mobile US",
+      "expected_publisher_name": "Medtronic, Inc.",
+      "expected_publisher_id_from_snapshot": "445860677",
+      "expected_bundle_id_from_snapshot": "com.medtronic.diabetes.minimedmobile.us",
+      "ecosystem": "MiniMed",
+      "role": "SECONDARY_PUMP_DISPLAY",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "MiniMed 700-series pump systems"
+      ],
+      "source_ids": [
+        "MINIMED_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Not a direct sensor reader; no exclusive Guardian 4 allocation. Historical listed publisher remains unchanged."
+    },
+    {
+      "app_id": "1019225730",
+      "storefront": "us",
+      "snapshot_title": "Dexcom Clarity",
+      "expected_publisher_name": "Dexcom",
+      "expected_publisher_id_from_snapshot": "457035738",
+      "expected_bundle_id_from_snapshot": "com.dexcom.CLARITYReports",
+      "ecosystem": "Dexcom",
+      "role": "RETROSPECTIVE_ANALYTICS",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "Dexcom CGM ecosystem"
+      ],
+      "source_ids": [
+        "CLARITY_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Analysis/reporting tool. Separate from primary-app metrics."
+    },
+    {
+      "app_id": "6746294350",
+      "storefront": "us",
+      "snapshot_title": "Dexcom Follow",
+      "expected_publisher_name": "Dexcom",
+      "expected_publisher_id_from_snapshot": "457035738",
+      "expected_bundle_id_from_snapshot": "com.dexcom.followglobal",
+      "ecosystem": "Dexcom",
+      "role": "CAREGIVER_REMOTE_MONITOR",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "Dexcom SHARE ecosystem"
+      ],
+      "source_ids": [
+        "FOLLOW_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "A caregiver app is not a patient-adoption count."
+    },
+    {
+      "app_id": "1234323923",
+      "storefront": "us",
+      "snapshot_title": "LibreLinkUp",
+      "expected_publisher_name": "Newyu, Inc",
+      "expected_publisher_id_from_snapshot": "465372406",
+      "expected_bundle_id_from_snapshot": "org.nativescript.LibreLinkUp",
+      "ecosystem": "Abbott / FreeStyle Libre ecosystem",
+      "role": "CAREGIVER_REMOTE_MONITOR",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "FreeStyle Libre sharing ecosystem"
+      ],
+      "source_ids": [
+        "LIBRELINKUP_STORE",
+        "LIBRELINKUP_MFR"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Keep Newyu as listed publisher; ecosystem affiliation does not silently rewrite legal ownership."
+    },
+    {
+      "app_id": "1364986337",
+      "storefront": "us",
+      "snapshot_title": "Eversense NOW US",
+      "expected_publisher_name": "Senseonics, Incorporated",
+      "expected_publisher_id_from_snapshot": "973493920",
+      "expected_bundle_id_from_snapshot": "com.senseonics.maincareappus",
+      "ecosystem": "Senseonics / Eversense",
+      "role": "CAREGIVER_REMOTE_MONITOR",
+      "decision": "TRACK_IN_SEPARATE_ROLE_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "Eversense remote-monitoring ecosystem"
+      ],
+      "source_ids": [
+        "EVERSENSE_NOW_STORE",
+        "EVERSENSE365_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Different purpose from the primary Eversense 365 application."
+    },
+    {
+      "app_id": "1352389740",
+      "storefront": "us",
+      "snapshot_title": "Dexcom G6 Simulator",
+      "expected_publisher_name": "Dexcom",
+      "expected_publisher_id_from_snapshot": "457035738",
+      "expected_bundle_id_from_snapshot": "com.dexcom.DexcomG6Simulator",
+      "ecosystem": "Dexcom",
+      "role": "SIMULATOR_DEMO",
+      "decision": "EXCLUDE_SIMULATOR_FROM_PATIENT_PANEL",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [
+        "Dexcom G6 demonstration"
+      ],
+      "source_ids": [
+        "SIMULATOR_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Official publisher does not imply actual sensor use. Exclude from primary-app monitoring panel."
+    },
+    {
+      "app_id": "6502106101",
+      "storefront": "us",
+      "snapshot_title": "Stelo Mental Health",
+      "expected_publisher_name": "GENOTROBUS, TOV",
+      "expected_publisher_id_from_snapshot": "1744418810",
+      "expected_bundle_id_from_snapshot": "com.steloapp.patient",
+      "ecosystem": "Outside selected CGM ecosystem",
+      "role": "NON_CGM_NAME_COLLISION",
+      "decision": "EXCLUDE_NAME_COLLISION",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [],
+      "source_ids": [
+        "STELO_MENTAL_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Psychology app; reject the title-only DEXCOM_STELO association."
+    },
+    {
+      "app_id": "6502113136",
+      "storefront": "us",
+      "snapshot_title": "Stelo Therapist",
+      "expected_publisher_name": "GENOTROBUS, TOV",
+      "expected_publisher_id_from_snapshot": "1744418810",
+      "expected_bundle_id_from_snapshot": "com.steloapp.therapist",
+      "ecosystem": "Outside selected CGM ecosystem",
+      "role": "NON_CGM_NAME_COLLISION",
+      "decision": "EXCLUDE_NAME_COLLISION",
+      "review_basis": "PRIMARY_SOURCE_REVIEWED",
+      "supported_targets": [],
+      "source_ids": [
+        "STELO_THERAPIST_STORE"
+      ],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Therapist app; reject the title-only DEXCOM_STELO association."
+    },
+    {
+      "app_id": "6816835042",
+      "storefront": "us",
+      "snapshot_title": "Stelo: Focus & App Blocker",
+      "expected_publisher_name": "Seokyoung You",
+      "expected_publisher_id_from_snapshot": "1673061465",
+      "expected_bundle_id_from_snapshot": "com.quartz.stelo",
+      "ecosystem": "UNRESOLVED",
+      "role": "NAME_COLLISION_REVIEW",
+      "decision": "HOLD_FOR_SOURCE_REVIEW",
+      "review_basis": "UPLOADED_CATALOG_ONLY_WEB_RETRIEVAL_UNSUCCESSFUL",
+      "supported_targets": [],
+      "source_ids": [],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Uploaded catalog shows a different publisher and purpose. Current store page could not be fetched in this review; do not promote to Dexcom or declare independently verified."
+    },
+    {
+      "app_id": "6763764420",
+      "storefront": "us",
+      "snapshot_title": "Stelo: Night Sky Diary",
+      "expected_publisher_name": "JIYULMOM",
+      "expected_publisher_id_from_snapshot": "379186743",
+      "expected_bundle_id_from_snapshot": "com.ootssu.pawport",
+      "ecosystem": "UNRESOLVED",
+      "role": "NAME_COLLISION_REVIEW",
+      "decision": "HOLD_FOR_SOURCE_REVIEW",
+      "review_basis": "UPLOADED_CATALOG_ONLY_WEB_RETRIEVAL_UNSUCCESSFUL",
+      "supported_targets": [],
+      "source_ids": [],
+      "reviewed_on": "2026-11-16",
+      "effective_from": null,
+      "historical_point_in_time_status": "NOT_ESTABLISHED",
+      "ownership_scope": "Listed publisher only; ultimate corporate ownership not independently audited.",
+      "numeric_identity_scope": "Publisher ID and bundle ID are pinned to the uploaded catalog; they were not independently re-fetched from iTunes.",
+      "note": "Uploaded catalog shows a different publisher and purpose. Current store page could not be fetched in this review; do not promote to Dexcom or declare independently verified."
+    }
+  ]
+}

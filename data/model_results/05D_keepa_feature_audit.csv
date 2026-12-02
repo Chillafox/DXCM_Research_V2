@@ -1,0 +1,10 @@
+feature,family,pretest_end,pretest_quarters,pretest_nonmissing,pretest_missing,pretest_mean,pretest_std,pretest_variance,pretest_unique,pretest_zero_count,pretest_qoq_diff_std,first_observed_pretest_quarter,last_observed_pretest_quarter,feature_selected_here,test_targets_read_or_used,pit_certified
+amazon_rating_log_level,amazon,2026Q1,18,18,0,4.255178176414494,0.5575240402313747,0.31083305543591555,18,0,0.20210460768946825,2021Q4,2026Q1,False,False,False
+amazon_rating_dlog,amazon,2026Q1,18,18,0,0.03030366130507225,0.016788377663564506,0.00028184962457447165,18,0,0.01869384251065153,2021Q4,2026Q1,False,False,False
+amazon_review_log_level,amazon,2026Q1,18,18,0,2.3087532362877456,0.2953807206730289,0.08724977014531791,18,0,0.17722310299380406,2021Q4,2026Q1,False,False,False
+amazon_review_dlog,amazon,2026Q1,18,18,0,0.004823423744771031,0.01503241096127384,0.00022597337930862588,9,10,0.020013021793634775,2021Q4,2026Q1,False,False,False
+amazon_star_rating,amazon,2026Q1,18,18,0,4.16388888888889,0.04142084347897598,0.0017156862745098273,8,0,0.02905264828804821,2021Q4,2026Q1,False,False,False
+amazon_rank_improvement,amazon,2026Q1,18,18,0,-0.004402969912898057,0.027491642873386683,0.0007557904278778328,18,0,0.039742989851785974,2021Q4,2026Q1,False,False,False
+amazon_price_dlog,amazon,2026Q1,18,18,0,0.0,0.0,0.0,1,18,0.0,2021Q4,2026Q1,False,False,False
+amazon_badge_log_level,amazon,2026Q1,18,11,7,4.4546497486016765,0.23174200859016506,0.05370435854540414,6,0,0.32544629637734857,2023Q3,2026Q1,False,False,False
+amazon_badge_dlog,amazon,2026Q1,18,11,7,0.0,0.0,0.0,1,11,0.0,2023Q3,2026Q1,False,False,False

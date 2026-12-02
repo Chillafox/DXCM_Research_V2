@@ -1,0 +1,9 @@
+table,status_column,status,rows
+coverage,collection_status,SOURCE_EXHAUSTED,320
+comments_coverage,collection_status,SOURCE_EXHAUSTED,5168
+comments_coverage,collection_status,SOURCE_EXHAUSTED_WITH_REJECTED_ITEMS,139
+comments_coverage,collection_status,SOURCE_UNAVAILABLE,1349
+comments_coverage,collection_status,TEMPORARY_RUN_STOP,91
+reply_coverage,collection_status,SOURCE_EXHAUSTED,96805
+reply_coverage,collection_status,SOURCE_EXHAUSTED_WITH_REJECTED_ITEMS,380
+reply_coverage,collection_status,TEMPORARY_RUN_STOP,2838

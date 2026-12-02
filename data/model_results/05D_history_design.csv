@@ -1,0 +1,4 @@
+lead,primary_training_quarters,all_candidates_training_quarters,primary_signal_count,badge_in_primary,badge_passes_original_eligibility,policy,test_outcomes_used_for_design_ranking
+1,16,10,23,False,True,LONG_HISTORY_PRIMARY_PLUS_MATCHED_BADGE_INCREMENT,False
+2,15,15,23,False,False,LONG_HISTORY_PRIMARY_PLUS_MATCHED_BADGE_INCREMENT,False
+3,14,14,23,False,False,LONG_HISTORY_PRIMARY_PLUS_MATCHED_BADGE_INCREMENT,False

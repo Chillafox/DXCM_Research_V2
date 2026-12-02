@@ -1,0 +1,1970 @@
+[
+  {
+    "release_path": "src/research/market_intelligence_v4.py",
+    "source_name": "market_intelligence_v4.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/src/research/market_intelligence_v4.py",
+    "sha256": "0b7e0b8787073b0e5810b3e6a28098d26d8b5b3670afe5eb30dbf2c9a69657d2"
+  },
+  {
+    "release_path": "src/research/deep_dive_v4.py",
+    "source_name": "deep_dive_v4.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/src/research/deep_dive_v4.py",
+    "sha256": "52d207317722ab0ebd700c5996cba99694e2c045b5c3764b36c475b247d8e9fb"
+  },
+  {
+    "release_path": "src/research/dynamic_discovery.py",
+    "source_name": "dynamic_discovery.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/src/research/dynamic_discovery.py",
+    "sha256": "0f4889b46fe0cfe59614c184f71d59e2480d9ed882221eefe5a9da53d868298f"
+  },
+  {
+    "release_path": "src/research/crossplatform_evidence_v1.py",
+    "source_name": "crossplatform_evidence_v1.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/src/research/crossplatform_evidence_v1.py",
+    "sha256": "d8ef5182f12ea8dd592563b38c13c505782a235ce31946d07221bf0d045acd4a"
+  },
+  {
+    "release_path": "src/research/google_ads_keyword_adapter.py",
+    "source_name": "google_ads_keyword_adapter.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/src/research/google_ads_keyword_adapter.py",
+    "sha256": "83985c406d0bcdc7f1544b9906e41ff74eed5816d84832804bb99eba4a1ea3f3"
+  },
+  {
+    "release_path": "src/research/verified_competitive_intelligence_v1.py",
+    "source_name": "verified_competitive_intelligence_v1.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/src/research/verified_competitive_intelligence_v1.py",
+    "sha256": "c7b5ad0c98a090661af828dfd9543f3678e567c4e75ca0f191af89530ad7b526"
+  },
+  {
+    "release_path": "src/research/competitive_demand_timeseries_v1.py",
+    "source_name": "competitive_demand_timeseries_v1.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/src/research/competitive_demand_timeseries_v1.py",
+    "sha256": "a2c16f1005621d439b549ca36a91da8f689cfbaf6c68a5b11c1c1c1289e3bc56"
+  },
+  {
+    "release_path": "config/market_intel_config.json",
+    "source_name": "market_intel_config.json",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/config/market_intel_config.json",
+    "sha256": "ba13a646e472eec98e23cd61fad3912967407bda792e10ee5b8226d27b756727"
+  },
+  {
+    "release_path": "config/verified_product_relationships.csv",
+    "source_name": "verified_product_relationships.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/config/verified_product_relationships.csv",
+    "sha256": "cf751a28ee850d4168b98dafe89f48a4dca560cede4bf8198e4fbc81c31c54d4"
+  },
+  {
+    "release_path": "config/verified_cgm_entities.csv",
+    "source_name": "verified_cgm_entities.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/config/verified_cgm_entities.csv",
+    "sha256": "8e64daaeee979b505d03f8cb4d49ff3c71d25bde040abe15dd4da5cfcc75d643"
+  },
+  {
+    "release_path": "config/verified_product_entities.csv",
+    "source_name": "verified_product_entities.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/config/verified_product_entities.csv",
+    "sha256": "ea1ac0bbd2438b8fa3c8e62fa524cc7f63075698de37d16f84ad01b64203234b"
+  },
+  {
+    "release_path": "config/verified_source_domains.csv",
+    "source_name": "verified_source_domains.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/config/verified_source_domains.csv",
+    "sha256": "5f7554efd58c3eeada100eda1904220695efe123826aa1a4f2ac2335f2d5b661"
+  },
+  {
+    "release_path": "config/google_ads.example.env",
+    "source_name": "google_ads.example.env",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/config/google_ads.example.env",
+    "sha256": "70524e09419a404c23107c69ba17bd5a5e92ba3247d420f86934779c3aba9a74"
+  },
+  {
+    "release_path": "config/verified_product_aliases.csv",
+    "source_name": "verified_product_aliases.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/config/verified_product_aliases.csv",
+    "sha256": "8f5cfe91802604992e1496bb0bc9cf698099cd8207f8a13871f1735fa1fcefbf"
+  },
+  {
+    "release_path": "config/research_policy_v4.json",
+    "source_name": "research_policy_v4.json",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/config/research_policy_v4.json",
+    "sha256": "fba09003ecdb9aebc2a2177ad84a32b618a60ead5379f2bc2d584fe321a3b060"
+  },
+  {
+    "release_path": "tools/Dxcm.ExcelReport/Program.cs",
+    "source_name": "Program.cs",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tools/Dxcm.ExcelReport/Program.cs",
+    "sha256": "cb1772ba463666aac79158e19a6fa6dd1b9bc9f9817764c5756cdfa23f78df22"
+  },
+  {
+    "release_path": "tools/Dxcm.ExcelReport/README.md",
+    "source_name": "README.md",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tools/Dxcm.ExcelReport/README.md",
+    "sha256": "c6f4f5a498eb7f53cc4abb9acd58a4cc45b6db8d22a53524d74b670910e0f887"
+  },
+  {
+    "release_path": "tools/Dxcm.ExcelReport/Dxcm.ExcelReport.csproj",
+    "source_name": "Dxcm.ExcelReport.csproj",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tools/Dxcm.ExcelReport/Dxcm.ExcelReport.csproj",
+    "sha256": "3573a43258a13c4a035781c62a665f8ab6f7959fcb5f28327c5e51c115e78dab"
+  },
+  {
+    "release_path": "scripts/google_ads_oauth_setup.py",
+    "source_name": "google_ads_oauth_setup.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/scripts/google_ads_oauth_setup.py",
+    "sha256": "df2125bda97923874781c70e27d7134ffe3085f9197fb87c0499723492a52882"
+  },
+  {
+    "release_path": "src/accessory_history/03g_runtime.py",
+    "source_name": "03g_runtime.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/src/accessory_history/03g_runtime.py",
+    "sha256": "6c104451d29fac43d6ef14f5c77eb5593c795778faca2c2504dd6e110cce8226"
+  },
+  {
+    "release_path": "src/accessory_history/accessory_history_prep.py",
+    "source_name": "accessory_history_prep.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/src/accessory_history/accessory_history_prep.py",
+    "sha256": "0e2f2fdb1e62b14a8fd3ff11b9d53a9c4be193047072bd4bb495e6e4d4faa1a6"
+  },
+  {
+    "release_path": "src/app_history/app_history_prep.py",
+    "source_name": "app_history_prep.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/src/app_history/app_history_prep.py",
+    "sha256": "43692687ae1c18446b1ba88abce173b62a2ecb1c2a596471a8889b73bde7ca61"
+  },
+  {
+    "release_path": "src/m05v3/legacy_financial_pipeline.py",
+    "source_name": "legacy_financial_pipeline.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/src/m05v3/legacy_financial_pipeline.py",
+    "sha256": "1684e200afe110add952b1950c8ba593e622bdb5851c3ef106bc01056400e0e0"
+  },
+  {
+    "release_path": "src/m05v3/models_core.py",
+    "source_name": "models_core.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/src/m05v3/models_core.py",
+    "sha256": "1ef5ed2e43bb71296e2f0c96afbdca4d3bd84f9976f3b07f9942217f151af825"
+  },
+  {
+    "release_path": "src/m05v3/m05b_legacy_state_gam.py",
+    "source_name": "m05b_legacy_state_gam.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/src/m05v3/m05b_legacy_state_gam.py",
+    "sha256": "e8020e637873614b9bef25e16ebde9dadeb17c23f0e48dfffb3b7413974d0428"
+  },
+  {
+    "release_path": "src/m05v3/m05b_legacy_trees.py",
+    "source_name": "m05b_legacy_trees.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/src/m05v3/m05b_legacy_trees.py",
+    "sha256": "45bddc1536c4f281511ab034731296d9e515a06dbf574e934f1740e784518a2e"
+  },
+  {
+    "release_path": "src/m05v3/experiment_v3.py",
+    "source_name": "experiment_v3.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/src/m05v3/experiment_v3.py",
+    "sha256": "f01fb578478be24adeeab8411d0d869aab0b38799aa0ee17a552f56649ef4c3e"
+  },
+  {
+    "release_path": "src/m05v3/input_pipeline_v3.py",
+    "source_name": "input_pipeline_v3.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/src/m05v3/input_pipeline_v3.py",
+    "sha256": "e59f224951ea0f948b44d66a643fae2a98467253b42732a21eaccbfe5f82c713"
+  },
+  {
+    "release_path": "src/m05v3/notebook_runtime_v3.py",
+    "source_name": "notebook_runtime_v3.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/src/m05v3/notebook_runtime_v3.py",
+    "sha256": "695941772695ce6c08d54a651aedbe6fa8e0e9d2dca962cde0cfb400d61c52cb"
+  },
+  {
+    "release_path": "src/m05v3/scope_contract.py",
+    "source_name": "scope_contract.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/src/m05v3/scope_contract.py",
+    "sha256": "f66dd40613845a1a9b880d032a3ce8d7d79a7b587985df328a08632cd7e5a9f1"
+  },
+  {
+    "release_path": "templates/M05V3_Qualified_History_TEMPLATE.csv",
+    "source_name": "M05V3_Qualified_History_TEMPLATE.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/M05V3_Qualified_History_TEMPLATE.csv",
+    "sha256": "bd665872e8b518f22ba170fb51c683ee12aedca04442edf1f18826f3de64a193"
+  },
+  {
+    "release_path": "templates/M05V3_Source_Purpose_Review_TEMPLATE.json",
+    "source_name": "M05V3_Source_Purpose_Review_TEMPLATE.json",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/M05V3_Source_Purpose_Review_TEMPLATE.json",
+    "sha256": "afc80d71f59cb27089c8bbac264c06429d86df34ece596f3f74f1d4c9792e696"
+  },
+  {
+    "release_path": "templates/accessory_history/accessory_asin_registry_template.csv",
+    "source_name": "accessory_asin_registry_template.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/accessory_history/accessory_asin_registry_template.csv",
+    "sha256": "6a0f52c3833aeea7d35ee96bec2d8b618b772757d74ff4a8f954406e416eb411"
+  },
+  {
+    "release_path": "templates/accessory_history/accessory_plan.json",
+    "source_name": "accessory_plan.json",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/accessory_history/accessory_plan.json",
+    "sha256": "ed7b6fbd921c9498b544d9dd4f32b61e9724fe8a2baa8410e7b4dc6ca959bbee"
+  },
+  {
+    "release_path": "templates/accessory_history/accessory_sources.json",
+    "source_name": "accessory_sources.json",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/accessory_history/accessory_sources.json",
+    "sha256": "ac3aafb040f7247a7ebf8060ee68a240aefa2a1c2b0504aba4bc8500d1119b92"
+  },
+  {
+    "release_path": "templates/accessory_history/accessory_expected_scope.csv",
+    "source_name": "accessory_expected_scope.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/accessory_history/accessory_expected_scope.csv",
+    "sha256": "f80bb37d492e499cdb1e5ce3a0095968413aaa98c2aec1f0cd7272cd80f5e7f1"
+  },
+  {
+    "release_path": "templates/accessory_history/accessory_import_receipt_template.json",
+    "source_name": "accessory_import_receipt_template.json",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/accessory_history/accessory_import_receipt_template.json",
+    "sha256": "1c085f3c003986a7a60056a16e5cbd382c7427b6dabe8beafc33bd8b81992c1d"
+  },
+  {
+    "release_path": "templates/app_history/app_history_scope.csv",
+    "source_name": "app_history_scope.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/app_history/app_history_scope.csv",
+    "sha256": "334289c657e27e2293e0b66b23fa5750aedc9387ad082d7ea25e891109cb0bbf"
+  },
+  {
+    "release_path": "templates/app_history/app_history_normalized_template.csv",
+    "source_name": "app_history_normalized_template.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/app_history/app_history_normalized_template.csv",
+    "sha256": "0adcae0d497b57d16e12761755566fe3f5701c615ec6e3089f4d5f38865274b3"
+  },
+  {
+    "release_path": "templates/app_history/app_history_provider_contracts.json",
+    "source_name": "app_history_provider_contracts.json",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/app_history/app_history_provider_contracts.json",
+    "sha256": "4a4400484cc5a104b2498b17caf98e56f3c48911f43fb71266fa08a07fb9aed9"
+  },
+  {
+    "release_path": "templates/app_history/app_history_schema.json",
+    "source_name": "app_history_schema.json",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/app_history/app_history_schema.json",
+    "sha256": "47fd00c095d9b64842e67070ae21369ec80320dd9be8ba12ea67b8b923d71319"
+  },
+  {
+    "release_path": "templates/app_history/app_history_coverage_request.csv",
+    "source_name": "app_history_coverage_request.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/app_history/app_history_coverage_request.csv",
+    "sha256": "2b9c428f162f71dbf18336d222b456654bef601da991096ba8b5f5d13b16d5f7"
+  },
+  {
+    "release_path": "templates/app_history/app_history_provider_crosswalk_template.csv",
+    "source_name": "app_history_provider_crosswalk_template.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/app_history/app_history_provider_crosswalk_template.csv",
+    "sha256": "97ba6e2b6c2039ceb097a15b81f809fa0911888a493a14bc5c44228c19853db9"
+  },
+  {
+    "release_path": "templates/app_history/app_history_coverage_ledger.csv",
+    "source_name": "app_history_coverage_ledger.csv",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/templates/app_history/app_history_coverage_ledger.csv",
+    "sha256": "06dac9c4f31789701c3b216785e4490051510a41138315b58c59e0bec9c8119c"
+  },
+  {
+    "release_path": "src/dxcm_v2/keepa_import.py",
+    "source_name": "keepa_import.py",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/src/dxcm_v2/keepa_import.py",
+    "sha256": "e7d788015a47e8cd6b3913b760b9eefced93193ea4f639fa40fc2f36cfeb47c3"
+  },
+  {
+    "release_path": "src/dxcm_v2/apple_public.py",
+    "source_name": "apple_public.py",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/src/dxcm_v2/apple_public.py",
+    "sha256": "3d0e5704009d2c3c4768c482c3c291addc895808e7fff9add30701158c592d47"
+  },
+  {
+    "release_path": "src/dxcm_v2/__init__.py",
+    "source_name": "__init__.py",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/src/dxcm_v2/__init__.py",
+    "sha256": "f0c7dafedaecfa50c34338485d164b445839da5129e167a9e1e5976daf2ad76c"
+  },
+  {
+    "release_path": "src/dxcm_v2/operating_bridge.py",
+    "source_name": "operating_bridge.py",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/src/dxcm_v2/operating_bridge.py",
+    "sha256": "c04970360e5199d758420634376977dd731e81b489218fead7b10bbdffece564"
+  },
+  {
+    "release_path": "src/dxcm_v2/workflow.py",
+    "source_name": "workflow.py",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/src/dxcm_v2/workflow.py",
+    "sha256": "c99bb071be1f073d68fc7d978cb00ba4f39334324404c5129e6590e0042a5624"
+  },
+  {
+    "release_path": "src/dxcm_v2/evidence.py",
+    "source_name": "evidence.py",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/src/dxcm_v2/evidence.py",
+    "sha256": "f727c18ab3f9dc44cfe8a64cdeaaa718904ae2e801656b19c7a2903c3aa7b68c"
+  },
+  {
+    "release_path": "data/v2/operating_scenarios.json",
+    "source_name": "operating_scenarios.json",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/data/v2/operating_scenarios.json",
+    "sha256": "827ebca4339abec7a15b155e560e826f5747fec4293296b48837f28beedb7fc5"
+  },
+  {
+    "release_path": "data/v2/provider_methods.json",
+    "source_name": "provider_methods.json",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/data/v2/provider_methods.json",
+    "sha256": "a91e09a661e5f082c6010a6d3884b6e75a09fe09ff26b50f0db65481ad32ef53"
+  },
+  {
+    "release_path": "data/v2/available_evidence.json",
+    "source_name": "available_evidence.json",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/data/v2/available_evidence.json",
+    "sha256": "53f1224978ce452c8b5d21281fba294b71b3a58f006037a5b390c46a6890b2a0"
+  },
+  {
+    "release_path": "data/templates/v2/accessory_observations.csv",
+    "source_name": "accessory_observations.csv",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/data/templates/v2/accessory_observations.csv",
+    "sha256": "1bf7e7d8dcd0d7fa61d1c10f60ddbb16d126c27fd79833997208c850392ceabb"
+  },
+  {
+    "release_path": "data/templates/v2/accessory_products.csv",
+    "source_name": "accessory_products.csv",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/data/templates/v2/accessory_products.csv",
+    "sha256": "b9789a697b9bdea179fe236a831aeb4a9e1471bac5bfd066491868fe9397d9ac"
+  },
+  {
+    "release_path": "data/templates/v2/app_history.csv",
+    "source_name": "app_history.csv",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/data/templates/v2/app_history.csv",
+    "sha256": "f5b510e8ef9c05df92e10505e76d7d7badee6a386ee1eb2d9ac8a0ba108e21fd"
+  },
+  {
+    "release_path": "src/dxcm_case/analysis_extensions.py",
+    "source_name": "analysis_extensions.py",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/src/dxcm_case/analysis_extensions.py",
+    "sha256": "2a62d9b89a54c8cf17c49274845637b74818f1fd43677ee54674c51e8975c31f"
+  },
+  {
+    "release_path": "src/dxcm_case/report_renderer.py",
+    "source_name": "report_renderer.py",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/src/dxcm_case/report_renderer.py",
+    "sha256": "a26f85d83e5ea7f405b2be5cc032552b1b562d7c667ac09f7326d546610f846b"
+  },
+  {
+    "release_path": "src/dxcm_case/__init__.py",
+    "source_name": "__init__.py",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/src/dxcm_case/__init__.py",
+    "sha256": "a94ed8f96403b4eb46bba7764e55834e4e2049ee8c0df5fc56b06901b28f216f"
+  },
+  {
+    "release_path": "src/dxcm_case/pipeline.py",
+    "source_name": "pipeline.py",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/src/dxcm_case/pipeline.py",
+    "sha256": "bf43ccfdf65e1b1859836b87f108d326f933d1a035e0d2f5f79a66965a83d212"
+  },
+  {
+    "release_path": "src/dxcm_case/model_core.py",
+    "source_name": "model_core.py",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/src/dxcm_case/model_core.py",
+    "sha256": "8101c6929ce4136cabcfbccd7a3779d3f28e6e0fdd804ac08431004872709e46"
+  },
+  {
+    "release_path": "data/inputs/source_snapshot.json",
+    "source_name": "source_snapshot.json",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/data/inputs/source_snapshot.json",
+    "sha256": "85214042f100a9ab6f52b789a76e939ea880fbfe4b28bd505db05f920064b73c"
+  },
+  {
+    "release_path": "data/inputs/model_contract.json",
+    "source_name": "model_contract.json",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/data/inputs/model_contract.json",
+    "sha256": "868dd86cbdfe21c3e677533dbeaccb920f60faeecc831d1bb062201aad2e7fb1"
+  },
+  {
+    "release_path": "data/inputs/financial_inputs.json",
+    "source_name": "financial_inputs.json",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/data/inputs/financial_inputs.json",
+    "sha256": "eb20ebe0876b239990dc5878569be8d499827794363fee18365bebb880d5e177"
+  },
+  {
+    "release_path": "data/inputs/digital_evidence_snapshot.json",
+    "source_name": "digital_evidence_snapshot.json",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/data/inputs/digital_evidence_snapshot.json",
+    "sha256": "27384c9bbec39189e9fbf9865cbbce8358b686d47e297755e32691443109b810"
+  },
+  {
+    "release_path": "data/reference_v1/model_results.json",
+    "source_name": "model_results.json",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/data/reference/model_results.json",
+    "sha256": "5728a67bfd381a54caa16319da71eebec711fbfb9e71cba10392750e587ac639"
+  },
+  {
+    "release_path": "data/reference_v1/extra_results.json",
+    "source_name": "extra_results.json",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/data/reference/extra_results.json",
+    "sha256": "d4a394d63ccf663d67ffc55319f262e6606a3d2f73e18be1a0482c098da77912"
+  },
+  {
+    "release_path": "src/research/apple_evidence_review.py",
+    "source_name": "apple_evidence_review.py",
+    "source_relative_path": "source_inventory/extracted/src/research/apple_evidence_review.py",
+    "sha256": "945f4e845f2077c741b7ba66cafe4cbb3ff6b448a677611934ebe997c0622e18"
+  },
+  {
+    "release_path": "src/research/app_registry_overlay.py",
+    "source_name": "app_registry_overlay.py",
+    "source_relative_path": "source_inventory/extracted/src/research/app_registry_overlay.py",
+    "sha256": "70d46325c9521875849cfeded593f60f61e906ffe427921d1c423d0496c122a9"
+  },
+  {
+    "release_path": "config/cgm_apple_app_registry_20261116.json",
+    "source_name": "cgm_apple_app_registry_20261116.json",
+    "source_relative_path": "source_inventory/extracted/config/cgm_apple_app_registry_20261116.json",
+    "sha256": "51982ae9b3809f912dcd95c4c7dcc4713446d3e2f47ab113a142f83fd6e95e6a"
+  },
+  {
+    "release_path": "tests/legacy/test_market_intelligence_v4.py",
+    "source_name": "test_market_intelligence_v4.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tests/test_market_intelligence_v4.py",
+    "sha256": "0e28e43b3e41857f1efbd8912519fed6b528fffa4d6012826c1656f3d89a3b1b"
+  },
+  {
+    "release_path": "tests/legacy/generate_demo_inputs.py",
+    "source_name": "generate_demo_inputs.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tests/generate_demo_inputs.py",
+    "sha256": "2941fa1b43e6ec2c3aa248da857d98aba0acd31a9fb724ef3827e2d7322dd0ae"
+  },
+  {
+    "release_path": "tests/legacy/test_dxcm_pipeline.py",
+    "source_name": "test_dxcm_pipeline.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tests/test_dxcm_pipeline.py",
+    "sha256": "7b75a85b1b9ecfd238f625d20836088ef6f51ce15b061ec942063719abd44e48"
+  },
+  {
+    "release_path": "tests/legacy/test_demand_timeseries_v1.py",
+    "source_name": "test_demand_timeseries_v1.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tests/test_demand_timeseries_v1.py",
+    "sha256": "aaef1f8096f799b6b24cd2554891a68c391d078b20d12a8281595c2c8bf44b17"
+  },
+  {
+    "release_path": "tests/legacy/test_module03_full_mock.py",
+    "source_name": "test_module03_full_mock.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tests/test_module03_full_mock.py",
+    "sha256": "4f2b68937939fcf70380b1e3122d531cfd54630fdefdb86ff7f015a302c33b9b"
+  },
+  {
+    "release_path": "tests/legacy/test_dynamic_discovery.py",
+    "source_name": "test_dynamic_discovery.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tests/test_dynamic_discovery.py",
+    "sha256": "ae6c534fe8013e24338089783063fafeb710d6a3f7ec246a85e2a3ac30bf416f"
+  },
+  {
+    "release_path": "tests/legacy/test_app_screening.py",
+    "source_name": "test_app_screening.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tests/test_app_screening.py",
+    "sha256": "54714e6af58b24ccd26416ceddd6d49fe4fbb89729491b462736da9e0680de10"
+  },
+  {
+    "release_path": "tests/legacy/test_verified_competitive_intelligence.py",
+    "source_name": "test_verified_competitive_intelligence.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tests/test_verified_competitive_intelligence.py",
+    "sha256": "2ca6ae0090ecf7980bda0898671709b965ac4474968f25a23ebb859be0ae4650"
+  },
+  {
+    "release_path": "tests/legacy/test_crossplatform_evidence_v1.py",
+    "source_name": "test_crossplatform_evidence_v1.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tests/test_crossplatform_evidence_v1.py",
+    "sha256": "ed894218c99241303f84ab26384445e30981ce7b6c4469c0149593f0656f9126"
+  },
+  {
+    "release_path": "tests/legacy/test_google_ads_adapter.py",
+    "source_name": "test_google_ads_adapter.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tests/test_google_ads_adapter.py",
+    "sha256": "5d541db77a3324ebc3422eeedd3d376ad13cd03524d0626562b1cbaf6496f878"
+  },
+  {
+    "release_path": "tests/legacy/test_dxcm_financial_analysis.py",
+    "source_name": "test_dxcm_financial_analysis.py",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/tests/test_dxcm_financial_analysis.py",
+    "sha256": "bacd465a79b40d829b1d2840a7680c52454a34926cce9a1a2c7c1cce9c015bac"
+  },
+  {
+    "release_path": "requirements/reference/DXCM_healthcare-equity-research__requirements-module03b.txt",
+    "source_name": "requirements-module03b.txt",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/requirements-module03b.txt",
+    "sha256": "398d9a7ec7c44631b667b6b367f1c7f206416f384f123b5c1c5ce6c4d1f1d2e1"
+  },
+  {
+    "release_path": "requirements/reference/DXCM_healthcare-equity-research__requirements-module03c.txt",
+    "source_name": "requirements-module03c.txt",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/requirements-module03c.txt",
+    "sha256": "b9619770f8d7b5c127558bb1eeebc9b376fd72fc7d450d3ef73af7719987361e"
+  },
+  {
+    "release_path": "requirements/reference/DXCM_healthcare-equity-research__requirements-module03d.txt",
+    "source_name": "requirements-module03d.txt",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/requirements-module03d.txt",
+    "sha256": "6dc410fa868a0ec25cfdb53f3774fd5105ea9ffa46613ca46b9e6fdc223436df"
+  },
+  {
+    "release_path": "requirements/reference/DXCM_healthcare-equity-research__requirements-module03.txt",
+    "source_name": "requirements-module03.txt",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/requirements-module03.txt",
+    "sha256": "7433052dd4a842aa0a97b427e2a70ff6c78e64e316075770bc9be9674dc0b77d"
+  },
+  {
+    "release_path": "requirements/reference/DXCM_healthcare-equity-research__requirements.txt",
+    "source_name": "requirements.txt",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/requirements.txt",
+    "sha256": "354fd68af0d351504c1dae9828b64d5aff5e223771a8295465a87a14c8aac13e"
+  },
+  {
+    "release_path": "requirements/reference/DXCM_healthcare-equity-research__requirements-module03e.txt",
+    "source_name": "requirements-module03e.txt",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/requirements-module03e.txt",
+    "sha256": "fa0f7f1828816786d2509a47cd9e2059b2ae9cd1e310171f5f1f5bff8174efb9"
+  },
+  {
+    "release_path": "requirements/reference/DXCM_V2_Preparation_20261129__requirements-m05v3.txt",
+    "source_name": "requirements-m05v3.txt",
+    "source_relative_path": "source_inventory/extracted/DXCM_V2_Preparation_20261129/requirements-m05v3.txt",
+    "sha256": "75151fd951a9c2a16f4f0a9c42a768c936da0912d1931a52772fad01f4c09ddc"
+  },
+  {
+    "release_path": "requirements/reference/dxcm-equity-research-v1-en__requirements.txt",
+    "source_name": "requirements.txt",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/requirements.txt",
+    "sha256": "36d25e318237b8338fd5bc9b32bf05fed1acb7c7c8cde4f99bb2897d3e77f6f5"
+  },
+  {
+    "release_path": "requirements/reference/dxcm-equity-research-v1-en__requirements-report.txt",
+    "source_name": "requirements-report.txt",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/requirements-report.txt",
+    "sha256": "74bb0aaaf4e91866eda2baa4dd18ccb062410db4a0d28b1dc56bd53c009906b2"
+  },
+  {
+    "release_path": "reports/reference_v1/DXCM_Investment_Report_v1_EN.html",
+    "source_name": "DXCM_Investment_Report_v1_EN.html",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/reports/DXCM_Investment_Report_v1_EN.html",
+    "sha256": "7e47dceaba1ce40d847260cf1a0894b26918683b7e976bd88996693d28295d54"
+  },
+  {
+    "release_path": "reports/reference_v1/DXCM_Investment_Report_v1_EN.pdf",
+    "source_name": "DXCM_Investment_Report_v1_EN.pdf",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/reports/DXCM_Investment_Report_v1_EN.pdf",
+    "sha256": "4ccccbf3f037f86bfad0845bdc7266ee41e2cdaf5080f91459fb4aa3028d67e5"
+  },
+  {
+    "release_path": "reports/reference_v1/DXCM_Investment_Model_v1_EN.xlsx",
+    "source_name": "DXCM_Investment_Model_v1_EN.xlsx",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/reports/DXCM_Investment_Model_v1_EN.xlsx",
+    "sha256": "4468c565306458550d9c3f498cb6a962bed95b04d684b2097f3daa219d6b6538"
+  },
+  {
+    "release_path": "reports/reference_v1/DXCM_Investment_Report_v1_EN.md",
+    "source_name": "DXCM_Investment_Report_v1_EN.md",
+    "source_relative_path": "source_inventory/extracted/dxcm-equity-research-v1-en/reports/DXCM_Investment_Report_v1_EN.md",
+    "sha256": "4cf870abf2e7d66f5038cc2d6ea38ecb0a110a1b754d98270b6a4ed26c263d8b"
+  },
+  {
+    "release_path": "reports/operating_bridge_prior/V2_Operating_Scenarios.png",
+    "source_name": "V2_Operating_Scenarios.png",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/reports/v2/V2_Operating_Scenarios.png",
+    "sha256": "6542a9d3702119185a3850f5bd3c1172ca33cde7e6cb4b86b157504fd846903f"
+  },
+  {
+    "release_path": "reports/operating_bridge_prior/V2_Structural_Sensitivity.csv",
+    "source_name": "V2_Structural_Sensitivity.csv",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/reports/v2/V2_Structural_Sensitivity.csv",
+    "sha256": "0c32ce6cd3335454f3e7c2574dddbc75ad59273665c7646923fc687abd10efe7"
+  },
+  {
+    "release_path": "reports/operating_bridge_prior/DXCM_V2_01_Operating_Evidence_Report.md",
+    "source_name": "DXCM_V2_01_Operating_Evidence_Report.md",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/reports/v2/DXCM_V2_01_Operating_Evidence_Report.md",
+    "sha256": "97a35ae902f3db0da2758137672f530071293abe31a335ac72b2ceaf04682d1e"
+  },
+  {
+    "release_path": "reports/operating_bridge_prior/V2_Price_Requirements.csv",
+    "source_name": "V2_Price_Requirements.csv",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/reports/v2/V2_Price_Requirements.csv",
+    "sha256": "1eff0ed16a79e1e7a073c75b44781a1a4730f90ba243206b22f35446bc70ce20"
+  },
+  {
+    "release_path": "reports/operating_bridge_prior/V2_Scenario_Summary.csv",
+    "source_name": "V2_Scenario_Summary.csv",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/reports/v2/V2_Scenario_Summary.csv",
+    "sha256": "5bdf52d65f0e14e792727ab0d32921255423ee645a8939a207b88f3c257e314b"
+  },
+  {
+    "release_path": "reports/operating_bridge_prior/V2_Quarterly_Outlook.csv",
+    "source_name": "V2_Quarterly_Outlook.csv",
+    "source_relative_path": "source_inventory/extracted/dxcm-v2-01-operating-evidence/reports/v2/V2_Quarterly_Outlook.csv",
+    "sha256": "ca5ef98808043edd9d83b36e6b8d16f1eb2ea3167907cea7ad72fdf3a7612424"
+  },
+  {
+    "release_path": "reports/financial_history/01_financial_data_qa.html",
+    "source_name": "01_financial_data_qa (1).html",
+    "source_relative_path": "source_inventory/materialized/RAD practice/01_financial_data_qa (1).html",
+    "sha256": "dd6539e6da12b80af993d9ed4f0a8fde7d2fff0f3716aa5bbc0dc94950498d7a"
+  },
+  {
+    "release_path": "reports/financial_history/02_business_and_financial_analysis.html",
+    "source_name": "02_business_and_financial_analysis (2).html",
+    "source_relative_path": "source_inventory/materialized/RAD practice/02_business_and_financial_analysis (2).html",
+    "sha256": "b77f7d026b8c723e3bd4f8e8b2645a036c95f1d7342a2ffdfaf3f621b952050a"
+  },
+  {
+    "release_path": "reports/operating_bridge_prior/08_full_scope_report.html",
+    "source_name": "08_dxcm_digital_operating_bridge_v2_1_full_scope (2).html",
+    "source_relative_path": "source_inventory/materialized/RAD practice/08_dxcm_digital_operating_bridge_v2_1_full_scope (2).html",
+    "sha256": "acc5613ac071577999f8fd2c208a94087deba57adc4e1a8770666fb0eba0b953"
+  },
+  {
+    "release_path": "notebooks/01_dxcm_financial_data_preparation.ipynb",
+    "source_name": "01_dxcm_financial_data_preparation(1).ipynb",
+    "source_relative_path": "source_inventory/materialized/RAD practice/01_dxcm_financial_data_preparation(1).ipynb",
+    "sha256": "b48c98292bce47f47a7f357295fad413d470854390a8c60ac6f4c5eba1363525"
+  },
+  {
+    "release_path": "notebooks/01_financial_data_qa.ipynb",
+    "source_name": "01_financial_data_qa.ipynb",
+    "source_relative_path": "source_inventory/materialized/RAD practice/01_financial_data_qa.ipynb",
+    "sha256": "a900e5593eaf3fb25bd07817c4b57a38f99a98b673c859e6862628a9b36b0190"
+  },
+  {
+    "release_path": "notebooks/02_business_and_financial_analysis.ipynb",
+    "source_name": "02_business_and_financial_analysis.ipynb",
+    "source_relative_path": "source_inventory/materialized/RAD practice/02_business_and_financial_analysis.ipynb",
+    "sha256": "bc28d5b391c46235481bda6ae1f4ea000b9f83a901ace6805aa76fce32d5e398"
+  },
+  {
+    "release_path": "notebooks/02b_dxcm_excel_report.ipynb",
+    "source_name": "02b_dxcm_excel_report.ipynb",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/notebooks/02b_dxcm_excel_report.ipynb",
+    "sha256": "a8677af5ea25ff2df022dd7a1cfc6fdf462fe4efaed682efb32523a74a10d709"
+  },
+  {
+    "release_path": "notebooks/03_competitive_demand_v31_offline_60m.ipynb",
+    "source_name": "03_competitive_demand_v31_offline_60m.ipynb",
+    "source_relative_path": "source_inventory/materialized/RAD practice/03_competitive_demand_v31_offline_60m.ipynb",
+    "sha256": "ced053ae745681f7f5b935d5e312ed0ae0418da73f668b8a0d6e20efa10b279f"
+  },
+  {
+    "release_path": "notebooks/03b_us_revenue_bridge_v1.ipynb",
+    "source_name": "03b_us_revenue_bridge_v1.ipynb",
+    "source_relative_path": "source_inventory/materialized/03b_us_revenue_bridge_v1.ipynb",
+    "sha256": "55b1642a8c594942b54d7248a3855855fb4fc3676dcbf56998499cb5d8022093"
+  },
+  {
+    "release_path": "notebooks/03c_verified_competitive_intelligence.ipynb",
+    "source_name": "03c_verified_competitive_intelligence.ipynb",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/notebooks/03c_verified_competitive_intelligence.ipynb",
+    "sha256": "96338aead7ed34813ae4644e5e46e84858c004e04cb1e1bb8adbe414724d066f"
+  },
+  {
+    "release_path": "notebooks/03d_comparative_demand_timeseries.ipynb",
+    "source_name": "03d_comparative_demand_timeseries.ipynb",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/notebooks/03d_comparative_demand_timeseries.ipynb",
+    "sha256": "07bbb26fe9b4a55374712eaebbafbf88150b893dc17aebf44bc79502fdc7833a"
+  },
+  {
+    "release_path": "notebooks/03e_crossplatform_evidence.ipynb",
+    "source_name": "03e_crossplatform_evidence.ipynb",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/notebooks/03e_crossplatform_evidence.ipynb",
+    "sha256": "266ff3c60bbb6776f02748a4c9af58838f1e7e7f493bd10f10a212e7272b03cf"
+  },
+  {
+    "release_path": "notebooks/03e_verified_app_registry.ipynb",
+    "source_name": "03e_verified_app_registry.ipynb",
+    "source_relative_path": "source_inventory/extracted/notebooks/03e_verified_app_registry.ipynb",
+    "sha256": "1d76ba4d03b99fb9ba2f253bb997be1e84c8ed07b07f91569eb4be8b2baa949a"
+  },
+  {
+    "release_path": "notebooks/03e_review_apple_evidence.ipynb",
+    "source_name": "03e_review_apple_evidence.ipynb",
+    "source_relative_path": "source_inventory/extracted/notebooks/03e_review_apple_evidence.ipynb",
+    "sha256": "3d0836d1afdb9fb41db0415bf47f6418c14e4a08ae5a83091fbbba5f3402ec04"
+  },
+  {
+    "release_path": "notebooks/03f_youtube_full_scope_v4.ipynb",
+    "source_name": "03f_youtube_full_scope_v4.ipynb",
+    "source_relative_path": "source_inventory/materialized/03f_youtube_full_scope_v4.ipynb",
+    "sha256": "aa1ce5d8244355f80dd5d793f82ce71233c86494f600dca0216fd2392f9a8a8d"
+  },
+  {
+    "release_path": "notebooks/03g_appkittie_v2_3.ipynb",
+    "source_name": "03g_appkittie_v2_3.ipynb",
+    "source_relative_path": "source_inventory/materialized/03g_appkittie_v2_3.ipynb",
+    "sha256": "a2dd07fc6923080a731dd870a24d139f4f420833cb424a04a2891d564c2f2e5c"
+  },
+  {
+    "release_path": "notebooks/04_dxcm_joint_feature_pipeline_v3_1_full_scope.ipynb",
+    "source_name": "04_dxcm_joint_feature_pipeline_v3_1_full_scope.ipynb",
+    "source_relative_path": "source_inventory/materialized/04_dxcm_joint_feature_pipeline_v3_1_full_scope.ipynb",
+    "sha256": "8b8a1d87e355a46996cad5e85378e470af53d3d086466c4b1e03504341c88450"
+  },
+  {
+    "release_path": "notebooks/04B_dxcm_feature_evidence_alpha_lab.ipynb",
+    "source_name": "04B_dxcm_feature_evidence_alpha_lab.ipynb",
+    "source_relative_path": "source_inventory/materialized/04B_dxcm_feature_evidence_alpha_lab.ipynb",
+    "sha256": "504e34e9be4cdaf19f5747ea2f281fa7547e86b1f427d3a157a2e793b0044682"
+  },
+  {
+    "release_path": "notebooks/05_dxcm_multisource_forecast_v3.ipynb",
+    "source_name": "05_dxcm_multisource_forecast_v3.ipynb",
+    "source_relative_path": "source_inventory/materialized/05_dxcm_multisource_forecast_v3.ipynb",
+    "sha256": "900b07598934f095cd3a4542c4a2b691fe5873e93a87c4d1ceef491cbb88c366"
+  },
+  {
+    "release_path": "notebooks/05B_dxcm_search_increment_v1.ipynb",
+    "source_name": "05B_dxcm_search_increment_v1.ipynb",
+    "source_relative_path": "source_inventory/materialized/RAD practice/05B_dxcm_search_increment_v1.ipynb",
+    "sha256": "5ec574c62164916d2856be3cbcba238fd70e1b3781372b3b0d43bf645a148da0"
+  },
+  {
+    "release_path": "notebooks/05C_dxcm_midpoint_existing_data_vs_v1.ipynb",
+    "source_name": "05C_dxcm_midpoint_existing_data_vs_v1.ipynb",
+    "source_relative_path": "source_inventory/materialized/05C_dxcm_midpoint_existing_data_vs_v1.ipynb",
+    "sha256": "51a03a7e06fc8533142cf46cbfa910ed53ec45ae58cc8f9b4d65bcf10e22eb25"
+  },
+  {
+    "release_path": "notebooks/05D_dxcm_joint_feature_model.ipynb",
+    "source_name": "05D_dxcm_joint_feature_model.ipynb",
+    "source_relative_path": "recovered/q4/05D_dxcm_joint_feature_model.ipynb",
+    "sha256": "5cf77dd212ff028b88ca7c0b041190d32feba27c4a8d32740ad25f4df939b0ed"
+  },
+  {
+    "release_path": "notebooks/06_07_dxcm_investment_case_v1_original_project.ipynb",
+    "source_name": "06_07_dxcm_investment_case_v1_original_project.ipynb",
+    "source_relative_path": "source_inventory/materialized/06_07_dxcm_investment_case_v1_original_project.ipynb",
+    "sha256": "77fb88c6f46530d77ac8b79355f511f39af6ab76c111e821248ad6da0f8961a5"
+  },
+  {
+    "release_path": "notebooks/08_dxcm_digital_operating_bridge_v2_1_full_scope.ipynb",
+    "source_name": "08_dxcm_digital_operating_bridge_v2_1_full_scope.ipynb",
+    "source_relative_path": "source_inventory/materialized/08_dxcm_digital_operating_bridge_v2_1_full_scope.ipynb",
+    "sha256": "f9423cf9a77e581d2c9c508fe98e336ccc79eff6275f6bd67b8f0d819a444633"
+  },
+  {
+    "release_path": "notebooks/reference/03_dynamic_market_discovery.ipynb",
+    "source_name": "03_dynamic_market_discovery.ipynb",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/notebooks/03_dynamic_market_discovery.ipynb",
+    "sha256": "734bfa8a3c11f20f03fa1641e25d353b4692d55ab1692230a1954acdffc51923"
+  },
+  {
+    "release_path": "notebooks/reference/03a_google_ads_oauth_setup.ipynb",
+    "source_name": "03a_google_ads_oauth_setup.ipynb",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/notebooks/03a_google_ads_oauth_setup.ipynb",
+    "sha256": "c544c54b2722383cb680ec73eee9e0e1faff34276a4e84ac42d90c996138fad6"
+  },
+  {
+    "release_path": "notebooks/reference/03b_cgm_market_intelligence.ipynb",
+    "source_name": "03b_cgm_market_intelligence.ipynb",
+    "source_relative_path": "source_inventory/extracted/DXCM_healthcare-equity-research/notebooks/03b_cgm_market_intelligence.ipynb",
+    "sha256": "b7226ef6bb468f8cda2bbcc5dd38999b90856ac43d67cd13f5b3113e7570f356"
+  },
+  {
+    "release_path": "data/model_results/05D_retained_by_source.csv",
+    "source_name": "05D_retained_by_source.csv",
+    "source_relative_path": "recovered/long_history/results/05D_retained_by_source.csv",
+    "sha256": "f3882bb59662e62f11e9787940a364e56134bc8aff8f8a86ad008fbf1f8aa4f2"
+  },
+  {
+    "release_path": "data/model_results/05D_pretest_target_associations.csv",
+    "source_name": "05D_pretest_target_associations.csv",
+    "source_relative_path": "recovered/long_history/results/05D_pretest_target_associations.csv",
+    "sha256": "dd73c42e1bcb48517013e9ca8ca64d05d2c01f30aaebdef1922c521b33b982ff"
+  },
+  {
+    "release_path": "data/model_results/05D_data_refresh_comparison.csv",
+    "source_name": "05D_data_refresh_comparison.csv",
+    "source_relative_path": "recovered/long_history/results/05D_data_refresh_comparison.csv",
+    "sha256": "5bd5787a2d97ff0011e65748ebbae4c6084a15c9a3c8b31bf46b43b5f8850e93"
+  },
+  {
+    "release_path": "data/model_results/05D_feature_quarterly_changes.csv",
+    "source_name": "05D_feature_quarterly_changes.csv",
+    "source_relative_path": "recovered/long_history/results/05D_feature_quarterly_changes.csv",
+    "sha256": "6e9fcb1bb70615e88139bcf363834298322e67c7472593210b53b4c280004e79"
+  },
+  {
+    "release_path": "data/model_results/05D_badge_plans.csv",
+    "source_name": "05D_badge_plans.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_plans.csv",
+    "sha256": "5c7abf088e6c31a3c061c71a64220c59cac89c70720f0cfecc1a8ca6cc640d3b"
+  },
+  {
+    "release_path": "data/model_results/05D_model_diagnostics.csv",
+    "source_name": "05D_model_diagnostics.csv",
+    "source_relative_path": "recovered/long_history/results/05D_model_diagnostics.csv",
+    "sha256": "3341bc2b69bed095d8e7fa46d451b98e323b1ffaca4471c7f7001b1a21ca3801"
+  },
+  {
+    "release_path": "data/model_results/05D_keepa_mapping_audit.csv",
+    "source_name": "05D_keepa_mapping_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_keepa_mapping_audit.csv",
+    "sha256": "dea0caa37a2892349fbce2982f5cbaca5edd4342922186d78abb3c100c22db77"
+  },
+  {
+    "release_path": "data/model_results/05D_frozen_feature_plans.csv",
+    "source_name": "05D_frozen_feature_plans.csv",
+    "source_relative_path": "recovered/long_history/results/05D_frozen_feature_plans.csv",
+    "sha256": "678b5a6a1743c39e5b0a9b1bd00173c659485abda95e2621f1e3d718b7ef7c03"
+  },
+  {
+    "release_path": "data/model_results/05D_youtube_quarterly_refresh_changes.csv",
+    "source_name": "05D_youtube_quarterly_refresh_changes.csv",
+    "source_relative_path": "recovered/long_history/results/05D_youtube_quarterly_refresh_changes.csv",
+    "sha256": "28af40ea3d2b5c61efa4ed5e5867baff86ecdb24011ac26ff1cdd003a6f14c2f"
+  },
+  {
+    "release_path": "data/model_results/05D_appkittie_metric_candidate_audit.csv",
+    "source_name": "05D_appkittie_metric_candidate_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_appkittie_metric_candidate_audit.csv",
+    "sha256": "ab2a81b27474ae16ef4d69c3d2d6841097e28b726f144b1c3f4e22546b2054d5"
+  },
+  {
+    "release_path": "data/model_results/05D_badge_scores.csv",
+    "source_name": "05D_badge_scores.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_scores.csv",
+    "sha256": "9057d1ad93e4b553c4998e74b7a316fa4b8ab0b40e7532b5c5632b489fafe9bc"
+  },
+  {
+    "release_path": "data/model_results/05D_selection_path.csv",
+    "source_name": "05D_selection_path.csv",
+    "source_relative_path": "recovered/long_history/results/05D_selection_path.csv",
+    "sha256": "57b8ba274dba7c120243245502a0e98d73341db0d764037d4eb4c22c6f973cf6"
+  },
+  {
+    "release_path": "data/model_results/05D_review_replay_differences.csv",
+    "source_name": "05D_review_replay_differences.csv",
+    "source_relative_path": "recovered/long_history/results/05D_review_replay_differences.csv",
+    "sha256": "111da800326770e4951487dd863814435f718ad2c58c3747f73b7d5eb70c940d"
+  },
+  {
+    "release_path": "data/model_results/05D_pretest_feature_correlations.csv",
+    "source_name": "05D_pretest_feature_correlations.csv",
+    "source_relative_path": "recovered/long_history/results/05D_pretest_feature_correlations.csv",
+    "sha256": "dfc93a9556278b1d7c52d46c4832f480ccd9e8bf130023e3eb3a38f4aab060a1"
+  },
+  {
+    "release_path": "data/model_results/05D_keepa_monthly_audit.csv",
+    "source_name": "05D_keepa_monthly_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_keepa_monthly_audit.csv",
+    "sha256": "cf2b55ef59255781115f384afe3319ec4572813759ba925ca1477891bae1f1b9"
+  },
+  {
+    "release_path": "data/model_results/05D_common_sample_ledger.csv",
+    "source_name": "05D_common_sample_ledger.csv",
+    "source_relative_path": "recovered/long_history/results/05D_common_sample_ledger.csv",
+    "sha256": "9f51f7f579a430b6dd2a3e708ec84294f3d99f5730a57f463e0cc4a34afe920d"
+  },
+  {
+    "release_path": "data/model_results/05D_data_refresh_feature_retention.csv",
+    "source_name": "05D_data_refresh_feature_retention.csv",
+    "source_relative_path": "recovered/long_history/results/05D_data_refresh_feature_retention.csv",
+    "sha256": "6462a8b05fcf7a0aea476d1baf7fb350b285ebe307fe60d14afe2a86d9ae64c1"
+  },
+  {
+    "release_path": "data/model_results/05D_current_feature_definitions.csv",
+    "source_name": "05D_current_feature_definitions.csv",
+    "source_relative_path": "recovered/long_history/results/05D_current_feature_definitions.csv",
+    "sha256": "c8b53b3eff1f84b9bc95646f766b5a4461fc27fd6daee06debf7ca57ce829795"
+  },
+  {
+    "release_path": "data/model_results/05D_Q2_Q3_scores.csv",
+    "source_name": "05D_Q2_Q3_scores.csv",
+    "source_relative_path": "recovered/long_history/results/05D_Q2_Q3_scores.csv",
+    "sha256": "bcc11280d48b570f3bb7a91dbd8c436d4649f83b29fe0abfb29519e44fdc7c4e"
+  },
+  {
+    "release_path": "data/model_results/05D_matched_gains.csv",
+    "source_name": "05D_matched_gains.csv",
+    "source_relative_path": "recovered/long_history/results/05D_matched_gains.csv",
+    "sha256": "5775084a3a551a6aab87b8e33786371eeb83f4d716e51761ab96a902843daa40"
+  },
+  {
+    "release_path": "data/model_results/05D_forward_forecasts.csv",
+    "source_name": "05D_forward_forecasts.csv",
+    "source_relative_path": "recovered/long_history/results/05D_forward_forecasts.csv",
+    "sha256": "9efedbfc4877179000fe5a780296597a09c1b2e8238bd8b9d3a7ecbfa6fb47a5"
+  },
+  {
+    "release_path": "data/model_results/05D_data_refresh_predictions.csv",
+    "source_name": "05D_data_refresh_predictions.csv",
+    "source_relative_path": "recovered/long_history/results/05D_data_refresh_predictions.csv",
+    "sha256": "c93026a6e61fe665e957d1e24a737d4cd94e3576780c7541a8582414e2ef7981"
+  },
+  {
+    "release_path": "data/model_results/05D_badge_status.csv",
+    "source_name": "05D_badge_status.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_status.csv",
+    "sha256": "1ac1decfa39af2be03d5da95dba6d14e6a3d9fb46241d4b04be7bfe908dbfe7a"
+  },
+  {
+    "release_path": "data/model_results/05D_keepa_product_coverage.csv",
+    "source_name": "05D_keepa_product_coverage.csv",
+    "source_relative_path": "recovered/long_history/results/05D_keepa_product_coverage.csv",
+    "sha256": "fd842f6c67cc7fca469adcc367ded27ed0c42d7ef532953660abb91ced10720a"
+  },
+  {
+    "release_path": "data/model_results/05D_run_receipt.json",
+    "source_name": "05D_run_receipt.json",
+    "source_relative_path": "recovered/long_history/results/05D_run_receipt.json",
+    "sha256": "6382af3a38fbedc47e63291c7409d592e7700d286f3d85baf811474d798567b1"
+  },
+  {
+    "release_path": "data/model_results/05D_short_window_candidate_eligibility.csv",
+    "source_name": "05D_short_window_candidate_eligibility.csv",
+    "source_relative_path": "recovered/long_history/results/05D_short_window_candidate_eligibility.csv",
+    "sha256": "0ce366ac5439eb27a0f6caabbfcb059b6a35a7a4c76639479de0c3139906001c"
+  },
+  {
+    "release_path": "data/model_results/05D_timing.csv",
+    "source_name": "05D_timing.csv",
+    "source_relative_path": "recovered/long_history/results/05D_timing.csv",
+    "sha256": "82d3ffc344ac8db84c638242f3bbe0d15cde89bb9caaacc1d32ca8b5b81dd5e5"
+  },
+  {
+    "release_path": "data/model_results/05D_badge_outer.csv",
+    "source_name": "05D_badge_outer.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_outer.csv",
+    "sha256": "8da1e1ddd80a2dd4ec7da4b48fe7fd8e2697a7e550e3c656f009bea957dcbb5a"
+  },
+  {
+    "release_path": "data/model_results/05D_history_design_preflight.csv",
+    "source_name": "05D_history_design_preflight.csv",
+    "source_relative_path": "recovered/long_history/results/05D_history_design_preflight.csv",
+    "sha256": "53f59a070a1c8aeddc73f7ea39e3fd2e6c168345909d87af79671c36c9a298d2"
+  },
+  {
+    "release_path": "data/model_results/05D_appkittie_monthly_candidate_values.csv",
+    "source_name": "05D_appkittie_monthly_candidate_values.csv",
+    "source_relative_path": "recovered/long_history/results/05D_appkittie_monthly_candidate_values.csv",
+    "sha256": "5b566aae744d23149b99d4baf923513394447df09a02706ddf7817cf1755784d"
+  },
+  {
+    "release_path": "data/model_results/05D_badge_timing.csv",
+    "source_name": "05D_badge_timing.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_timing.csv",
+    "sha256": "613b9acb34f9f674a0ba967bc1606dd3bb66626e93c307a071183a3cb5688780"
+  },
+  {
+    "release_path": "data/model_results/05D_review_paired_summary.csv",
+    "source_name": "05D_review_paired_summary.csv",
+    "source_relative_path": "recovered/long_history/results/05D_review_paired_summary.csv",
+    "sha256": "2c7346636bcc5ba32c47bd9d76d29823caa64ac108a103caa5a21b940d45e48d"
+  },
+  {
+    "release_path": "data/model_results/05D_badge_confirmation.csv",
+    "source_name": "05D_badge_confirmation.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_confirmation.csv",
+    "sha256": "de8224d9e0ece3ea6a1feeec8453bd0b67346a4bde8187b533a1624c8be06aa5"
+  },
+  {
+    "release_path": "data/model_results/05D_input_dictionary.csv",
+    "source_name": "05D_input_dictionary.csv",
+    "source_relative_path": "recovered/long_history/results/05D_input_dictionary.csv",
+    "sha256": "c8b53b3eff1f84b9bc95646f766b5a4461fc27fd6daee06debf7ca57ce829795"
+  },
+  {
+    "release_path": "data/model_results/05D_current_source_status.csv",
+    "source_name": "05D_current_source_status.csv",
+    "source_relative_path": "recovered/long_history/results/05D_current_source_status.csv",
+    "sha256": "7ef33f8f1813867d95f4874f1e19ba67f17cd0a1f5a10560361e6be4d282bbef"
+  },
+  {
+    "release_path": "data/model_results/05D_history_design.csv",
+    "source_name": "05D_history_design.csv",
+    "source_relative_path": "recovered/long_history/results/05D_history_design.csv",
+    "sha256": "13a009ad3a0eb582f52c9c17d5a5b790e9f36ca4947d993045ef25dba8218662"
+  },
+  {
+    "release_path": "data/model_results/05D_data_refresh_quarterly_metrics.csv",
+    "source_name": "05D_data_refresh_quarterly_metrics.csv",
+    "source_relative_path": "recovered/long_history/results/05D_data_refresh_quarterly_metrics.csv",
+    "sha256": "085bfe3887183ccf5e415960d737554268a81a928cd83bdad3275c5ea95c1e89"
+  },
+  {
+    "release_path": "data/model_results/05D_selection_trials.csv",
+    "source_name": "05D_selection_trials.csv",
+    "source_relative_path": "recovered/long_history/results/05D_selection_trials.csv",
+    "sha256": "426e9ee14af930462b949ad30c8d992786c0e1c30aa59e7ef2d3cb9f0f1e4472"
+  },
+  {
+    "release_path": "data/model_results/05D_outer_scores.csv",
+    "source_name": "05D_outer_scores.csv",
+    "source_relative_path": "recovered/long_history/results/05D_outer_scores.csv",
+    "sha256": "b21a6db6396c8fb452c6ba4a6a1ee1579724dc124d37fe6d21df0a1ebe65dbb4"
+  },
+  {
+    "release_path": "data/model_results/05D_input_provenance.json",
+    "source_name": "05D_input_provenance.json",
+    "source_relative_path": "recovered/long_history/results/05D_input_provenance.json",
+    "sha256": "09c6ac388aabee304dacd4e4ae79e88d75a4de73044ecd71f28b98faf2db16a7"
+  },
+  {
+    "release_path": "data/model_results/05D_source_removal.csv",
+    "source_name": "05D_source_removal.csv",
+    "source_relative_path": "recovered/long_history/results/05D_source_removal.csv",
+    "sha256": "477eda3d8cdfc4436bf8f4d8a5e41124109e1e6a1c6208ed0189a83eefc8f448"
+  },
+  {
+    "release_path": "data/model_results/05D_raw_metric_audit.csv",
+    "source_name": "05D_raw_metric_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_raw_metric_audit.csv",
+    "sha256": "be3ecf64a8d3912f8f9a6e9cfae60696570139125a4efd733f491dba3c16a2de"
+  },
+  {
+    "release_path": "data/model_results/05D_youtube_collection_status.csv",
+    "source_name": "05D_youtube_collection_status.csv",
+    "source_relative_path": "recovered/long_history/results/05D_youtube_collection_status.csv",
+    "sha256": "b064c5f0cb00ce85cffc0430f089b89a504587289f278e1bea3a76caed18b0ce"
+  },
+  {
+    "release_path": "data/model_results/05D_candidate_eligibility.csv",
+    "source_name": "05D_candidate_eligibility.csv",
+    "source_relative_path": "recovered/long_history/results/05D_candidate_eligibility.csv",
+    "sha256": "568ef0d8a3d15e17e2e29aa15ff0c56c40e362fe40c2b80648dab88f7b55b1ad"
+  },
+  {
+    "release_path": "data/model_results/05D_pre_fit_history.csv",
+    "source_name": "05D_pre_fit_history.csv",
+    "source_relative_path": "recovered/long_history/results/05D_pre_fit_history.csv",
+    "sha256": "9caca554dc872e9a198594635959b8d6c3e97e0c9ffac28e0af0893dc385b228"
+  },
+  {
+    "release_path": "data/model_results/05D_retention_stability.csv",
+    "source_name": "05D_retention_stability.csv",
+    "source_relative_path": "recovered/long_history/results/05D_retention_stability.csv",
+    "sha256": "c77dfd0de2e2afdc03f084cb49045d4198920a5ad80f35da79582b00992c4baa"
+  },
+  {
+    "release_path": "data/model_results/05D_badge_comparison.csv",
+    "source_name": "05D_badge_comparison.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_comparison.csv",
+    "sha256": "8f7bfbd4de5dcf4daf83ba72afebe0c8e6e6f98592b58b386d72bf14c47b08ea"
+  },
+  {
+    "release_path": "data/model_results/05D_data_refresh_source_status.csv",
+    "source_name": "05D_data_refresh_source_status.csv",
+    "source_relative_path": "recovered/long_history/results/05D_data_refresh_source_status.csv",
+    "sha256": "7ef33f8f1813867d95f4874f1e19ba67f17cd0a1f5a10560361e6be4d282bbef"
+  },
+  {
+    "release_path": "data/model_results/05D_badge_diagnostics.csv",
+    "source_name": "05D_badge_diagnostics.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_diagnostics.csv",
+    "sha256": "62f6208f05010c7a70a0aee56c00f2289aff5ad83e3378311082ad4976060014"
+  },
+  {
+    "release_path": "data/model_results/05D_review_interval_scores.csv",
+    "source_name": "05D_review_interval_scores.csv",
+    "source_relative_path": "recovered/long_history/results/05D_review_interval_scores.csv",
+    "sha256": "8d8f19b0ef7ee134027cfd187f56a68a607691494eaa8f24f999c64cef2570f9"
+  },
+  {
+    "release_path": "data/model_results/05D_input_financial.csv",
+    "source_name": "05D_input_financial.csv",
+    "source_relative_path": "recovered/long_history/results/05D_input_financial.csv",
+    "sha256": "10527da7c06adb967f46530bcf5d7dd2eda4f75f1b85decb629972d408242ada"
+  },
+  {
+    "release_path": "data/model_results/05D_keepa_feature_audit.csv",
+    "source_name": "05D_keepa_feature_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_keepa_feature_audit.csv",
+    "sha256": "e5c4a327aa80330fd9f84d74bdc9c5811a313ec0921f5ada0792deae36c2b9f5"
+  },
+  {
+    "release_path": "data/model_results/05D_keepa_coverage.csv",
+    "source_name": "05D_keepa_coverage.csv",
+    "source_relative_path": "recovered/long_history/results/05D_keepa_coverage.csv",
+    "sha256": "3690b4d9dd901ddda01af43cb9ac96e55730ce49549cc13cb03b935bc5f1010d"
+  },
+  {
+    "release_path": "data/model_results/05D_feature_dictionary.csv",
+    "source_name": "05D_feature_dictionary.csv",
+    "source_relative_path": "recovered/long_history/results/05D_feature_dictionary.csv",
+    "sha256": "5725a43660b48eb605d5f42c9ecd026d99bc1128c1cbc305c6518f2f586fb9de"
+  },
+  {
+    "release_path": "data/model_results/05D_input_quarterly.csv",
+    "source_name": "05D_input_quarterly.csv",
+    "source_relative_path": "recovered/long_history/results/05D_input_quarterly.csv",
+    "sha256": "9aef45bcb4cfbb9f1e08274d483196fe4c96bdef2024f1ee76f3c5b73ea73413"
+  },
+  {
+    "release_path": "data/model_results/05D_selection_contexts.csv",
+    "source_name": "05D_selection_contexts.csv",
+    "source_relative_path": "recovered/long_history/results/05D_selection_contexts.csv",
+    "sha256": "608219afdb78b7b6009412c7c3ba108630657600f70044178d043e4997b71de4"
+  },
+  {
+    "release_path": "data/model_results/05D_Q2_Q3_confirmation.csv",
+    "source_name": "05D_Q2_Q3_confirmation.csv",
+    "source_relative_path": "recovered/long_history/results/05D_Q2_Q3_confirmation.csv",
+    "sha256": "a3925f119c24772c41962869b3ccdbfb990951fd4291e6a91a0ce3147f1153ef"
+  },
+  {
+    "release_path": "data/model_results/05D_appkittie_intended_app_audit.csv",
+    "source_name": "05D_appkittie_intended_app_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_appkittie_intended_app_audit.csv",
+    "sha256": "9479de54b0d969064245f782023b8b5bb6b881dfdfa3aeed6e924bb0afca3639"
+  },
+  {
+    "release_path": "data/model_results/05D_badge_forward.csv",
+    "source_name": "05D_badge_forward.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_forward.csv",
+    "sha256": "049aee52ca6a9ae82b572938cf3f81cf5601c20adb208e303d6580755d77f317"
+  },
+  {
+    "release_path": "data/model_results/05D_appkittie_quarterly_candidate_values.csv",
+    "source_name": "05D_appkittie_quarterly_candidate_values.csv",
+    "source_relative_path": "recovered/long_history/results/05D_appkittie_quarterly_candidate_values.csv",
+    "sha256": "3c84aaf9e33eb0337de82b64acd2b18a155f04933cf308d48de3573ef76a45a7"
+  },
+  {
+    "release_path": "data/model_results/05D_short_window_common_sample_ledger.csv",
+    "source_name": "05D_short_window_common_sample_ledger.csv",
+    "source_relative_path": "recovered/long_history/results/05D_short_window_common_sample_ledger.csv",
+    "sha256": "10326feac58f098d4535e4f85c1d3b2d3200cd7d450f2aff7e8a53af60312f84"
+  },
+  {
+    "release_path": "data/model_results/05D_pretest_feature_statistics.csv",
+    "source_name": "05D_pretest_feature_statistics.csv",
+    "source_relative_path": "recovered/long_history/results/05D_pretest_feature_statistics.csv",
+    "sha256": "6bc0d008e3895f0540589dd1df1c1c1108fc9eae6ecddbd9f344734f55c58a83"
+  },
+  {
+    "release_path": "data/model_results/05D_outer_predictions.csv",
+    "source_name": "05D_outer_predictions.csv",
+    "source_relative_path": "recovered/long_history/results/05D_outer_predictions.csv",
+    "sha256": "e651a660afc93323e55a8a407b5c6f84c0bfe316b0448543d7047cffa57686cd"
+  },
+  {
+    "release_path": "data/model_inputs/05D_input_quarterly.csv",
+    "source_name": "05D_input_quarterly.csv",
+    "source_relative_path": "recovered/long_history/results/05D_input_quarterly.csv",
+    "sha256": "9aef45bcb4cfbb9f1e08274d483196fe4c96bdef2024f1ee76f3c5b73ea73413"
+  },
+  {
+    "release_path": "data/model_inputs/05D_input_financial.csv",
+    "source_name": "05D_input_financial.csv",
+    "source_relative_path": "recovered/long_history/results/05D_input_financial.csv",
+    "sha256": "10527da7c06adb967f46530bcf5d7dd2eda4f75f1b85decb629972d408242ada"
+  },
+  {
+    "release_path": "data/model_inputs/05D_input_dictionary.csv",
+    "source_name": "05D_input_dictionary.csv",
+    "source_relative_path": "recovered/long_history/results/05D_input_dictionary.csv",
+    "sha256": "c8b53b3eff1f84b9bc95646f766b5a4461fc27fd6daee06debf7ca57ce829795"
+  },
+  {
+    "release_path": "data/model_inputs/05D_input_provenance.json",
+    "source_name": "05D_input_provenance.json",
+    "source_relative_path": "recovered/long_history/results/05D_input_provenance.json",
+    "sha256": "09c6ac388aabee304dacd4e4ae79e88d75a4de73044ecd71f28b98faf2db16a7"
+  },
+  {
+    "release_path": "reports/q4/DXCM_2026Q4_Forecast_Review.html",
+    "source_name": "DXCM_2026Q4_Forecast_Review.html",
+    "source_relative_path": "recovered/q4/DXCM_2026Q4_Forecast_Review.html",
+    "sha256": "9f17db717f5a7da9df7b7243ed9545cf81f28c47adc9b175a759f8bfe89ce10c"
+  },
+  {
+    "release_path": "data/model_results/05D_Q4_forecasts_with_history.csv",
+    "source_name": "05D_Q4_forecasts_with_history.csv",
+    "source_relative_path": "recovered/q4/05D_Q4_forecasts_with_history.csv",
+    "sha256": "d15d4e02d8595debe932d3fafa8ec7649020638f37fb9652fe64054347075344"
+  },
+  {
+    "release_path": "reports/historical/DXCM_05D_Long_History_Review.html",
+    "source_name": "DXCM_05D_Long_History_Review.html",
+    "source_relative_path": "recovered/long_history/DXCM_05D_Long_History_Review.html",
+    "sha256": "5b4c50780547a633e4c6a9c3ae59661d945eaaf65c7615d269cde7412241a968"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/DXCM_RESEARCH_MASTER_CONTEXT.md",
+    "source_name": "DXCM_RESEARCH_MASTER_CONTEXT.md",
+    "source_relative_path": "recovered/long_history/DXCM_RESEARCH_MASTER_CONTEXT.md",
+    "sha256": "4db43d222dcb97fef881bc29703321b8b84e9750c40eed43e5013d7de9f6452b"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/README.txt",
+    "source_name": "README.txt",
+    "source_relative_path": "recovered/long_history/README.txt",
+    "sha256": "6fb7f9ab92d614380e5ae7605b21c3683d6e2629d1b9e1a54ba12aed205e83cd"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/DXCM_05D_Long_History_Review.html",
+    "source_name": "DXCM_05D_Long_History_Review.html",
+    "source_relative_path": "recovered/long_history/DXCM_05D_Long_History_Review.html",
+    "sha256": "5b4c50780547a633e4c6a9c3ae59661d945eaaf65c7615d269cde7412241a968"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_retained_by_source.csv",
+    "source_name": "05D_retained_by_source.csv",
+    "source_relative_path": "recovered/long_history/results/05D_retained_by_source.csv",
+    "sha256": "f3882bb59662e62f11e9787940a364e56134bc8aff8f8a86ad008fbf1f8aa4f2"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_pretest_target_associations.csv",
+    "source_name": "05D_pretest_target_associations.csv",
+    "source_relative_path": "recovered/long_history/results/05D_pretest_target_associations.csv",
+    "sha256": "dd73c42e1bcb48517013e9ca8ca64d05d2c01f30aaebdef1922c521b33b982ff"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_data_refresh_comparison.csv",
+    "source_name": "05D_data_refresh_comparison.csv",
+    "source_relative_path": "recovered/long_history/results/05D_data_refresh_comparison.csv",
+    "sha256": "5bd5787a2d97ff0011e65748ebbae4c6084a15c9a3c8b31bf46b43b5f8850e93"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_feature_quarterly_changes.csv",
+    "source_name": "05D_feature_quarterly_changes.csv",
+    "source_relative_path": "recovered/long_history/results/05D_feature_quarterly_changes.csv",
+    "sha256": "6e9fcb1bb70615e88139bcf363834298322e67c7472593210b53b4c280004e79"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_badge_plans.csv",
+    "source_name": "05D_badge_plans.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_plans.csv",
+    "sha256": "5c7abf088e6c31a3c061c71a64220c59cac89c70720f0cfecc1a8ca6cc640d3b"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_model_diagnostics.csv",
+    "source_name": "05D_model_diagnostics.csv",
+    "source_relative_path": "recovered/long_history/results/05D_model_diagnostics.csv",
+    "sha256": "3341bc2b69bed095d8e7fa46d451b98e323b1ffaca4471c7f7001b1a21ca3801"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_keepa_mapping_audit.csv",
+    "source_name": "05D_keepa_mapping_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_keepa_mapping_audit.csv",
+    "sha256": "dea0caa37a2892349fbce2982f5cbaca5edd4342922186d78abb3c100c22db77"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_frozen_feature_plans.csv",
+    "source_name": "05D_frozen_feature_plans.csv",
+    "source_relative_path": "recovered/long_history/results/05D_frozen_feature_plans.csv",
+    "sha256": "678b5a6a1743c39e5b0a9b1bd00173c659485abda95e2621f1e3d718b7ef7c03"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_youtube_quarterly_refresh_changes.csv",
+    "source_name": "05D_youtube_quarterly_refresh_changes.csv",
+    "source_relative_path": "recovered/long_history/results/05D_youtube_quarterly_refresh_changes.csv",
+    "sha256": "28af40ea3d2b5c61efa4ed5e5867baff86ecdb24011ac26ff1cdd003a6f14c2f"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_appkittie_metric_candidate_audit.csv",
+    "source_name": "05D_appkittie_metric_candidate_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_appkittie_metric_candidate_audit.csv",
+    "sha256": "ab2a81b27474ae16ef4d69c3d2d6841097e28b726f144b1c3f4e22546b2054d5"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_badge_scores.csv",
+    "source_name": "05D_badge_scores.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_scores.csv",
+    "sha256": "9057d1ad93e4b553c4998e74b7a316fa4b8ab0b40e7532b5c5632b489fafe9bc"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_selection_path.csv",
+    "source_name": "05D_selection_path.csv",
+    "source_relative_path": "recovered/long_history/results/05D_selection_path.csv",
+    "sha256": "57b8ba274dba7c120243245502a0e98d73341db0d764037d4eb4c22c6f973cf6"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_review_replay_differences.csv",
+    "source_name": "05D_review_replay_differences.csv",
+    "source_relative_path": "recovered/long_history/results/05D_review_replay_differences.csv",
+    "sha256": "111da800326770e4951487dd863814435f718ad2c58c3747f73b7d5eb70c940d"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_pretest_feature_correlations.csv",
+    "source_name": "05D_pretest_feature_correlations.csv",
+    "source_relative_path": "recovered/long_history/results/05D_pretest_feature_correlations.csv",
+    "sha256": "dfc93a9556278b1d7c52d46c4832f480ccd9e8bf130023e3eb3a38f4aab060a1"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_keepa_monthly_audit.csv",
+    "source_name": "05D_keepa_monthly_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_keepa_monthly_audit.csv",
+    "sha256": "cf2b55ef59255781115f384afe3319ec4572813759ba925ca1477891bae1f1b9"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_common_sample_ledger.csv",
+    "source_name": "05D_common_sample_ledger.csv",
+    "source_relative_path": "recovered/long_history/results/05D_common_sample_ledger.csv",
+    "sha256": "9f51f7f579a430b6dd2a3e708ec84294f3d99f5730a57f463e0cc4a34afe920d"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_data_refresh_feature_retention.csv",
+    "source_name": "05D_data_refresh_feature_retention.csv",
+    "source_relative_path": "recovered/long_history/results/05D_data_refresh_feature_retention.csv",
+    "sha256": "6462a8b05fcf7a0aea476d1baf7fb350b285ebe307fe60d14afe2a86d9ae64c1"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_matched_error.png",
+    "source_name": "05D_matched_error.png",
+    "source_relative_path": "recovered/long_history/results/05D_matched_error.png",
+    "sha256": "fb89b7a2235e0f47aed1bd692c190f0fb486387340e6029cee23b5a9f715a3a9"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_current_feature_definitions.csv",
+    "source_name": "05D_current_feature_definitions.csv",
+    "source_relative_path": "recovered/long_history/results/05D_current_feature_definitions.csv",
+    "sha256": "c8b53b3eff1f84b9bc95646f766b5a4461fc27fd6daee06debf7ca57ce829795"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/run_long_history_from_export.py",
+    "source_name": "run_long_history_from_export.py",
+    "source_relative_path": "recovered/long_history/results/run_long_history_from_export.py",
+    "sha256": "8bd9cb71947c0b190f9d0e16c28a7a5312e14f776a82a18b6d755cd13f6e3149"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_Q2_Q3_scores.csv",
+    "source_name": "05D_Q2_Q3_scores.csv",
+    "source_relative_path": "recovered/long_history/results/05D_Q2_Q3_scores.csv",
+    "sha256": "bcc11280d48b570f3bb7a91dbd8c436d4649f83b29fe0abfb29519e44fdc7c4e"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_matched_gains.csv",
+    "source_name": "05D_matched_gains.csv",
+    "source_relative_path": "recovered/long_history/results/05D_matched_gains.csv",
+    "sha256": "5775084a3a551a6aab87b8e33786371eeb83f4d716e51761ab96a902843daa40"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_forward_forecasts.csv",
+    "source_name": "05D_forward_forecasts.csv",
+    "source_relative_path": "recovered/long_history/results/05D_forward_forecasts.csv",
+    "sha256": "9efedbfc4877179000fe5a780296597a09c1b2e8238bd8b9d3a7ecbfa6fb47a5"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_data_refresh_predictions.csv",
+    "source_name": "05D_data_refresh_predictions.csv",
+    "source_relative_path": "recovered/long_history/results/05D_data_refresh_predictions.csv",
+    "sha256": "c93026a6e61fe665e957d1e24a737d4cd94e3576780c7541a8582414e2ef7981"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_badge_status.csv",
+    "source_name": "05D_badge_status.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_status.csv",
+    "sha256": "1ac1decfa39af2be03d5da95dba6d14e6a3d9fb46241d4b04be7bfe908dbfe7a"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_keepa_product_coverage.csv",
+    "source_name": "05D_keepa_product_coverage.csv",
+    "source_relative_path": "recovered/long_history/results/05D_keepa_product_coverage.csv",
+    "sha256": "fd842f6c67cc7fca469adcc367ded27ed0c42d7ef532953660abb91ced10720a"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_run_receipt.json",
+    "source_name": "05D_run_receipt.json",
+    "source_relative_path": "recovered/long_history/results/05D_run_receipt.json",
+    "sha256": "6382af3a38fbedc47e63291c7409d592e7700d286f3d85baf811474d798567b1"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_short_window_candidate_eligibility.csv",
+    "source_name": "05D_short_window_candidate_eligibility.csv",
+    "source_relative_path": "recovered/long_history/results/05D_short_window_candidate_eligibility.csv",
+    "sha256": "0ce366ac5439eb27a0f6caabbfcb059b6a35a7a4c76639479de0c3139906001c"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_timing.csv",
+    "source_name": "05D_timing.csv",
+    "source_relative_path": "recovered/long_history/results/05D_timing.csv",
+    "sha256": "82d3ffc344ac8db84c638242f3bbe0d15cde89bb9caaacc1d32ca8b5b81dd5e5"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_badge_outer.csv",
+    "source_name": "05D_badge_outer.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_outer.csv",
+    "sha256": "8da1e1ddd80a2dd4ec7da4b48fe7fd8e2697a7e550e3c656f009bea957dcbb5a"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_history_design_preflight.csv",
+    "source_name": "05D_history_design_preflight.csv",
+    "source_relative_path": "recovered/long_history/results/05D_history_design_preflight.csv",
+    "sha256": "53f59a070a1c8aeddc73f7ea39e3fd2e6c168345909d87af79671c36c9a298d2"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_appkittie_monthly_candidate_values.csv",
+    "source_name": "05D_appkittie_monthly_candidate_values.csv",
+    "source_relative_path": "recovered/long_history/results/05D_appkittie_monthly_candidate_values.csv",
+    "sha256": "5b566aae744d23149b99d4baf923513394447df09a02706ddf7817cf1755784d"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_badge_timing.csv",
+    "source_name": "05D_badge_timing.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_timing.csv",
+    "sha256": "613b9acb34f9f674a0ba967bc1606dd3bb66626e93c307a071183a3cb5688780"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_review_paired_summary.csv",
+    "source_name": "05D_review_paired_summary.csv",
+    "source_relative_path": "recovered/long_history/results/05D_review_paired_summary.csv",
+    "sha256": "2c7346636bcc5ba32c47bd9d76d29823caa64ac108a103caa5a21b940d45e48d"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_badge_confirmation.csv",
+    "source_name": "05D_badge_confirmation.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_confirmation.csv",
+    "sha256": "de8224d9e0ece3ea6a1feeec8453bd0b67346a4bde8187b533a1624c8be06aa5"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_input_dictionary.csv",
+    "source_name": "05D_input_dictionary.csv",
+    "source_relative_path": "recovered/long_history/results/05D_input_dictionary.csv",
+    "sha256": "c8b53b3eff1f84b9bc95646f766b5a4461fc27fd6daee06debf7ca57ce829795"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_current_source_status.csv",
+    "source_name": "05D_current_source_status.csv",
+    "source_relative_path": "recovered/long_history/results/05D_current_source_status.csv",
+    "sha256": "7ef33f8f1813867d95f4874f1e19ba67f17cd0a1f5a10560361e6be4d282bbef"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_history_design.csv",
+    "source_name": "05D_history_design.csv",
+    "source_relative_path": "recovered/long_history/results/05D_history_design.csv",
+    "sha256": "13a009ad3a0eb582f52c9c17d5a5b790e9f36ca4947d993045ef25dba8218662"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_data_refresh_quarterly_metrics.csv",
+    "source_name": "05D_data_refresh_quarterly_metrics.csv",
+    "source_relative_path": "recovered/long_history/results/05D_data_refresh_quarterly_metrics.csv",
+    "sha256": "085bfe3887183ccf5e415960d737554268a81a928cd83bdad3275c5ea95c1e89"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_selection_trials.csv",
+    "source_name": "05D_selection_trials.csv",
+    "source_relative_path": "recovered/long_history/results/05D_selection_trials.csv",
+    "sha256": "426e9ee14af930462b949ad30c8d992786c0e1c30aa59e7ef2d3cb9f0f1e4472"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_outer_scores.csv",
+    "source_name": "05D_outer_scores.csv",
+    "source_relative_path": "recovered/long_history/results/05D_outer_scores.csv",
+    "sha256": "b21a6db6396c8fb452c6ba4a6a1ee1579724dc124d37fe6d21df0a1ebe65dbb4"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_input_provenance.json",
+    "source_name": "05D_input_provenance.json",
+    "source_relative_path": "recovered/long_history/results/05D_input_provenance.json",
+    "sha256": "09c6ac388aabee304dacd4e4ae79e88d75a4de73044ecd71f28b98faf2db16a7"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_source_removal.csv",
+    "source_name": "05D_source_removal.csv",
+    "source_relative_path": "recovered/long_history/results/05D_source_removal.csv",
+    "sha256": "477eda3d8cdfc4436bf8f4d8a5e41124109e1e6a1c6208ed0189a83eefc8f448"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_raw_metric_audit.csv",
+    "source_name": "05D_raw_metric_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_raw_metric_audit.csv",
+    "sha256": "be3ecf64a8d3912f8f9a6e9cfae60696570139125a4efd733f491dba3c16a2de"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_youtube_collection_status.csv",
+    "source_name": "05D_youtube_collection_status.csv",
+    "source_relative_path": "recovered/long_history/results/05D_youtube_collection_status.csv",
+    "sha256": "b064c5f0cb00ce85cffc0430f089b89a504587289f278e1bea3a76caed18b0ce"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_candidate_eligibility.csv",
+    "source_name": "05D_candidate_eligibility.csv",
+    "source_relative_path": "recovered/long_history/results/05D_candidate_eligibility.csv",
+    "sha256": "568ef0d8a3d15e17e2e29aa15ff0c56c40e362fe40c2b80648dab88f7b55b1ad"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_pre_fit_history.csv",
+    "source_name": "05D_pre_fit_history.csv",
+    "source_relative_path": "recovered/long_history/results/05D_pre_fit_history.csv",
+    "sha256": "9caca554dc872e9a198594635959b8d6c3e97e0c9ffac28e0af0893dc385b228"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_retention_stability.csv",
+    "source_name": "05D_retention_stability.csv",
+    "source_relative_path": "recovered/long_history/results/05D_retention_stability.csv",
+    "sha256": "c77dfd0de2e2afdc03f084cb49045d4198920a5ad80f35da79582b00992c4baa"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_badge_comparison.csv",
+    "source_name": "05D_badge_comparison.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_comparison.csv",
+    "sha256": "8f7bfbd4de5dcf4daf83ba72afebe0c8e6e6f98592b58b386d72bf14c47b08ea"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_data_refresh_source_status.csv",
+    "source_name": "05D_data_refresh_source_status.csv",
+    "source_relative_path": "recovered/long_history/results/05D_data_refresh_source_status.csv",
+    "sha256": "7ef33f8f1813867d95f4874f1e19ba67f17cd0a1f5a10560361e6be4d282bbef"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_badge_diagnostics.csv",
+    "source_name": "05D_badge_diagnostics.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_diagnostics.csv",
+    "sha256": "62f6208f05010c7a70a0aee56c00f2289aff5ad83e3378311082ad4976060014"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_review_interval_scores.csv",
+    "source_name": "05D_review_interval_scores.csv",
+    "source_relative_path": "recovered/long_history/results/05D_review_interval_scores.csv",
+    "sha256": "8d8f19b0ef7ee134027cfd187f56a68a607691494eaa8f24f999c64cef2570f9"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_input_financial.csv",
+    "source_name": "05D_input_financial.csv",
+    "source_relative_path": "recovered/long_history/results/05D_input_financial.csv",
+    "sha256": "10527da7c06adb967f46530bcf5d7dd2eda4f75f1b85decb629972d408242ada"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_keepa_feature_audit.csv",
+    "source_name": "05D_keepa_feature_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_keepa_feature_audit.csv",
+    "sha256": "e5c4a327aa80330fd9f84d74bdc9c5811a313ec0921f5ada0792deae36c2b9f5"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_keepa_coverage.csv",
+    "source_name": "05D_keepa_coverage.csv",
+    "source_relative_path": "recovered/long_history/results/05D_keepa_coverage.csv",
+    "sha256": "3690b4d9dd901ddda01af43cb9ac96e55730ce49549cc13cb03b935bc5f1010d"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_feature_dictionary.csv",
+    "source_name": "05D_feature_dictionary.csv",
+    "source_relative_path": "recovered/long_history/results/05D_feature_dictionary.csv",
+    "sha256": "5725a43660b48eb605d5f42c9ecd026d99bc1128c1cbc305c6518f2f586fb9de"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_input_quarterly.csv",
+    "source_name": "05D_input_quarterly.csv",
+    "source_relative_path": "recovered/long_history/results/05D_input_quarterly.csv",
+    "sha256": "9aef45bcb4cfbb9f1e08274d483196fe4c96bdef2024f1ee76f3c5b73ea73413"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_selection_contexts.csv",
+    "source_name": "05D_selection_contexts.csv",
+    "source_relative_path": "recovered/long_history/results/05D_selection_contexts.csv",
+    "sha256": "608219afdb78b7b6009412c7c3ba108630657600f70044178d043e4997b71de4"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_Q2_Q3_confirmation.csv",
+    "source_name": "05D_Q2_Q3_confirmation.csv",
+    "source_relative_path": "recovered/long_history/results/05D_Q2_Q3_confirmation.csv",
+    "sha256": "a3925f119c24772c41962869b3ccdbfb990951fd4291e6a91a0ce3147f1153ef"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_appkittie_intended_app_audit.csv",
+    "source_name": "05D_appkittie_intended_app_audit.csv",
+    "source_relative_path": "recovered/long_history/results/05D_appkittie_intended_app_audit.csv",
+    "sha256": "9479de54b0d969064245f782023b8b5bb6b881dfdfa3aeed6e924bb0afca3639"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_badge_forward.csv",
+    "source_name": "05D_badge_forward.csv",
+    "source_relative_path": "recovered/long_history/results/05D_badge_forward.csv",
+    "sha256": "049aee52ca6a9ae82b572938cf3f81cf5601c20adb208e303d6580755d77f317"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_appkittie_quarterly_candidate_values.csv",
+    "source_name": "05D_appkittie_quarterly_candidate_values.csv",
+    "source_relative_path": "recovered/long_history/results/05D_appkittie_quarterly_candidate_values.csv",
+    "sha256": "3c84aaf9e33eb0337de82b64acd2b18a155f04933cf308d48de3573ef76a45a7"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/DXCM_05D_Joint_Feature_Review.html",
+    "source_name": "DXCM_05D_Joint_Feature_Review.html",
+    "source_relative_path": "recovered/long_history/results/DXCM_05D_Joint_Feature_Review.html",
+    "sha256": "06c7fa2fafc792ff780b171b89545fe7cede438d76c926edd98195474b05a5fb"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_short_window_common_sample_ledger.csv",
+    "source_name": "05D_short_window_common_sample_ledger.csv",
+    "source_relative_path": "recovered/long_history/results/05D_short_window_common_sample_ledger.csv",
+    "sha256": "10326feac58f098d4535e4f85c1d3b2d3200cd7d450f2aff7e8a53af60312f84"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_pretest_feature_statistics.csv",
+    "source_name": "05D_pretest_feature_statistics.csv",
+    "source_relative_path": "recovered/long_history/results/05D_pretest_feature_statistics.csv",
+    "sha256": "6bc0d008e3895f0540589dd1df1c1c1108fc9eae6ecddbd9f344734f55c58a83"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/results/05D_outer_predictions.csv",
+    "source_name": "05D_outer_predictions.csv",
+    "source_relative_path": "recovered/long_history/results/05D_outer_predictions.csv",
+    "sha256": "e651a660afc93323e55a8a407b5c6f84c0bfe316b0448543d7047cffa57686cd"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/run_long_history_from_export.py",
+    "source_name": "run_long_history_from_export.py",
+    "source_relative_path": "recovered/long_history/replay/review_150731/run_long_history_from_export.py",
+    "sha256": "8bd9cb71947c0b190f9d0e16c28a7a5312e14f776a82a18b6d755cd13f6e3149"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/build_result_review.py",
+    "source_name": "build_result_review.py",
+    "source_relative_path": "recovered/long_history/replay/review_150731/build_result_review.py",
+    "sha256": "5947ee76969a6358009d0d34c13b700e0ea0c4ea4a31005566e86ca994267a9e"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/method_review/source/05D_dxcm_joint_feature_model.ipynb",
+    "source_name": "05D_dxcm_joint_feature_model.ipynb",
+    "source_relative_path": "recovered/long_history/replay/method_review/source/05D_dxcm_joint_feature_model.ipynb",
+    "sha256": "ebba2d8d7730271c5f07d690f55e8d72093419dd4f9fce0f9e5a3c19e63c8c20"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_retained_by_source.csv",
+    "source_name": "05D_retained_by_source.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_retained_by_source.csv",
+    "sha256": "c6d9f01dfef508b02f54843bbef1f0d85a7bf8935d15eaea3bbf8ef88702b2fa"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_pretest_target_associations.csv",
+    "source_name": "05D_pretest_target_associations.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_pretest_target_associations.csv",
+    "sha256": "b467439aeffc59e64bd1f7d60a7616cd87bd7c9e764bd96a182b12cc49a26ea6"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_data_refresh_comparison.csv",
+    "source_name": "05D_data_refresh_comparison.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_data_refresh_comparison.csv",
+    "sha256": "d2c39be914c4eb31781e47ed30099bc96626cb21ce731a67cd7307e6ee4c2ac1"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_feature_quarterly_changes.csv",
+    "source_name": "05D_feature_quarterly_changes.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_feature_quarterly_changes.csv",
+    "sha256": "d9ed3ea2f3a7f93b122fac07ba175c1a9de6f8788cabf6c0a3117597a87e2b05"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_model_diagnostics.csv",
+    "source_name": "05D_model_diagnostics.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_model_diagnostics.csv",
+    "sha256": "0bdabf52ebfd5cfbfb505b56bb2cdf5c6e199f4702a57e865f16a7757bb34401"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_keepa_mapping_audit.csv",
+    "source_name": "05D_keepa_mapping_audit.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_keepa_mapping_audit.csv",
+    "sha256": "baabfead5964d31098875c2feeda9ca654e1a8b09d898b7bef861a8e316100f8"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_frozen_feature_plans.csv",
+    "source_name": "05D_frozen_feature_plans.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_frozen_feature_plans.csv",
+    "sha256": "0d0f739e5f6932b2ee70c6e8d77ad5b2231eb7ac2f5047b7f6222edff6ce6184"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_youtube_quarterly_refresh_changes.csv",
+    "source_name": "05D_youtube_quarterly_refresh_changes.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_youtube_quarterly_refresh_changes.csv",
+    "sha256": "8e49ddbc3fe687171ec474c27a48b12a39fcfbf397c7a4fbffb817b867d32167"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_appkittie_metric_candidate_audit.csv",
+    "source_name": "05D_appkittie_metric_candidate_audit.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_appkittie_metric_candidate_audit.csv",
+    "sha256": "c239bfa59a2fde5ddec4a2ebf9850831775589cef2ef34d4ccb462b1a6645073"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_selection_path.csv",
+    "source_name": "05D_selection_path.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_selection_path.csv",
+    "sha256": "839508b96c7414b6c682711c7df1d3b3cc90e009eedbf59e644a25af75ab6e29"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_pretest_feature_correlations.csv",
+    "source_name": "05D_pretest_feature_correlations.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_pretest_feature_correlations.csv",
+    "sha256": "fa544b0281206c5bfd29333bd845b8dff4fde0c0187aba0e53d0038322615f54"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_keepa_monthly_audit.csv",
+    "source_name": "05D_keepa_monthly_audit.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_keepa_monthly_audit.csv",
+    "sha256": "863f0fd8e54603dbf99df44fd145cbc562e601b30e17b1698a64d19a03713812"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_common_sample_ledger.csv",
+    "source_name": "05D_common_sample_ledger.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_common_sample_ledger.csv",
+    "sha256": "11c2909f16e173023d82e6dc9b2e1902af27eb8fa841127edf672436bca3ab22"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_data_refresh_feature_retention.csv",
+    "source_name": "05D_data_refresh_feature_retention.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_data_refresh_feature_retention.csv",
+    "sha256": "3a4936b1b7479d395a732d417f841760b881aeafa6a01e6134971b4675a78ed0"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_matched_error.png",
+    "source_name": "05D_matched_error.png",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_matched_error.png",
+    "sha256": "7c31d9121c57f717e0378b2f09cb7232541786cfce39324c2e832cf1dca2331a"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_current_feature_definitions.csv",
+    "source_name": "05D_current_feature_definitions.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_current_feature_definitions.csv",
+    "sha256": "a58eb2be0ae52835f7b7735bc45a01703b3a5cd78a7565da6af15f8ad51998df"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_Q2_Q3_scores.csv",
+    "source_name": "05D_Q2_Q3_scores.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_Q2_Q3_scores.csv",
+    "sha256": "881cbe0939b7ed46ac4752e33275c8227bc16309b299160954f2d6613306c969"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_matched_gains.csv",
+    "source_name": "05D_matched_gains.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_matched_gains.csv",
+    "sha256": "656426e12aef63569f06b43c9a96f62e164f7e5da503828d50a3e953c6173b38"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_forward_forecasts.csv",
+    "source_name": "05D_forward_forecasts.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_forward_forecasts.csv",
+    "sha256": "669dd322d13b4034ff8ceac43d4c6fcced31a458a89d4c611ff8785f332628ca"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_data_refresh_predictions.csv",
+    "source_name": "05D_data_refresh_predictions.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_data_refresh_predictions.csv",
+    "sha256": "406774ecd18147fac4d38ecd2c61ad117fe1bc092467f3e56755b8b5505f6acc"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_keepa_product_coverage.csv",
+    "source_name": "05D_keepa_product_coverage.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_keepa_product_coverage.csv",
+    "sha256": "d74db290dda1be5c61b1ee53f89f99d6fcb276123f188433566ba824f1a5a4a4"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_run_receipt.json",
+    "source_name": "05D_run_receipt.json",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_run_receipt.json",
+    "sha256": "5ce99ce319fa4da7ec8ad658133da616ef548632f74b900b76c7933a974395a4"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_timing.csv",
+    "source_name": "05D_timing.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_timing.csv",
+    "sha256": "b9788e567a4d2491ca1dcc8031c242b3ee8e565f24f0139d27db74025aa40d12"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_appkittie_monthly_candidate_values.csv",
+    "source_name": "05D_appkittie_monthly_candidate_values.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_appkittie_monthly_candidate_values.csv",
+    "sha256": "b9ba2d91be1a9a61d3d5ee1b27568499b7208de0d4ee88a4993772618c81b86a"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_input_dictionary.csv",
+    "source_name": "05D_input_dictionary.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_input_dictionary.csv",
+    "sha256": "a58eb2be0ae52835f7b7735bc45a01703b3a5cd78a7565da6af15f8ad51998df"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_current_source_status.csv",
+    "source_name": "05D_current_source_status.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_current_source_status.csv",
+    "sha256": "c019d10ab0ccdf15ec44f237e2dff2f88f92f24c1227d5d77de0b361f25ac66e"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_data_refresh_quarterly_metrics.csv",
+    "source_name": "05D_data_refresh_quarterly_metrics.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_data_refresh_quarterly_metrics.csv",
+    "sha256": "a824dd4cf0603e3582ac988e1705745c0878122cc8495d21503e29ba1fa0156f"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_selection_trials.csv",
+    "source_name": "05D_selection_trials.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_selection_trials.csv",
+    "sha256": "7cc8eef9e419513f6414d5122273b2d49707a3339021a55e153b3bc2ef21de9d"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_outer_scores.csv",
+    "source_name": "05D_outer_scores.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_outer_scores.csv",
+    "sha256": "bb84964a2c0e365017df683d4ac89a76cf108e6b27a5159750ae1516f36025ea"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_input_provenance.json",
+    "source_name": "05D_input_provenance.json",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_input_provenance.json",
+    "sha256": "6096cfe47c93686a44ebb5e42a440823b8b104ab144445324bbd167c4024461b"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_source_removal.csv",
+    "source_name": "05D_source_removal.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_source_removal.csv",
+    "sha256": "768658ffec4b878344b6b64073c1d997c68a56f031169aaf9161442a0e9406bf"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_raw_metric_audit.csv",
+    "source_name": "05D_raw_metric_audit.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_raw_metric_audit.csv",
+    "sha256": "a22968ba3c57f91b20aa1b9b5d78fa315d8bf250804c22e47225ef2d6550889f"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_youtube_collection_status.csv",
+    "source_name": "05D_youtube_collection_status.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_youtube_collection_status.csv",
+    "sha256": "d16add6ea08ad7aead468d427a12fbf3af7f1e6e10a2a20a52a34e2ea7e9dc79"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_candidate_eligibility.csv",
+    "source_name": "05D_candidate_eligibility.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_candidate_eligibility.csv",
+    "sha256": "2740120c209921f1ad31bb12edd42805d3b9f4e394f99cb06f00f58a3c493182"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_pre_fit_history.csv",
+    "source_name": "05D_pre_fit_history.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_pre_fit_history.csv",
+    "sha256": "5db066e94a2f274701397e6f8d683d8dcd8a11091ac1f34c64900000d5034baf"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_retention_stability.csv",
+    "source_name": "05D_retention_stability.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_retention_stability.csv",
+    "sha256": "40cc79968fd762b96b6330361e9fefde532797dd95698d8caa29c20db4ff2c27"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_data_refresh_source_status.csv",
+    "source_name": "05D_data_refresh_source_status.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_data_refresh_source_status.csv",
+    "sha256": "c019d10ab0ccdf15ec44f237e2dff2f88f92f24c1227d5d77de0b361f25ac66e"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_input_financial.csv",
+    "source_name": "05D_input_financial.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_input_financial.csv",
+    "sha256": "8a0b7b3f07c19abf8fa3b70f0d78c1966414cdfe7701f5706146149c791cb91a"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_keepa_feature_audit.csv",
+    "source_name": "05D_keepa_feature_audit.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_keepa_feature_audit.csv",
+    "sha256": "52d050e3fc717e5bac6af17a778a7ebcccf436aec3fa85916746617f9081a075"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_keepa_coverage.csv",
+    "source_name": "05D_keepa_coverage.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_keepa_coverage.csv",
+    "sha256": "c848ae855f650d93b8251492c6e822005c5fded8c748226f193fb455b9324922"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_feature_dictionary.csv",
+    "source_name": "05D_feature_dictionary.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_feature_dictionary.csv",
+    "sha256": "0b6c8545970694255e72d4aa5bbec4c9b9a6f00e8ad966224997aaf27360434b"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_input_quarterly.csv",
+    "source_name": "05D_input_quarterly.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_input_quarterly.csv",
+    "sha256": "44422f182bdf3fd07ea67cb595429fee3dce2051ea20d33157829ba0e4cdf117"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_selection_contexts.csv",
+    "source_name": "05D_selection_contexts.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_selection_contexts.csv",
+    "sha256": "643f86387d288444cacd811e0a0096de043f63ae8df1f354d2f6650cf23554bd"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_Q2_Q3_confirmation.csv",
+    "source_name": "05D_Q2_Q3_confirmation.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_Q2_Q3_confirmation.csv",
+    "sha256": "ac34ea798d9337a34547f1a2c26779fc724b7c169967db78ee5fde52419c508d"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_appkittie_intended_app_audit.csv",
+    "source_name": "05D_appkittie_intended_app_audit.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_appkittie_intended_app_audit.csv",
+    "sha256": "7bb4eb9cdd22034e0727bd3dd11ed029c1e8ad1fe47d02a12633da4b8834999d"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_appkittie_quarterly_candidate_values.csv",
+    "source_name": "05D_appkittie_quarterly_candidate_values.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_appkittie_quarterly_candidate_values.csv",
+    "sha256": "4a0db609e97b23c4fbc9528ccf9955c85a8ea512165216d2d0ee39c57dcd998e"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/DXCM_05D_Joint_Feature_Review.html",
+    "source_name": "DXCM_05D_Joint_Feature_Review.html",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/DXCM_05D_Joint_Feature_Review.html",
+    "sha256": "43a599f5bead411d93fdfb1506d9e32bc7bfe62c69310c443edea14fce842654"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_pretest_feature_statistics.csv",
+    "source_name": "05D_pretest_feature_statistics.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_pretest_feature_statistics.csv",
+    "sha256": "e5dd682887a22503c670736d3737e39de43f7bb16e9313ffe450ba6949745df1"
+  },
+  {
+    "release_path": "reproduction/frozen_long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_outer_predictions.csv",
+    "source_name": "05D_outer_predictions.csv",
+    "source_relative_path": "recovered/long_history/replay/review_150731/source/20261202T150731Z_05d_joint_youtube_keepa/05D_outer_predictions.csv",
+    "sha256": "b55db0d238e2b8dc62ed4dc9c7ce2e6cfd4b9a116ec25f92ce260bb7b8695543"
+  },
+  {
+    "release_path": "data/model_results/confirmation_one_quarter/05D_Q2_Q3_one_quarter_confirmation.csv",
+    "source_name": "05D_Q2_Q3_one_quarter_confirmation.csv",
+    "source_relative_path": "model_closure/outputs/05D_Q2_Q3_one_quarter_confirmation.csv",
+    "sha256": "5f40184a521859b0cbe515a20de136cd180bafeabf1b19de5173c72b00acafe1"
+  },
+  {
+    "release_path": "data/model_results/confirmation_one_quarter/05D_RF_parser_sensitivity.csv",
+    "source_name": "05D_RF_parser_sensitivity.csv",
+    "source_relative_path": "model_closure/outputs/05D_RF_parser_sensitivity.csv",
+    "sha256": "9b483e0aec6c27fdcf592797a8d44be49b08a4722d1b8cbcd3daef119cf3ffa5"
+  },
+  {
+    "release_path": "data/model_results/confirmation_one_quarter/05D_Q3_one_quarter_confirmation.csv",
+    "source_name": "05D_Q3_one_quarter_confirmation.csv",
+    "source_relative_path": "model_closure/outputs/05D_Q3_one_quarter_confirmation.csv",
+    "sha256": "7aa7fb0d52feb9538845624ff2bfb0cfa1ab643715c249335d1513e4559c2bf4"
+  },
+  {
+    "release_path": "data/model_results/confirmation_one_quarter/05D_Q2_Q3_one_quarter_scores.csv",
+    "source_name": "05D_Q2_Q3_one_quarter_scores.csv",
+    "source_relative_path": "model_closure/outputs/05D_Q2_Q3_one_quarter_scores.csv",
+    "sha256": "e2555d1cab3ef88bf780387c281da4b9f0a188786c3ed1b76ad0fdd2eab23f32"
+  },
+  {
+    "release_path": "data/model_results/confirmation_one_quarter/05D_Q2_Q3_one_quarter_key_results.csv",
+    "source_name": "05D_Q2_Q3_one_quarter_key_results.csv",
+    "source_relative_path": "model_closure/outputs/05D_Q2_Q3_one_quarter_key_results.csv",
+    "sha256": "5c3780c6bc9e1b580436ac467f9099f2339486e85937e28eee06fa5ff7d5f7ad"
+  },
+  {
+    "release_path": "data/model_results/confirmation_one_quarter/05D_Q3_one_quarter_receipt.json",
+    "source_name": "05D_Q3_one_quarter_receipt.json",
+    "source_relative_path": "model_closure/outputs/05D_Q3_one_quarter_receipt.json",
+    "sha256": "ab083a56f0d65e8b8ca46d6debf813eec643a659a19adfaedc8fad3bcc98cd6d"
+  },
+  {
+    "release_path": "data/model_results/confirmation_one_quarter/05D_RF_identical_input_repeatability.csv",
+    "source_name": "05D_RF_identical_input_repeatability.csv",
+    "source_relative_path": "model_closure/outputs/05D_RF_identical_input_repeatability.csv",
+    "sha256": "172d77225517e4a4fbe3c7756369cf9d5e1ab273ebd817667836a2ee31a12900"
+  },
+  {
+    "release_path": "scripts/run_q3_confirmation.py",
+    "source_name": "run_q3_confirmation.py",
+    "source_relative_path": "model_closure/run_q3_confirmation.py",
+    "sha256": "55423538849022596c028e2433dca8fac34f885102a811daa139cc6729bb2071"
+  },
+  {
+    "release_path": "scripts/closure_runtime.py",
+    "source_name": "closure_runtime.py",
+    "source_relative_path": "model_closure/closure_runtime.py",
+    "sha256": "e9200c59bd13300a4a95be51a4f82b3e99cc281a28a74dcdbfa997e9340ece31"
+  },
+  {
+    "release_path": "docs/MODEL_CLOSURE.md",
+    "source_name": "MODEL_CLOSURE.md",
+    "source_relative_path": "model_closure/MODEL_CLOSURE.md",
+    "sha256": "51412cf8406193c216e7bc6b444ef1c9e6229e35b3db653d30f84d5cab9e7fcf"
+  }
+]

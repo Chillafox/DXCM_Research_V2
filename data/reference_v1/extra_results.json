@@ -1,0 +1,452 @@
+{
+  "quarterly_outlook": [
+    {
+      "case": "Bear",
+      "quarter": "2027Q1",
+      "us_revenue": 898.884,
+      "international_revenue": 384.77200000000005,
+      "global_revenue": 1283.656,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    },
+    {
+      "case": "Bear",
+      "quarter": "2027Q2",
+      "us_revenue": 1008.072,
+      "international_revenue": 401.25000000000006,
+      "global_revenue": 1409.3220000000001,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    },
+    {
+      "case": "Bear",
+      "quarter": "2027Q3",
+      "us_revenue": 1047.384,
+      "international_revenue": 400.92900000000003,
+      "global_revenue": 1448.313,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    },
+    {
+      "case": "Bear",
+      "quarter": "2027Q4",
+      "us_revenue": 1035.8952556367103,
+      "international_revenue": 423.76036710066677,
+      "global_revenue": 1459.6556227373771,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    },
+    {
+      "case": "Base",
+      "quarter": "2027Q1",
+      "us_revenue": 940.4989999999998,
+      "international_revenue": 395.56000000000006,
+      "global_revenue": 1336.0589999999997,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    },
+    {
+      "case": "Base",
+      "quarter": "2027Q2",
+      "us_revenue": 1054.7419999999997,
+      "international_revenue": 412.50000000000006,
+      "global_revenue": 1467.2419999999997,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    },
+    {
+      "case": "Base",
+      "quarter": "2027Q3",
+      "us_revenue": 1095.8739999999998,
+      "international_revenue": 412.1700000000001,
+      "global_revenue": 1508.0439999999999,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    },
+    {
+      "case": "Base",
+      "quarter": "2027Q4",
+      "us_revenue": 1103.8477127659573,
+      "international_revenue": 443.67797872340424,
+      "global_revenue": 1547.5256914893616,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    },
+    {
+      "case": "Bull",
+      "quarter": "2027Q1",
+      "us_revenue": 982.114,
+      "international_revenue": 406.34799999999996,
+      "global_revenue": 1388.462,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    },
+    {
+      "case": "Bull",
+      "quarter": "2027Q2",
+      "us_revenue": 1101.412,
+      "international_revenue": 423.75,
+      "global_revenue": 1525.162,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    },
+    {
+      "case": "Bull",
+      "quarter": "2027Q3",
+      "us_revenue": 1144.364,
+      "international_revenue": 423.41099999999994,
+      "global_revenue": 1567.775,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    },
+    {
+      "case": "Bull",
+      "quarter": "2027Q4",
+      "us_revenue": 1173.5695808193077,
+      "international_revenue": 464.0339437916798,
+      "global_revenue": 1637.6035246109875,
+      "method": "FY2026 actual/estimated regional quarterly mix allocated to FY2027 annual scenario; not independently validated ML forecast"
+    }
+  ],
+  "prior_05b_comparison": [
+    {
+      "target_quarter": "2027Q1",
+      "adopted_analyst_us_revenue": 940.4989999999998,
+      "prior_05b_financial_anchor": 924.001735340393,
+      "experimental_joint_min": 936.8973364535605,
+      "experimental_joint_max": 969.2964089388366,
+      "adoption": "No 05B search revision adopted; current analyst scenario uses management/financial evidence and disclosed assumptions."
+    },
+    {
+      "target_quarter": "2027Q2",
+      "adopted_analyst_us_revenue": 1054.7419999999997,
+      "prior_05b_financial_anchor": 1036.240802314938,
+      "experimental_joint_min": 1029.478304709316,
+      "experimental_joint_max": 1058.901843793977,
+      "adoption": "No 05B search revision adopted; current analyst scenario uses management/financial evidence and disclosed assumptions."
+    }
+  ],
+  "growth_duration_sensitivity": [
+    {
+      "extra_fade_years": 0,
+      "explicit_end_year": 2031,
+      "extension_and_terminal_roic": 0.15,
+      "fair_value": 62.723927204809954,
+      "terminal_share_of_ev": 0.7625694516083841,
+      "extension_rows": []
+    },
+    {
+      "extra_fade_years": 0,
+      "explicit_end_year": 2031,
+      "extension_and_terminal_roic": 0.2,
+      "fair_value": 65.62489569660498,
+      "terminal_share_of_ev": 0.7733707361969291,
+      "extension_rows": []
+    },
+    {
+      "extra_fade_years": 0,
+      "explicit_end_year": 2031,
+      "extension_and_terminal_roic": 0.3,
+      "fair_value": 68.52586418840004,
+      "terminal_share_of_ev": 0.7832320305564847,
+      "extension_rows": []
+    },
+    {
+      "extra_fade_years": 3,
+      "explicit_end_year": 2034,
+      "extension_and_terminal_roic": 0.15,
+      "fair_value": 64.02623887305084,
+      "terminal_share_of_ev": 0.6652349440704687,
+      "extension_rows": [
+        {
+          "year": 2032,
+          "revenue_growth": 0.06814315842393869,
+          "revenue": 9233.918623328076,
+          "nopat": 2095.914849123007,
+          "net_reinvestment": 952.1483840458308,
+          "fcff": 1143.7664650771762,
+          "pv": 675.8991714074107
+        },
+        {
+          "year": 2033,
+          "revenue_growth": 0.04907157921196934,
+          "revenue": 9687.041592489599,
+          "nopat": 2198.764700663289,
+          "net_reinvestment": 719.3123745138711,
+          "fcff": 1479.4523261494182,
+          "pv": 802.082483749666
+        },
+        {
+          "year": 2034,
+          "revenue_growth": 0.03,
+          "revenue": 9977.652840264287,
+          "nopat": 2264.7276416831883,
+          "net_reinvestment": 452.94552833663766,
+          "fcff": 1811.7821133465507,
+          "pv": 901.150912836439
+        }
+      ]
+    },
+    {
+      "extra_fade_years": 3,
+      "explicit_end_year": 2034,
+      "extension_and_terminal_roic": 0.2,
+      "fair_value": 67.39834998560595,
+      "terminal_share_of_ev": 0.6704467228674708,
+      "extension_rows": [
+        {
+          "year": 2032,
+          "revenue_growth": 0.06814315842393869,
+          "revenue": 9233.918623328076,
+          "nopat": 2095.914849123007,
+          "net_reinvestment": 714.111288034373,
+          "fcff": 1381.803561088634,
+          "pv": 816.5651909759374
+        },
+        {
+          "year": 2033,
+          "revenue_growth": 0.04907157921196934,
+          "revenue": 9687.041592489599,
+          "nopat": 2198.764700663289,
+          "net_reinvestment": 539.4842808854032,
+          "fcff": 1659.280419777886,
+          "pv": 899.5759693024553
+        },
+        {
+          "year": 2034,
+          "revenue_growth": 0.03,
+          "revenue": 9977.652840264287,
+          "nopat": 2264.7276416831883,
+          "net_reinvestment": 339.7091462524782,
+          "fcff": 1925.0184954307101,
+          "pv": 957.4728448887165
+        }
+      ]
+    },
+    {
+      "extra_fade_years": 3,
+      "explicit_end_year": 2034,
+      "extension_and_terminal_roic": 0.3,
+      "fair_value": 70.77046109816109,
+      "terminal_share_of_ev": 0.6751484527479852,
+      "extension_rows": [
+        {
+          "year": 2032,
+          "revenue_growth": 0.06814315842393869,
+          "revenue": 9233.918623328076,
+          "nopat": 2095.914849123007,
+          "net_reinvestment": 476.0741920229154,
+          "fcff": 1619.8406571000917,
+          "pv": 957.2312105444639
+        },
+        {
+          "year": 2033,
+          "revenue_growth": 0.04907157921196934,
+          "revenue": 9687.041592489599,
+          "nopat": 2198.764700663289,
+          "net_reinvestment": 359.65618725693554,
+          "fcff": 1839.1085134063537,
+          "pv": 997.0694548552447
+        },
+        {
+          "year": 2034,
+          "revenue_growth": 0.03,
+          "revenue": 9977.652840264287,
+          "nopat": 2264.7276416831883,
+          "net_reinvestment": 226.47276416831883,
+          "fcff": 2038.2548775148693,
+          "pv": 1013.7947769409939
+        }
+      ]
+    },
+    {
+      "extra_fade_years": 5,
+      "explicit_end_year": 2036,
+      "extension_and_terminal_roic": 0.15,
+      "fair_value": 65.2933370554513,
+      "terminal_share_of_ev": 0.6146603586847921,
+      "extension_rows": [
+        {
+          "year": 2032,
+          "revenue_growth": 0.07577179010872642,
+          "revenue": 9299.866865966836,
+          "nopat": 2110.883781237153,
+          "net_reinvestment": 1066.3029521054423,
+          "fcff": 1044.5808291317107,
+          "pv": 617.2862541747537
+        },
+        {
+          "year": 2033,
+          "revenue_growth": 0.06432884258154482,
+          "revenue": 9898.116537616943,
+          "nopat": 2246.6744917082938,
+          "net_reinvestment": 963.5064647271672,
+          "fcff": 1283.1680269811266,
+          "pv": 695.6672952266764
+        },
+        {
+          "year": 2034,
+          "revenue_growth": 0.05288589505436321,
+          "revenue": 10421.587290061208,
+          "nopat": 2365.4918830980932,
+          "net_reinvestment": 834.0077032098252,
+          "fcff": 1531.484179888268,
+          "pv": 761.7352862324556
+        },
+        {
+          "year": 2035,
+          "revenue_growth": 0.041442947527181605,
+          "revenue": 10853.488585273157,
+          "nopat": 2463.5248390853017,
+          "net_reinvestment": 680.6382042541377,
+          "fcff": 1782.886634831164,
+          "pv": 813.5585068559625
+        },
+        {
+          "year": 2036,
+          "revenue_growth": 0.030000000000000006,
+          "revenue": 11179.093242831352,
+          "nopat": 2537.4305842578606,
+          "net_reinvestment": 507.48611685157226,
+          "fcff": 2029.9444674062884,
+          "pv": 849.6111085827864
+        }
+      ]
+    },
+    {
+      "extra_fade_years": 5,
+      "explicit_end_year": 2036,
+      "extension_and_terminal_roic": 0.2,
+      "fair_value": 69.1274032944822,
+      "terminal_share_of_ev": 0.6158548011001672,
+      "extension_rows": [
+        {
+          "year": 2032,
+          "revenue_growth": 0.07577179010872642,
+          "revenue": 9299.866865966836,
+          "nopat": 2110.883781237153,
+          "net_reinvestment": 799.7272140790816,
+          "fcff": 1311.1565671580715,
+          "pv": 774.8169441807582
+        },
+        {
+          "year": 2033,
+          "revenue_growth": 0.06432884258154482,
+          "revenue": 9898.116537616943,
+          "nopat": 2246.6744917082938,
+          "net_reinvestment": 722.6298485453754,
+          "fcff": 1524.0446431629184,
+          "pv": 826.2581302062375
+        },
+        {
+          "year": 2034,
+          "revenue_growth": 0.05288589505436321,
+          "revenue": 10421.587290061208,
+          "nopat": 2365.4918830980932,
+          "net_reinvestment": 625.5057774073688,
+          "fcff": 1739.9861056907243,
+          "pv": 865.4407480431936
+        },
+        {
+          "year": 2035,
+          "revenue_growth": 0.041442947527181605,
+          "revenue": 10853.488585273157,
+          "nopat": 2463.5248390853017,
+          "net_reinvestment": 510.47865319060327,
+          "fcff": 1953.0461858946983,
+          "pv": 891.2049189082013
+        },
+        {
+          "year": 2036,
+          "revenue_growth": 0.030000000000000006,
+          "revenue": 11179.093242831352,
+          "nopat": 2537.4305842578606,
+          "net_reinvestment": 380.61458763867915,
+          "fcff": 2156.8159966191815,
+          "pv": 902.7118028692106
+        }
+      ]
+    },
+    {
+      "extra_fade_years": 5,
+      "explicit_end_year": 2036,
+      "extension_and_terminal_roic": 0.3,
+      "fair_value": 72.9614695335131,
+      "terminal_share_of_ev": 0.616920431602905,
+      "extension_rows": [
+        {
+          "year": 2032,
+          "revenue_growth": 0.07577179010872642,
+          "revenue": 9299.866865966836,
+          "nopat": 2110.883781237153,
+          "net_reinvestment": 533.1514760527211,
+          "fcff": 1577.7323051844319,
+          "pv": 932.3476341867625
+        },
+        {
+          "year": 2033,
+          "revenue_growth": 0.06432884258154482,
+          "revenue": 9898.116537616943,
+          "nopat": 2246.6744917082938,
+          "net_reinvestment": 481.7532323635836,
+          "fcff": 1764.92125934471,
+          "pv": 956.8489651857986
+        },
+        {
+          "year": 2034,
+          "revenue_growth": 0.05288589505436321,
+          "revenue": 10421.587290061208,
+          "nopat": 2365.4918830980932,
+          "net_reinvestment": 417.0038516049126,
+          "fcff": 1948.4880314931806,
+          "pv": 969.1462098539316
+        },
+        {
+          "year": 2035,
+          "revenue_growth": 0.041442947527181605,
+          "revenue": 10853.488585273157,
+          "nopat": 2463.5248390853017,
+          "net_reinvestment": 340.31910212706885,
+          "fcff": 2123.2057369582326,
+          "pv": 968.85133096044
+        },
+        {
+          "year": 2036,
+          "revenue_growth": 0.030000000000000006,
+          "revenue": 11179.093242831352,
+          "nopat": 2537.4305842578606,
+          "net_reinvestment": 253.74305842578613,
+          "fcff": 2283.6875258320742,
+          "pv": 955.8124971556347
+        }
+      ]
+    }
+  ],
+  "normalized_cash_bridge": {
+    "period": "9M2026",
+    "reported_fcf": 906.2,
+    "normalized_fcff": 676.104,
+    "bridge": [
+      {
+        "item": "Reported 9M2026 operating cash flow less capex",
+        "delta": 906.2,
+        "running_total": 906.2
+      },
+      {
+        "item": "Retain SBC as economic cost; remove reported noncash addback",
+        "delta": -119.1,
+        "running_total": 787.1
+      },
+      {
+        "item": "Remove other noncash CFO adjustments",
+        "delta": -19.0,
+        "running_total": 768.1
+      },
+      {
+        "item": "Remove reported working-capital/lease cash movements",
+        "delta": -48.79999999999999,
+        "running_total": 719.3000000000001
+      },
+      {
+        "item": "Replace net income with operating profit after normalized tax",
+        "delta": -21.076000000000022,
+        "running_total": 698.224
+      },
+      {
+        "item": "Apply normalized incremental operating cash requirement",
+        "delta": -22.120000000000005,
+        "running_total": 676.104
+      }
+    ],
+    "definition": "Reported CFO-capex is not equal to normalized FCFF. This is an explicit valuation normalization, not a restatement of reported historical cash."
+  }
+}

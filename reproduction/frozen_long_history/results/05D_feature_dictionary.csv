@@ -1,0 +1,30 @@
+feature,raw_feature,family,transform,use,reason,historical_source_PIT_established
+search_purchase,search_purchase,search,identity,CANDIDATE,,False
+search_use,search_use,search,identity,CANDIDATE,,False
+search_competition,search_competition,search,identity,CANDIDATE,,False
+yt_top_log,youtube_top_level_count,youtube,log1p,CANDIDATE,,False
+yt_reply_share,youtube_reply_share,youtube,identity,CANDIDATE,,False
+yt_video_log,youtube_commented_video_count,youtube,log1p,CANDIDATE,,False
+yt_hhi,youtube_video_comment_hhi,youtube,identity,CANDIDATE,,False
+yt_persistence,youtube_video_persistence_1q,youtube,identity,CANDIDATE,,False
+yt_iqr_log,youtube_comments_per_video_iqr,youtube,log1p,CANDIDATE,,False
+yt_monthly_cv,youtube_monthly_comment_cv,youtube,identity,CANDIDATE,,False
+yt_top_dlog,youtube_top_level_count,youtube,dlog1p,CANDIDATE,,False
+yt_top_ewma05,youtube_top_level_count,youtube,ewma05,CANDIDATE,,False
+app_all_log,apple_all_review_count,apple,log1p,CANDIDATE,,False
+app_all_low_rating,apple_all_low_rating_share,apple,identity,CANDIDATE,,False
+app_all_mean_rating,apple_all_mean_rating,apple,identity,CANDIDATE,,False
+app_all_coverage,apple_all_active_app_count,apple,identity,COVERAGE_CONTROL,,False
+app_patient_log,apple_patient_review_count,apple,log1p,CANDIDATE,,False
+app_patient_low_rating,apple_patient_low_rating_share,apple,identity,CANDIDATE,,False
+app_reporting_log,apple_reporting_review_count,apple,log1p,CANDIDATE,,False
+app_reporting_low_rating,apple_reporting_low_rating_share,apple,identity,CANDIDATE,,False
+amazon_rating_log_level,amazon_rating_log_level,amazon,identity,CANDIDATE,Declared retrospective candidate; 05D applies its existing pretest eligibility and selection.,False
+amazon_rating_dlog,amazon_rating_dlog,amazon,identity,CANDIDATE,Declared retrospective candidate; 05D applies its existing pretest eligibility and selection.,False
+amazon_review_log_level,amazon_review_log_level,amazon,identity,CANDIDATE,Declared retrospective candidate; 05D applies its existing pretest eligibility and selection.,False
+amazon_review_dlog,amazon_review_dlog,amazon,identity,CANDIDATE,Declared retrospective candidate; 05D applies its existing pretest eligibility and selection.,False
+amazon_star_rating,amazon_star_rating,amazon,identity,CANDIDATE,Declared retrospective candidate; 05D applies its existing pretest eligibility and selection.,False
+amazon_rank_improvement,amazon_rank_improvement,amazon,identity,CANDIDATE,Declared retrospective candidate; 05D applies its existing pretest eligibility and selection.,False
+amazon_price_dlog,amazon_price_dlog,amazon,identity,CANDIDATE,Declared retrospective candidate; 05D applies its existing pretest eligibility and selection.,False
+amazon_badge_dlog,amazon_badge_dlog,amazon,identity,CANDIDATE,Declared retrospective candidate; 05D applies its existing pretest eligibility and selection.,False
+amazon_badge_log_level,amazon_badge_log_level,amazon,identity,DESCRIPTIVE_ONLY,RESERVED_FOR_SEPARATE_MATCHED_SHORT_HISTORY_INCREMENT; not selected or excluded using validation/test errors,False

@@ -1,0 +1,295 @@
+{
+  "schema_version": "DXCM_INVESTMENT_CASE_V1.0",
+  "as_of": "2026-11-25",
+  "quote_date": "2026-11-24",
+  "cash_date": "2026-09-30",
+  "shares_date": "2026-10-22",
+  "units": "USD million, shares million; per-share values USD",
+  "price": 84.64,
+  "wacc": 0.09,
+  "terminal_growth": 0.03,
+  "terminal_roic": 0.2,
+  "tax_rate": 0.22,
+  "margin_of_safety": 0.2,
+  "basic_shares_m": 372.950922,
+  "award_dilution_estimate_m": 1.1,
+  "cash_and_investments_m": 1817.9,
+  "debt_principal_m": 1250.0,
+  "interim_capital_actions_adjustment_m": 0.0,
+  "conversion_price": 162.41,
+  "years": [
+    2027,
+    2028,
+    2029,
+    2030,
+    2031
+  ],
+  "fy26": {
+    "non_gaap_gross_margin": 0.64,
+    "non_gaap_operating_margin": 0.24,
+    "cogs_adjustment_m": 37.4,
+    "operating_adjustment_m": 43.7,
+    "q4_rd_m": 161.6,
+    "q4_da_m": 74.5,
+    "q4_capex_m": 101.9,
+    "q4_us_mix": 0.707764369641156,
+    "q4_marketing_seasonality": 1.1281373844121532,
+    "incremental_nwc_ratio": 0.05
+  },
+  "cases": {
+    "Bear": {
+      "fy26_revenue_m": 5200.0,
+      "us_growth": [
+        0.08,
+        0.06,
+        0.05,
+        0.04,
+        0.04
+      ],
+      "international_growth": [
+        0.07,
+        0.06,
+        0.05,
+        0.04,
+        0.04
+      ],
+      "gross_margin_before_service_stress": [
+        0.635,
+        0.64,
+        0.645,
+        0.65,
+        0.65
+      ],
+      "incremental_service_cost_ratio": [
+        0.0075,
+        0.0075,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "marketing_ratio": [
+        0.083,
+        0.085,
+        0.085,
+        0.083,
+        0.081
+      ],
+      "rd_ratio": [
+        0.125,
+        0.124,
+        0.122,
+        0.12,
+        0.118
+      ],
+      "other_sga_ratio": [
+        0.21,
+        0.212,
+        0.212,
+        0.21,
+        0.208
+      ],
+      "da_ratio": [
+        0.055,
+        0.055,
+        0.055,
+        0.055,
+        0.055
+      ],
+      "capex_ratio": [
+        0.075,
+        0.075,
+        0.07,
+        0.07,
+        0.065
+      ],
+      "incremental_nwc_ratio": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "rationale": "Growth slows to the mid-single digits; replacement and service pressures, marketing competition, and capacity investment constrain margin expansion."
+    },
+    "Base": {
+      "fy26_revenue_m": 5225.0,
+      "us_growth": [
+        0.13,
+        0.12,
+        0.11,
+        0.1,
+        0.09
+      ],
+      "international_growth": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.08
+      ],
+      "gross_margin_before_service_stress": [
+        0.64,
+        0.649,
+        0.657,
+        0.665,
+        0.668
+      ],
+      "incremental_service_cost_ratio": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "marketing_ratio": [
+        0.074,
+        0.073,
+        0.072,
+        0.071,
+        0.07
+      ],
+      "rd_ratio": [
+        0.118,
+        0.116,
+        0.113,
+        0.11,
+        0.108
+      ],
+      "other_sga_ratio": [
+        0.208,
+        0.207,
+        0.204,
+        0.2,
+        0.199
+      ],
+      "da_ratio": [
+        0.054,
+        0.053,
+        0.052,
+        0.051,
+        0.05
+      ],
+      "capex_ratio": [
+        0.065,
+        0.065,
+        0.06,
+        0.06,
+        0.06
+      ],
+      "incremental_nwc_ratio": [
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "rationale": "Approximately double-digit growth through 2030; product and manufacturing efficiency improve gross margin as expense ratios decline. GAAP margin approaches the lower end of management's long-term non-GAAP target after adjustment items."
+    },
+    "Bull": {
+      "fy26_revenue_m": 5250.0,
+      "us_growth": [
+        0.18,
+        0.16,
+        0.14,
+        0.13,
+        0.11
+      ],
+      "international_growth": [
+        0.13,
+        0.13,
+        0.12,
+        0.11,
+        0.09
+      ],
+      "gross_margin_before_service_stress": [
+        0.65,
+        0.661,
+        0.67,
+        0.677,
+        0.68
+      ],
+      "incremental_service_cost_ratio": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "marketing_ratio": [
+        0.073,
+        0.072,
+        0.071,
+        0.07,
+        0.069
+      ],
+      "rd_ratio": [
+        0.118,
+        0.116,
+        0.113,
+        0.11,
+        0.108
+      ],
+      "other_sga_ratio": [
+        0.208,
+        0.207,
+        0.205,
+        0.204,
+        0.202
+      ],
+      "da_ratio": [
+        0.054,
+        0.053,
+        0.052,
+        0.051,
+        0.05
+      ],
+      "capex_ratio": [
+        0.07,
+        0.07,
+        0.065,
+        0.065,
+        0.06
+      ],
+      "incremental_nwc_ratio": [
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "rationale": "Faster adoption, product transition, and international expansion; higher capital investment supports growth. FY2030 GAAP operating margin reaches 29.3%, near the upper end of management's non-GAAP target after adjustment items."
+    }
+  },
+  "reverse": {
+    "fy26_case": "Base",
+    "driver_case": "Base",
+    "cagr_grid": [
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22
+    ],
+    "terminal_ebit_margins": [
+      0.25,
+      0.28,
+      0.3,
+      0.32
+    ],
+    "margin_path": "Linear from FY26E GAAP EBIT margin to chosen FY31 GAAP EBIT margin over five years.",
+    "growth_path": "One constant revenue CAGR in FY27-31; not a unique market consensus forecast."
+  },
+  "method": {
+    "fy26_bridge": "9M2026 actual plus Q4 estimate. Guidance margins are non-GAAP; annual adjustments extend Q3 run-rate. Q4 US mix and marketing seasonality use Q4/Q3 2025. Q4 capex repeats Q4 2025. These are analyst assumptions, not additional company guidance.",
+    "working_capital": "Incremental operating cash investment equals ratio times annual revenue increase. This is a normalized cash requirement, not a forecast balance sheet. Rebate-payable funding is not assumed to expand indefinitely.",
+    "sbc": "SBC remains an economic cost in GAAP EBIT and is not added back to FCFF. Existing award dilution uses the Q3 weighted 1.1m increment as an estimate. Future equity compensation is represented by retained economic expense, without an additional forecast dilution schedule.",
+    "cash_timing": "Full Q4 FCFF is split by days: 56/92 accrued by Nov25 enters estimated unlevered cash bridge; remaining36/92 is discounted to Dec31. Assumes uniform Q4 generation and no unobserved net financing/distributions. The editable capital-actions adjustment captures departures; this is not reported current cash.",
+    "debt": "Principal1250m is deducted and convertible shares excluded (out-of-money at84.64). Settlement discretion and capped-call optionality are not separately priced. Reassess above conversion price162.41. Operating leases remain an operating expense and are not also deducted as financial debt.",
+    "terminal": "Terminal FCFF = FY31 EBIT*(1-tax)*(1+g)*(1-g/ROIC). Thus perpetual growth requires reinvestment; terminal ROIC is an analyst assumption. WACC, g and ROIC are common across cases, not fitted parameters.",
+    "status": "Conditional analyst operating scenarios; neither a calibrated return distribution nor a 12-month price target. No timestamped consensus panel loaded. No automated trade or paid data call."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "moves": [
+    {
+      "from": "tests/legacy/generate_demo_inputs.py",
+      "to": "archive/tests/generate_demo_inputs.py",
+      "sha256": "2941fa1b43e6ec2c3aa248da857d98aba0acd31a9fb724ef3827e2d7322dd0ae",
+      "unchanged_bytes": true
+    },
+    {
+      "from": "tests/legacy/test_app_screening.py",
+      "to": "archive/tests/test_app_screening.py",
+      "sha256": "54714e6af58b24ccd26416ceddd6d49fe4fbb89729491b462736da9e0680de10",
+      "unchanged_bytes": true
+    },
+    {
+      "from": "tests/legacy/test_crossplatform_evidence_v1.py",
+      "to": "tests/test_crossplatform_evidence_v1.py",
+      "sha256": "ed894218c99241303f84ab26384445e30981ce7b6c4469c0149593f0656f9126",
+      "unchanged_bytes": true
+    },
+    {
+      "from": "tests/legacy/test_demand_timeseries_v1.py",
+      "to": "tests/test_demand_timeseries_v1.py",
+      "sha256": "aaef1f8096f799b6b24cd2554891a68c391d078b20d12a8281595c2c8bf44b17",
+      "unchanged_bytes": true
+    },
+    {
+      "from": "tests/legacy/test_dxcm_financial_analysis.py",
+      "to": "archive/tests/test_dxcm_financial_analysis.py",
+      "sha256": "bacd465a79b40d829b1d2840a7680c52454a34926cce9a1a2c7c1cce9c015bac",
+      "unchanged_bytes": true
+    },
+    {
+      "from": "tests/legacy/test_dxcm_pipeline.py",
+      "to": "archive/tests/test_dxcm_pipeline.py",
+      "sha256": "7b75a85b1b9ecfd238f625d20836088ef6f51ce15b061ec942063719abd44e48",
+      "unchanged_bytes": true
+    },
+    {
+      "from": "tests/legacy/test_dynamic_discovery.py",
+      "to": "archive/tests/test_dynamic_discovery.py",
+      "sha256": "ae6c534fe8013e24338089783063fafeb710d6a3f7ec246a85e2a3ac30bf416f",
+      "unchanged_bytes": true
+    },
+    {
+      "from": "tests/legacy/test_google_ads_adapter.py",
+      "to": "archive/tests/test_google_ads_adapter.py",
+      "sha256": "5d541db77a3324ebc3422eeedd3d376ad13cd03524d0626562b1cbaf6496f878",
+      "unchanged_bytes": true
+    },
+    {
+      "from": "tests/legacy/test_market_intelligence_v4.py",
+      "to": "archive/tests/test_market_intelligence_v4.py",
+      "sha256": "0e28e43b3e41857f1efbd8912519fed6b528fffa4d6012826c1656f3d89a3b1b",
+      "unchanged_bytes": true
+    },
+    {
+      "from": "tests/legacy/test_module03_full_mock.py",
+      "to": "archive/tests/test_module03_full_mock.py",
+      "sha256": "4f2b68937939fcf70380b1e3122d531cfd54630fdefdb86ff7f015a302c33b9b",
+      "unchanged_bytes": true
+    },
+    {
+      "from": "tests/legacy/test_verified_competitive_intelligence.py",
+      "to": "tests/test_verified_competitive_intelligence.py",
+      "sha256": "2ca6ae0090ecf7980bda0898671709b965ac4474968f25a23ebb859be0ae4650",
+      "unchanged_bytes": true
+    }
+  ],
+  "active_existing_test_cases": 33,
+  "new_test_cases": 0,
+  "verification": {
+    "active_test_cases": 33,
+    "passed": 33,
+    "failed": 0,
+    "test_elapsed_seconds": 0.706,
+    "test_execution_scope": "3 active modules only; one moved-suite run",
+    "requests_version": "2.32.3",
+    "requests_source": "Existing system installation in /usr/lib/python3/dist-packages; appended to test process import path after primary runtime dependencies",
+    "new_test_cases": 0,
+    "model_fits": 0,
+    "notebook_executions": 0,
+    "provider_calls": 0,
+    "network_installs": 0,
+    "assertions_changed": false,
+    "prior_read_only_candidate_check": "The 11 demand-series checks also passed before moves as a bounded candidate review."
+  }
+}

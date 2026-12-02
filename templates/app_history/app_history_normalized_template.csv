@@ -1,0 +1,1 @@
+﻿provider,provider_app_id,app_key,store_app_id,store,country,device_scope,device_scope_evidence_reference,metric,period_start,period_end,granularity,value,unit,value_status,measurement_type,observed_at_utc,available_at_utc,provider_release_at_utc,vintage_basis,vintage_evidence_reference,vintage_evidence_sha256,source_sha256,source_hash_basis,source_revision,permission_status

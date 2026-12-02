@@ -1,0 +1,381 @@
+{
+  "schema_version": "DXCM_V2_PUBLIC_EVIDENCE_SNAPSHOT_1",
+  "research_as_of": "2026-11-25",
+  "scope": "Aggregate inventory of actual supplied observations. Display and collection planning only; this file does not grant training eligibility or implement a digital-to-revenue coefficient.",
+  "source_material_included": false,
+  "inventory_counts": {
+    "selected_unique_youtube_videos": 1840,
+    "selected_video_memberships": 2590,
+    "youtube_comments": 5336,
+    "apple_app_reviews": 69,
+    "full_text_records": 5405,
+    "app_metadata_snapshots": 6,
+    "app_download_history_rows": 0,
+    "amazon_accessory_observation_rows": 0,
+    "independently_reviewed_text_records": 0,
+    "text_candidate_events": 14753,
+    "reported_us_revenue_quarters": 24,
+    "global_marketing_expense_quarters": 11
+  },
+  "model_eligibility_at_actual_m04_run": {
+    "source_family_feature_rows": {
+      "search": 13600,
+      "search_coverage": 13600,
+      "text_semantics": 476,
+      "video_snapshot": 400,
+      "financial": 103,
+      "text_coverage": 26,
+      "app_snapshot": 12
+    },
+    "eligible_feature_rows_by_family": {
+      "app_snapshot": 0,
+      "financial": 103,
+      "search": 0,
+      "search_coverage": 0,
+      "text_coverage": 0,
+      "text_semantics": 0,
+      "video_snapshot": 0
+    },
+    "current_origin_inventory": [
+      {
+        "feature_family": "app_snapshot",
+        "feature_definitions": 12,
+        "available_at_origin": 12,
+        "nonmissing_value": 12,
+        "qualified_for_model": 0
+      },
+      {
+        "feature_family": "financial",
+        "feature_definitions": 10,
+        "available_at_origin": 10,
+        "nonmissing_value": 10,
+        "qualified_for_model": 10
+      },
+      {
+        "feature_family": "search",
+        "feature_definitions": 680,
+        "available_at_origin": 680,
+        "nonmissing_value": 521,
+        "qualified_for_model": 0
+      },
+      {
+        "feature_family": "search_coverage",
+        "feature_definitions": 680,
+        "available_at_origin": 680,
+        "nonmissing_value": 680,
+        "qualified_for_model": 0
+      },
+      {
+        "feature_family": "text_coverage",
+        "feature_definitions": 26,
+        "available_at_origin": 26,
+        "nonmissing_value": 26,
+        "qualified_for_model": 0
+      },
+      {
+        "feature_family": "text_semantics",
+        "feature_definitions": 476,
+        "available_at_origin": 476,
+        "nonmissing_value": 476,
+        "qualified_for_model": 0
+      },
+      {
+        "feature_family": "video_snapshot",
+        "feature_definitions": 400,
+        "available_at_origin": 400,
+        "nonmissing_value": 398,
+        "qualified_for_model": 0
+      }
+    ],
+    "semantic_training_eligible_text_records": 0,
+    "joint_digital_revenue_model_adoption": "NOT_ADOPTED",
+    "interpretation": "Stored rows, native observations, validated semantic labels, and eligible training features are different quantities. Prior M05B search experiments used a separate retrospective experimental policy and were not adopted."
+  },
+  "apps": {
+    "platform": "APPLE_APP_STORE",
+    "storefront": "us",
+    "snapshot_observation_range": {
+      "first": "2026-11-23T06:41:00.404478+00:00",
+      "last": "2026-11-23T06:41:02.937382+00:00",
+      "distinct_timestamps": 6,
+      "missing_rows": 0
+    },
+    "metadata_app_ids": [
+      "1209262925",
+      "1569432518",
+      "6670330506",
+      "1524572429",
+      "1325992472",
+      "6502610344"
+    ],
+    "metadata_titles": [
+      "Dexcom G6",
+      "Dexcom G7",
+      "Libre by Abbott",
+      "FreeStyle Libre 3 – US",
+      "FreeStyle LibreLink - US",
+      "Eversense 365"
+    ],
+    "review_sample_by_app": [
+      {
+        "app_id": "1524572429",
+        "title": "FreeStyle Libre 3 – US",
+        "company": "ABBOTT",
+        "reviews": 50
+      },
+      {
+        "app_id": "6502610344",
+        "title": "Eversense 365",
+        "company": "SENSEONICS_ECOSYSTEM",
+        "reviews": 19
+      }
+    ],
+    "dexcom_source_app_reviews": 0,
+    "review_observed_at": {
+      "first": "2026-11-23T06:41:01.997042+00:00",
+      "last": "2026-11-23T06:41:03.081475+00:00",
+      "distinct_timestamps": 2,
+      "missing_rows": 0
+    },
+    "review_updated_date_range": {
+      "first": "2024-11-15T18:42:35+00:00",
+      "last": "2026-11-21T12:30:29+00:00",
+      "distinct_timestamps": 69,
+      "missing_rows": 0
+    },
+    "verified_first_publication_dates": 0,
+    "download_history_status": "NOT_PROVIDED",
+    "not_equivalent_to_downloads": [
+      "store_rating",
+      "store_rating_count",
+      "sample_review_count"
+    ],
+    "caveats": [
+      "US storefront is the store selection, not verified patient residence.",
+      "The App review sample contains no Dexcom-source reviews; six metadata apps are not six review corpora.",
+      "Stelo is absent from the six current metadata snapshots.",
+      "Download-history row count zero denotes missing history, not zero actual downloads."
+    ]
+  },
+  "youtube": {
+    "dataset_mode": "CURRENT_NATIVE_SNAPSHOT",
+    "forecast_eligibility": "NOT_APPROVED_NOT_VALIDATED",
+    "published_at": {
+      "first": "2024-10-02T17:42:23+00:00",
+      "last": "2026-09-30T23:03:42+00:00",
+      "distinct_timestamps": 1840,
+      "missing_rows": 0
+    },
+    "observed_at": {
+      "first": "2026-11-23T23:55:21.617570+00:00",
+      "last": "2026-11-24T21:41:59.870922+00:00",
+      "distinct_timestamps": 56,
+      "missing_rows": 0
+    },
+    "source_refresh_or_expiry_at": "2026-12-22T23:55:02.392818+00:00",
+    "publication_quarter_video_counts": {
+      "2024Q4": 81,
+      "2025Q1": 199,
+      "2025Q2": 221,
+      "2025Q3": 246,
+      "2025Q4": 240,
+      "2026Q1": 250,
+      "2026Q2": 300,
+      "2026Q3": 303
+    },
+    "identity_not_verified_videos": 1840,
+    "audience_territory_unknown_videos": 1840,
+    "comment_parent_videos": 171,
+    "comment_published_at": {
+      "first": "2024-10-21T04:01:40+00:00",
+      "last": "2026-11-24T18:08:06+00:00",
+      "distinct_timestamps": 5335,
+      "missing_rows": 0
+    },
+    "comment_observed_at": {
+      "first": "2026-11-23T23:55:30.000040+00:00",
+      "last": "2026-11-24T21:42:47.535441+00:00",
+      "distinct_timestamps": 171,
+      "missing_rows": 0
+    },
+    "collection": {
+      "status": "PARTIAL_COLLECTION_REVIEW_REQUIRED",
+      "stop": "STOPPED_LOCAL_RUN_SEARCH_CAP",
+      "groups_total": 240,
+      "complete": 86,
+      "partial": 1,
+      "not_attempted": 153,
+      "searched_groups": 87
+    },
+    "older_vs_newer_export": {
+      "older_rows": 716,
+      "overlap_videos": 716,
+      "overlap_with_changed_observed_at": 14,
+      "overlap_with_changed_views": 7,
+      "overlap_with_changed_likes": 1,
+      "overlap_with_changed_comments": 0,
+      "interpretation": "Mostly cache reuse and expanded discovery, not two complete comparable refresh waves. Fourteen timestamp changes over less than one day are not a quarterly engagement history."
+    },
+    "caveats": [
+      "Counts are lifetime native counts observed in November 2026, not views or likes earned in the publication quarter.",
+      "A selection product label records the discovery query, not verified video product identity.",
+      "The newer export expands discovery and mostly reuses cached metrics; it is not a second complete refresh wave.",
+      "Current selected catalog is not exhaustive platform coverage or a representative sample of US CGM users."
+    ]
+  },
+  "text_validation": {
+    "effective_engine": "RULES",
+    "independent_review_status": "PENDING_INDEPENDENT_REVIEW",
+    "human_reviewed_records": 0,
+    "validation_metric_rows": 0,
+    "language_processing": {
+      "EN_ANALYSIS_CANDIDATE": 2982,
+      "LANGUAGE_UNVERIFIED_OR_UNSUPPORTED": 2255,
+      "NO_LANGUAGE_CONTENT": 168
+    },
+    "product_attribution": {
+      "CONTEXT_ONLY": 4239,
+      "EXPLICIT_SINGLE": 786,
+      "EXPLICIT_MULTI": 380
+    },
+    "frozen_probability_review_sample": 120,
+    "frozen_challenge_sample": 50,
+    "probability_sample_development_records": 96,
+    "probability_sample_holdout_records": 24,
+    "caveat": "Candidate labels are unvalidated; exact text hashes and evidence offsets establish internal traceability, not semantic accuracy, actual customer churn or cost incidence."
+  },
+  "search": [
+    {
+      "view": "CORRECTED_SOURCE_LATEST",
+      "rows": 550020,
+      "measurement_units": 9167,
+      "months": 60,
+      "first_month": "2021-10",
+      "last_month": "2026-09",
+      "valid_rows": 395633,
+      "units_with_60_valid_months": 3521,
+      "observation_status": {
+        "REPORTED_VALUE": 275995,
+        "MISSING": 154387,
+        "SOURCE_REPORTED_ZERO": 119638
+      },
+      "semantic_review_status": {
+        "NOT_COMPLETED": 550020
+      },
+      "provider": "DataForSEO",
+      "geography_code": 2840,
+      "geography_label": "US",
+      "language": "en",
+      "metric": "MONTHLY_SEARCH_VOLUME_ESTIMATE",
+      "search_network": "UNKNOWN",
+      "retrieval_times": {
+        "first": "2026-11-22T18:57:03.356494+00:00",
+        "last": "2026-11-22T19:19:51.355157+00:00",
+        "distinct_timestamps": 93
+      },
+      "interpretation": "Retrospective vendor history retrieved in November 2026. Historical month labels do not reconstruct what the vendor would have shown at each historical forecast origin. Do not redistribute licensed source files in the public repository."
+    },
+    {
+      "view": "CORRECTED_VINTAGE_SCREENED",
+      "rows": 550020,
+      "measurement_units": 9167,
+      "months": 60,
+      "first_month": "2021-10",
+      "last_month": "2026-09",
+      "valid_rows": 351956,
+      "units_with_60_valid_months": 1850,
+      "observation_status": {
+        "REPORTED_VALUE": 260237,
+        "MISSING": 154387,
+        "SOURCE_REPORTED_ZERO": 91719,
+        "NUMERIC_CONFLICT": 43677
+      },
+      "semantic_review_status": {
+        "NOT_COMPLETED": 550020
+      },
+      "provider": "DataForSEO",
+      "geography_code": 2840,
+      "geography_label": "US",
+      "language": "en",
+      "metric": "MONTHLY_SEARCH_VOLUME_ESTIMATE",
+      "search_network": "UNKNOWN",
+      "retrieval_times": {
+        "first": "2026-11-22T18:57:03.356494+00:00",
+        "last": "2026-11-22T19:19:51.355157+00:00",
+        "distinct_timestamps": 93
+      },
+      "interpretation": "Retrospective vendor history retrieved in November 2026. Historical month labels do not reconstruct what the vendor would have shown at each historical forecast origin. Do not redistribute licensed source files in the public repository."
+    }
+  ],
+  "amazon": {
+    "observation_rows": 0,
+    "verified_asin_registry_rows": 0,
+    "status": "NOT_ACQUIRED_IN_ACTUAL_INPUTS",
+    "screenshot_status": "A retail screenshot was discussed, but no verified ASIN history or observation table has been imported.",
+    "fixture_boundary": "Empty input templates and synthetic validation examples are excluded from all observation counts."
+  },
+  "financial_labels": {
+    "target": "DXCM_US_REPORTED_REVENUE",
+    "quarters": 24,
+    "first_quarter": "2020Q4",
+    "last_quarter": "2026Q3",
+    "unit": "USD million",
+    "availability": "Metric-specific explicit disclosure dates."
+  },
+  "marketing_context": {
+    "geography": "GLOBAL",
+    "quarters": 11,
+    "first_quarter": "2024Q1",
+    "last_quarter": "2026Q3",
+    "recovered_rows_added_earlier_forecast_origins": 0,
+    "caveat": "Some prior-year values were recovered from later comparative filings. Global marketing expense is not US incremental customer acquisition cost."
+  },
+  "source_receipts": [
+    {
+      "filename": "M04_Run_Manifest.json",
+      "sha256": "f9ad7c02bf119189902a129bb724cc6041c80c7575a277951baa9769313dd855",
+      "label": "Latest actual input manifest"
+    },
+    {
+      "filename": "M04_Source_Feature_Panel.csv",
+      "sha256": "1597dad2824e81a54fa3b63644a3f558e18a6e910e073053fdd43c32802c3930",
+      "label": "Latest actual feature panel"
+    },
+    {
+      "filename": "M04_Text_Labels.jsonl",
+      "sha256": "0d485b90792579e039f49ab97787235fb80ddab97248eec75b75d0fb5b8e395f",
+      "label": "Latest full native text export; raw texts excluded"
+    },
+    {
+      "filename": "youtube_observations(1).json",
+      "sha256": "28a9035df2af25f0db1e3017f3e86809b9fe4c054d0d38eec0979040eb37a347",
+      "label": "Current selected video observations; raw rows excluded"
+    },
+    {
+      "filename": "youtube_observations.json",
+      "sha256": "eac90d96c4aecdaa7ae597932af9b405c84490399dac7750ea6669735531c66e",
+      "label": "Earlier selected video observations; raw rows excluded"
+    },
+    {
+      "filename": "R31_Search_Unit_Months.csv.gz",
+      "sha256": "c6ed1677bccf76bd69716723c60a57d69356eec6baf5c96df3d21ef28c2390ad",
+      "label": "CORRECTED_SOURCE_LATEST"
+    },
+    {
+      "filename": "R31_Search_Unit_Months.csv.gz",
+      "sha256": "33e37cbb52341630703a2962118e4bdb23b38928efc501335272a26423bdaa50",
+      "label": "CORRECTED_VINTAGE_SCREENED"
+    },
+    {
+      "filename": "M04_Target_Labels.csv",
+      "sha256": "0ec4f2f0abea81f421744e9bd88b260009a829fc894534708add599e737c7520",
+      "label": "Reported financial targets"
+    },
+    {
+      "filename": "recovered_marketing_11q.json",
+      "sha256": "d86e5b3b241c7492654dddcf2f21314288e493a874386bb40530a5d134d60edd",
+      "label": "Recovered financial disclosure context"
+    }
+  ],
+  "publication_boundary": "This snapshot contains aggregate counts, app identifiers, dates and source hashes only. It excludes raw search records, user review text, usernames, video IDs, comment IDs and machine-specific paths."
+}

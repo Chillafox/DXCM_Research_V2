@@ -1,0 +1,21 @@
+{
+  "release": "DXCM English V2",
+  "date": "2026-12-02",
+  "current_target": "2026Q4",
+  "current_notebook_sha256": "5cf77dd212ff028b88ca7c0b041190d32feba27c4a8d32740ad25f4df939b0ed",
+  "current_q4_rows": 77,
+  "fixed_algorithm_source_rows": 64,
+  "comparable_confirmation_rows": 154,
+  "english_notebook_overlays": 6,
+  "readme_embedded_figures": 7,
+  "current_readme_and_guide_links": "resolved",
+  "authored_language": "English; two legacy Chinese input aliases retained in 04 for compatibility; frozen original evidence is unchanged",
+  "credential_scan": "No credential files or credential literals found in the scoped packaging scan; one compressed-snapshot text pattern was checked after decoding and was not a credential",
+  "model_execution": "77 new Q3 fits and four bounded RF diagnostics during closure; no full-grid rerun during packaging",
+  "full_offline_runner": "Prepared and statically checked; not executed as a new full run during packaging",
+  "html_preview": "HTML generated with embedded images and local links checked; browser screenshot unavailable because installed launcher lacks a browser binary",
+  "figure_review": "Main workflow, all-combination heatmap, Q4 estimate chart, Q2/Q3 confirmation and V3 map inspected visually",
+  "full_vendor_raw_caches_included": false,
+  "v1_valuation": "Preserved as dated reference; new Q4-linked V2 valuation not claimed",
+  "notes": "These are release assembly checks, not a blanket validation of every notebook or all model assumptions."
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "DXCM_V2_OPERATING_SCENARIOS_1.0",
+  "status": "ILLUSTRATIVE_SCENARIOS_NOT_EMPIRICALLY_ESTIMATED_OR_ADOPTED",
+  "baseline_monthly_continuation": 0.985,
+  "fy2026_average_paid_use_index": 100.0,
+  "us_acquisition_sensitive_share_of_global_marketing": 0.35,
+  "continuation_identification_grid": [0.97, 0.985, 0.995],
+  "structural_sensitivity": {
+    "monthly_continuation_grid": [0.97, 0.985, 0.995],
+    "us_acquisition_marketing_share_grid": [0.20, 0.35, 0.50]
+  },
+  "scenarios": [
+    {
+      "id": "V1_RECONCILIATION",
+      "label": "V1 financial baseline",
+      "rationale": "Zero intervention reproduces the frozen V1 Base financial and valuation results. The use-state decomposition is an accounting reconciliation, not observed users."
+    },
+    {
+      "id": "ADOPTION_AND_CONTINUATION",
+      "label": "Stronger adoption and continuation, with investment",
+      "gross_addition_multiplier": [1.12, 1.12, 1.10, 1.08, 1.06],
+      "continuation_delta_pp": 0.10,
+      "net_revenue_per_paid_use_multiplier": 1.0,
+      "acquisition_unit_cost_multiplier": [1.08, 1.06, 1.04, 1.03, 1.02],
+      "incremental_us_service_cost_ratio": 0.001,
+      "incremental_us_capex_ratio": [0.005, 0.005, 0.003, 0.002, 0.002],
+      "rationale": "Illustrative joint improvement: higher gross additions and continuation require acquisition spending, service resources and capacity investment. These changes have not been inferred from App or accessory data."
+    },
+    {
+      "id": "MIGRATION_ONLY",
+      "label": "Attention and internal product migration only",
+      "internal_migration_fraction": 0.25,
+      "rationale": "Illustrative 25% internal migration produces no new paid use by itself. Shared or replacement patient apps must not mechanically increase the user base or valuation."
+    },
+    {
+      "id": "GROWTH_WITH_COST_BURDEN",
+      "label": "More acquisition, weaker continuation and higher costs",
+      "gross_addition_multiplier": 1.12,
+      "continuation_delta_pp": -0.05,
+      "net_revenue_per_paid_use_multiplier": 0.99,
+      "acquisition_unit_cost_multiplier": 1.25,
+      "incremental_us_service_cost_ratio": 0.006,
+      "incremental_us_capex_ratio": 0.01,
+      "rationale": "Illustrative acquisition growth coexists with weaker continuation, lower net monetization and more marketing, service and capacity expense. Greater digital activity need not deliver equivalent cash-flow growth."
+    },
+    {
+      "id": "CONTINUATION_AND_COMPETITION_PRESSURE",
+      "label": "Adoption and continuation pressure",
+      "gross_addition_multiplier": 0.90,
+      "continuation_delta_pp": -0.15,
+      "net_revenue_per_paid_use_multiplier": 0.98,
+      "acquisition_unit_cost_multiplier": 1.10,
+      "incremental_us_service_cost_ratio": 0.004,
+      "incremental_us_capex_ratio": 0.003,
+      "rationale": "Illustrative lower additions and continuation compound over time while net monetization weakens. Service and acquisition intensity remain elevated."
+    }
+  ],
+  "price_requirements": {
+    "gross_addition_multiplier_bracket": [0.5, 2.0],
+    "settings": [
+      {
+        "id": "BASE_COST_AND_CONTINUATION",
+        "label": "V1 cost intensity and assumed continuation"
+      },
+      {
+        "id": "CONTINUATION_IMPROVES_WITH_INVESTMENT",
+        "label": "Continuation improves with acquisition and capital expense",
+        "continuation_delta_pp": 0.10,
+        "acquisition_unit_cost_multiplier": 1.08,
+        "incremental_us_service_cost_ratio": 0.001,
+        "incremental_us_capex_ratio": 0.005
+      },
+      {
+        "id": "HIGHER_COST_AND_WEAKER_CONTINUATION",
+        "label": "Higher costs and weaker continuation",
+        "continuation_delta_pp": -0.05,
+        "net_revenue_per_paid_use_multiplier": 0.99,
+        "acquisition_unit_cost_multiplier": 1.25,
+        "incremental_us_service_cost_ratio": 0.006,
+        "incremental_us_capex_ratio": 0.01
+      }
+    ]
+  }
+}

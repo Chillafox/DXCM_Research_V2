@@ -1,0 +1,3 @@
+# Recorded model and figure environment for this V2 release.
+# Acquisition and legacy report dependencies are preserved under requirements/reference/.
+-r requirements-model-closure.txt

@@ -1,0 +1,24 @@
+{
+  "module": "03B — Market Intelligence V4",
+  "focus_company": "dexcom",
+  "geography": "United States",
+  "language": "en",
+  "top_n_per_research_group": 100,
+  "analysis_mode": "offline_from_cached_api_response",
+  "allow_paid_search": false,
+  "future_approved_entity_deep_dive": {
+    "endpoint": "dataforseo_labs/google/keyword_suggestions/live",
+    "per_entity_limit": 100,
+    "max_new_calls_first_pilot": 1,
+    "post_call_spend_stop_usd": 0.20,
+    "paid_calls_require_explicit_execute": true
+  },
+  "no_assumptions": [
+    "Search volume is neither revenue, users, market share, nor sales",
+    "Generic industry search cannot be ranked with branded products",
+    "Candidate names are not verified products or rivals",
+    "No sum of close variants without evidence of disjoint volume",
+    "No point-in-time financial forecasting without timestamped source vintages",
+    "No demand or investment score until an out-of-sample validated forecast exists"
+  ]
+}

@@ -1,0 +1,18 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",pad="0.3",nodesep="0.45",ranksep="0.55",fontname="DejaVu Sans",label="V3: the next research layers",labelloc=t,fontsize=23,fontcolor="#17334b"];
+ node [shape=box,style="rounded,filled",fillcolor="#e8f2f1",color="#168a8b",fontname="DejaVu Sans",fontsize=15,fontcolor="#17334b",margin="0.23,0.16"];
+ edge [color="#6e8799",fontname="DejaVu Sans",fontsize=12,arrowsize=.7];
+ e [label="EQUITY RESEARCH
+How does the business create value?",fillcolor="#17334b",fontcolor="white"];
+ a [label="ALTERNATIVE DATA
+Observe activity outside financial reports"];
+ q [label="QUANTITATIVE RESEARCH
+Turn a question into a fair numerical test"];
+ s [label="STOCK SELECTION
+Compare companies and investment expectations",fillcolor="#fff4e2",color="#d18b32"];
+ t [label="STRATEGY RESEARCH
+Test decision rules, risk and trading costs",fillcolor="#fff4e2",color="#d18b32"];
+ {rank=same;a;q;}
+ e->a[label="evidence"]; e->q[label="methods"];a->q[label="measurable signals"];
+ q->s[label="future broader application",style=dashed];e->s[style=dashed];s->t[label="future strategy layer",style=dashed];
+}

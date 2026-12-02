@@ -1,0 +1,35 @@
+{
+  "scope": "Notebook/test organization and presentation only",
+  "main_notebooks": [
+    "01_research_walkthrough.ipynb",
+    "05D_dxcm_joint_feature_model.ipynb"
+  ],
+  "supporting_workflows": 14,
+  "archived_notebooks": 9,
+  "active_test_cases": 33,
+  "test_cases_added": 0,
+  "test_verification": {
+    "active_test_cases": 33,
+    "passed": 33,
+    "failed": 0,
+    "test_elapsed_seconds": 0.706,
+    "test_execution_scope": "3 active modules only; one moved-suite run",
+    "requests_version": "2.32.3",
+    "requests_source": "Existing system installation in /usr/lib/python3/dist-packages; appended to test process import path after primary runtime dependencies",
+    "new_test_cases": 0,
+    "model_fits": 0,
+    "notebook_executions": 0,
+    "provider_calls": 0,
+    "network_installs": 0,
+    "assertions_changed": false,
+    "prior_read_only_candidate_check": "The 11 demand-series checks also passed before moves as a bounded candidate review."
+  },
+  "walkthrough_cells": 16,
+  "walkthrough_executed_code_cells": 7,
+  "walkthrough_bytes": 30994,
+  "preserved_evidence_files": 197,
+  "model_evidence_changes": [],
+  "missing_current_links": [],
+  "model_fits_in_cleanup": 0,
+  "source_api_calls_in_cleanup": 0
+}

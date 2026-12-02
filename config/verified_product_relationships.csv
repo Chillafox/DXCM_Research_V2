@@ -1,0 +1,4 @@
+source_entity_id,target_entity_id,relation_type,official_source_url,verification_note,verified_on
+DEXCOM_G7,INSULET_OMNIPOD5,INTEGRATES_WITH,https://www.omnipod.com/current-podders/resources/omnipod-5/faqs/dexcom-g7,Omnipod 5 supports G7 CGM,2026-11-16
+DEXCOM_G6,INSULET_OMNIPOD5,INTEGRATES_WITH,https://www.omnipod.com/current-podders/resources/omnipod-5/faqs/dexcom-g7,Omnipod 5 supports G6 CGM,2026-11-16
+ABBOTT_LIBRE_3_PLUS,INSULET_OMNIPOD5,INTEGRATES_WITH,https://www.omnipod.com/current-podders/resources/omnipod-5/device-compatibility,Omnipod 5 supports Libre 3 Plus in compatible configurations,2026-11-16

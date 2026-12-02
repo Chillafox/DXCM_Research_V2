@@ -1,0 +1,764 @@
+{
+  "version": "accessory_history_prep_v1",
+  "mode": "PREPARE",
+  "network_requests": 0,
+  "paid_requests": 0,
+  "all_master_products": [
+    {
+      "canonical_product_id": "DEXCOM_G7",
+      "canonical_company_id": "DEXCOM",
+      "product_name": "Dexcom G7",
+      "economic_role": "SUBJECT",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "DEXCOM_G7_15D",
+      "canonical_company_id": "DEXCOM",
+      "product_name": "Dexcom G7 15 Day",
+      "economic_role": "SUBJECT",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "DEXCOM_G6",
+      "canonical_company_id": "DEXCOM",
+      "product_name": "Dexcom G6",
+      "economic_role": "SUBJECT",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "DEXCOM_G6_PRO",
+      "canonical_company_id": "DEXCOM",
+      "product_name": "Dexcom G6 Pro",
+      "economic_role": "SUBJECT",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "DEXCOM_STELO",
+      "canonical_company_id": "DEXCOM",
+      "product_name": "Stelo",
+      "economic_role": "SUBJECT_ADJACENT",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "ABBOTT_LIBRE_2",
+      "canonical_company_id": "ABBOTT",
+      "product_name": "FreeStyle Libre 2",
+      "economic_role": "DIRECT_CGM_RIVAL",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "ABBOTT_LIBRE_2_PLUS",
+      "canonical_company_id": "ABBOTT",
+      "product_name": "FreeStyle Libre 2 Plus",
+      "economic_role": "DIRECT_CGM_RIVAL",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "ABBOTT_LIBRE_3",
+      "canonical_company_id": "ABBOTT",
+      "product_name": "FreeStyle Libre 3",
+      "economic_role": "DIRECT_CGM_RIVAL",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "ABBOTT_LIBRE_3_PLUS",
+      "canonical_company_id": "ABBOTT",
+      "product_name": "FreeStyle Libre 3 Plus",
+      "economic_role": "DIRECT_CGM_RIVAL",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "MEDTRONIC_SIMPLERA",
+      "canonical_company_id": "MEDTRONIC",
+      "product_name": "Simplera CGM",
+      "economic_role": "DIRECT_CGM_RIVAL",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "MEDTRONIC_SIMPLERA_SYNC",
+      "canonical_company_id": "MEDTRONIC",
+      "product_name": "Simplera Sync",
+      "economic_role": "DIRECT_CGM_RIVAL",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "MEDTRONIC_GUARDIAN4",
+      "canonical_company_id": "MEDTRONIC",
+      "product_name": "Guardian 4",
+      "economic_role": "DIRECT_CGM_RIVAL",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "SENSEONICS_EVERSENSE_E3",
+      "canonical_company_id": "SENSEONICS",
+      "product_name": "Eversense E3",
+      "economic_role": "DIRECT_CGM_RIVAL",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "SENSEONICS_EVERSENSE365",
+      "canonical_company_id": "SENSEONICS",
+      "product_name": "Eversense 365",
+      "economic_role": "DIRECT_CGM_RIVAL",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "INSULET_OMNIPOD5",
+      "canonical_company_id": "INSULET",
+      "product_name": "Omnipod 5",
+      "economic_role": "COMPLEMENT_AID",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    },
+    {
+      "canonical_product_id": "ABBOTT_LINGO",
+      "canonical_company_id": "ABBOTT",
+      "product_name": "Lingo by Abbott",
+      "economic_role": "DIRECT_CGM_RIVAL",
+      "registered_asins": 0,
+      "coverage_status": "ASIN_DISCOVERY_REQUIRED",
+      "compatibility_validated": false,
+      "target_start": "2021-10-01",
+      "target_end_exclusive": "2026-10-01",
+      "historical_downloaded": false
+    }
+  ],
+  "registry": [],
+  "registry_exclusions": [],
+  "discovery_queries": [
+    {
+      "query_id": "db967313363217ab7563",
+      "canonical_product_id": "DEXCOM_G7",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "dexcom g7",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "7935bb0b6876b05d2457",
+      "canonical_product_id": "DEXCOM_G7",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "g7",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "2e0610bb30d9b445e1e1",
+      "canonical_product_id": "DEXCOM_G7_15D",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "dexcom g7 15 day",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "2a3201fcfeabce41476c",
+      "canonical_product_id": "DEXCOM_G7_15D",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "g7 15 day",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "6d3af6a9905a8a14f00e",
+      "canonical_product_id": "DEXCOM_G6",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "dexcom g6",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "044e727fa3783fcfe21d",
+      "canonical_product_id": "DEXCOM_G6",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "g6",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "d0e6598a4d1e57631386",
+      "canonical_product_id": "DEXCOM_G6_PRO",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "dexcom g6 pro",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "923babb7cbddac3b3645",
+      "canonical_product_id": "DEXCOM_STELO",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "stelo",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "f6b7f7672a06d2e767c2",
+      "canonical_product_id": "DEXCOM_STELO",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "stelo by dexcom",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "1b70023d5a5d239527d0",
+      "canonical_product_id": "ABBOTT_LIBRE_2",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "freestyle libre 2",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "3f4a615839d515619e92",
+      "canonical_product_id": "ABBOTT_LIBRE_2",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "libre 2",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "80a7d672d9bff6fd0df2",
+      "canonical_product_id": "ABBOTT_LIBRE_2_PLUS",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "freestyle libre 2 plus",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "39c39d7c7030c32fb6f3",
+      "canonical_product_id": "ABBOTT_LIBRE_2_PLUS",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "libre 2 plus",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "53edacde9b21a5280627",
+      "canonical_product_id": "ABBOTT_LIBRE_3",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "freestyle libre 3",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "cd83a96a8157541b53f7",
+      "canonical_product_id": "ABBOTT_LIBRE_3",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "libre 3",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "71935db10600169afe29",
+      "canonical_product_id": "ABBOTT_LIBRE_3_PLUS",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "freestyle libre 3 plus",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "d0918f18c2a4ad5f9807",
+      "canonical_product_id": "ABBOTT_LIBRE_3_PLUS",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "libre 3 plus",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "a04f9776640221ed37ea",
+      "canonical_product_id": "MEDTRONIC_SIMPLERA",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "simplera",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "841c182241148cccd39d",
+      "canonical_product_id": "MEDTRONIC_SIMPLERA",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "simplera cgm",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "de215a0c941746cdc210",
+      "canonical_product_id": "MEDTRONIC_SIMPLERA_SYNC",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "simplera sync",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "b82f7e93a422de493402",
+      "canonical_product_id": "MEDTRONIC_GUARDIAN4",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "guardian 4",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "1f719355cf23b09da3d6",
+      "canonical_product_id": "MEDTRONIC_GUARDIAN4",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "guardian sensor 4",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "05fa994197cee815028e",
+      "canonical_product_id": "SENSEONICS_EVERSENSE_E3",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "eversense e3",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "8a2a4c3de75150f4c9c8",
+      "canonical_product_id": "SENSEONICS_EVERSENSE365",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "eversense 365",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "702fb71758a703d839ec",
+      "canonical_product_id": "INSULET_OMNIPOD5",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "omnipod 5",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "7f7506e9c1a2d7f2dd98",
+      "canonical_product_id": "ABBOTT_LINGO",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "abbott lingo",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "1c6c634a64d48efca242",
+      "canonical_product_id": "ABBOTT_LINGO",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "lingo",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "fe17873f9b21f4f68ef2",
+      "canonical_product_id": "ABBOTT_LINGO",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "lingo by abbott",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "65f026747a07a648b9f6",
+      "canonical_product_id": null,
+      "canonical_family_id": "ABBOTT_LIBRE_FAMILY",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "freestyle libre",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "78253216f772a529922f",
+      "canonical_product_id": null,
+      "canonical_family_id": "ABBOTT_LIBRE_FAMILY",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "libre",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "011bf7ec44b890447f8d",
+      "canonical_product_id": null,
+      "canonical_family_id": "SENSEONICS_EVERSENSE",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "eversense",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    },
+    {
+      "query_id": "276d07705ce38658f59d",
+      "canonical_product_id": null,
+      "canonical_family_id": "INSULET_OMNIPOD",
+      "query_context_only": true,
+      "method": "POST",
+      "endpoint": "https://api.keepa.com/query",
+      "params_without_credentials": {
+        "domain": 1
+      },
+      "body": {
+        "title": "omnipod",
+        "page": 0,
+        "perPage": 100
+      },
+      "pagination": "ALL_SOURCE_PAGES_WITH_SAVED_CURSOR_AND_10000_QUERY_BOUND",
+      "paid_execution": "NOT_AUTHORIZED_BY_PREPARATION"
+    }
+  ],
+  "product_requests": [],
+  "discovery_frame_status": "MASTER_ALIASES_REGISTERED_ACCESSORY_RELEVANCE_REVIEW_REQUIRED",
+  "cost_plan": {
+    "currency_quote": null,
+    "subscription_cost_usd": null,
+    "subscription_status": "CURRENT_QUOTE_REQUIRED",
+    "approved_new_spend_usd": 0,
+    "product_request_max_tokens": 0,
+    "discovery_cost_tokens": null,
+    "discovery_cost_formula": "Sum over saved Finder pages of 10 + ceil(returned_ASINs/100); verify tokensConsumed.",
+    "all_retrievable_final_cost": "UNKNOWN_UNTIL_DISCOVERY_AND_PROVIDER_COVERAGE_AUDIT"
+  }
+}

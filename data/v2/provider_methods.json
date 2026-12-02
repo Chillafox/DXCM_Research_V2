@@ -1,0 +1,571 @@
+{
+  "research_as_of": "2026-11-25",
+  "status": "PLAN_ONLY_NO_PAID_REQUESTS",
+  "network_acquisition_enabled_by_default": false,
+  "new_paid_budget_usd": 0.0,
+  "scope": {
+    "country": "US",
+    "target_history_start": "2021-10-01",
+    "target_history_end": "2026-09-30",
+    "target_months": 60,
+    "prelaunch_policy": "Distinguish prelaunch from missing history; do not fabricate zeros.",
+    "current_followup_policy": "Later observations can support a later forecast origin; they cannot be relabeled as information known in Q2 or Q3."
+  },
+  "providers": [
+    {
+      "provider": "Apple public catalog",
+      "role": "APP_IDENTITY_AND_CURRENT_METADATA",
+      "history_sufficient_for_downloads": false,
+      "method": "Public catalog lookup / observed storefront metadata; no download-history field assumed.",
+      "sources": [
+        "apple_catalog",
+        "apple_access",
+        "apple_metrics"
+      ]
+    },
+    {
+      "provider": "Apple App Store Connect",
+      "role": "OWNER_AUTHORIZED_ACTUAL_APP_ANALYTICS",
+      "access": "App owner or invited authorized account; not a public competitor-download API.",
+      "metrics": [
+        "first_time_downloads",
+        "redownloads",
+        "active_devices"
+      ],
+      "sources": [
+        "apple_access",
+        "apple_metrics"
+      ]
+    },
+    {
+      "provider": "Appfigures",
+      "role": "THIRD_PARTY_DOWNLOAD_ESTIMATES",
+      "method": "Prefer a licensed CSV export initially; API supports dates, product IDs, country and store groupings.",
+      "estimate_flag": true,
+      "price_status": "NOT_VERIFIED_SELECT_PLAN_OR_ADDITIONAL_LICENSE_REQUIRED",
+      "history_status": "Exact app/country/month coverage must be checked before purchasing.",
+      "sources": [
+        "appfigures_estimates"
+      ]
+    },
+    {
+      "provider": "Keepa",
+      "role": "AMAZON_PRODUCT_HISTORY",
+      "method": "Licensed export or optional planned product API request by reviewed ASIN.",
+      "domain": 1,
+      "historical_pilot_plan": {
+        "pilot_asin_count": 20,
+        "params_without_credentials": {
+          "domain": 1,
+          "history": 1,
+          "rating": 1,
+          "update": -1
+        },
+        "optional_features_disabled": [
+          "offers",
+          "stock",
+          "buybox",
+          "historical-variations"
+        ],
+        "max_expected_tokens_for_basic_plus_rating": 40,
+        "notes": "Token plan only, not a dollar quote. No auto-refresh in this historical pilot. Each ASIN returns only history that exists; missing monthlySold is expected."
+      },
+      "billing": "Monthly prepaid recurring subscription; tokens refill with the plan and unused tokens expire after 60 minutes.",
+      "price_status": "MONTHLY_DOLLAR_PRICE_NOT_VERIFIED",
+      "sources": [
+        "keepa_request",
+        "keepa_billing",
+        "keepa_product",
+        "amazon_badge"
+      ]
+    },
+    {
+      "provider": "YouTube Data API",
+      "role": "PUBLIC_CATALOG_AND_CURRENT_COUNTERS",
+      "method": "Current publication metadata and cumulative engagement context; no indefinite unauthenticated counter archive.",
+      "history_sufficient_for_quarterly_views": false,
+      "sources": [
+        "youtube_video",
+        "youtube_retention"
+      ]
+    },
+    {
+      "provider": "YouTube Analytics / Reporting",
+      "role": "OWNER_AUTHORIZED_PERIOD_ACTIVITY",
+      "method": "Accept owner-authorized exports with actual period and geography.",
+      "access": "Channel or content owner authorization required.",
+      "sources": [
+        "youtube_analytics",
+        "youtube_retention"
+      ]
+    }
+  ],
+  "app_registry_seed": [
+    {
+      "app_key": "dexcom_g6_ios_us",
+      "company": "DXCM",
+      "app_name": "Dexcom G6",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": "1209262925",
+      "role": "PATIENT",
+      "product_families": [
+        "DEXCOM_G6"
+      ],
+      "priority": "P0",
+      "url": "https://apps.apple.com/us/app/dexcom-g6/id1209262925"
+    },
+    {
+      "app_key": "dexcom_g7_ios_us",
+      "company": "DXCM",
+      "app_name": "Dexcom G7",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": "1569432518",
+      "role": "PATIENT",
+      "product_families": [
+        "DEXCOM_G7",
+        "DEXCOM_G7_15_DAY"
+      ],
+      "priority": "P0",
+      "url": "https://apps.apple.com/us/app/dexcom-g7/id1569432518",
+      "mapping_note": "One app supports both sensor generations; count app downloads once."
+    },
+    {
+      "app_key": "stelo_ios_us",
+      "company": "DXCM",
+      "app_name": "Stelo by Dexcom",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": "6475610406",
+      "role": "PATIENT_OTC",
+      "product_families": [
+        "STELO"
+      ],
+      "priority": "P0",
+      "url": "https://apps.apple.com/us/app/stelo-by-dexcom/id6475610406"
+    },
+    {
+      "app_key": "libre_unified_ios_us",
+      "company": "ABT",
+      "app_name": "Libre by Abbott",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": "6670330506",
+      "role": "PATIENT",
+      "product_families": [
+        "LIBRE_2",
+        "LIBRE_2_PLUS",
+        "LIBRE_3",
+        "LIBRE_3_PLUS"
+      ],
+      "priority": "P0",
+      "url": "https://apps.apple.com/us/app/libre-by-abbott/id6670330506",
+      "mapping_note": "New unified app; current listing says it will replace existing apps and excludes preceding Libre 14-day sensors. Record migration rather than interpreting old-app decline as customer churn."
+    },
+    {
+      "app_key": "libre3_ios_us",
+      "company": "ABT",
+      "app_name": "FreeStyle Libre 3 - US",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": "1524572429",
+      "role": "PATIENT_LEGACY",
+      "product_families": [
+        "LIBRE_3",
+        "LIBRE_3_PLUS"
+      ],
+      "priority": "P0",
+      "url": "https://apps.apple.com/us/app/freestyle-libre-3-us/id1524572429"
+    },
+    {
+      "app_key": "librelink_ios_us",
+      "company": "ABT",
+      "app_name": "FreeStyle LibreLink - US",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": "1325992472",
+      "role": "PATIENT_LEGACY",
+      "product_families": [
+        "LIBRE_10_DAY",
+        "LIBRE_14_DAY"
+      ],
+      "priority": "P0",
+      "url": "https://apps.apple.com/us/app/freestyle-librelink-us/id1325992472"
+    },
+    {
+      "app_key": "lingo_ios_us",
+      "company": "ABT",
+      "app_name": "Lingo by Abbott",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": "1670445335",
+      "role": "PATIENT_OTC",
+      "product_families": [
+        "LINGO"
+      ],
+      "priority": "P0",
+      "url": "https://apps.apple.com/us/app/lingo-by-abbott/id1670445335"
+    },
+    {
+      "app_key": "libre2_legacy_ios_us",
+      "company": "ABT",
+      "app_name": "FreeStyle Libre 2 legacy US app",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": null,
+      "role": "PATIENT_LEGACY",
+      "product_families": [
+        "LIBRE_2",
+        "LIBRE_2_PLUS"
+      ],
+      "priority": "VERIFY_HISTORICAL_REGISTRY",
+      "url": null,
+      "mapping_note": "Resolve the historical identifier from the actual archive/provider before acquisition; do not substitute a non-US listing."
+    },
+    {
+      "app_key": "stelo_android_us",
+      "company": "DXCM",
+      "app_name": "Stelo by Dexcom",
+      "store": "GOOGLE_PLAY",
+      "country": "US",
+      "store_app_id": "com.dexcom.stelo",
+      "role": "PATIENT_OTC",
+      "product_families": [
+        "STELO"
+      ],
+      "priority": "P1",
+      "url": "https://play.google.com/store/apps/details?id=com.dexcom.stelo"
+    },
+    {
+      "app_key": "dexcom_follow_ios_us",
+      "company": "DXCM",
+      "app_name": "Dexcom Follow",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": "6746294350",
+      "role": "CAREGIVER_REMOTE_MONITORING",
+      "product_families": [
+        "DEXCOM_CGM_SHARED_DATA"
+      ],
+      "priority": "CONTEXT",
+      "url": "https://apps.apple.com/us/app/dexcom-follow/id6746294350",
+      "mapping_note": "New Follow listing; caregiver app, not a new-patient acquisition count. Retain old identifiers only as separately verified historical series."
+    },
+    {
+      "app_key": "dexcom_clarity_ios_us",
+      "company": "DXCM",
+      "app_name": "Dexcom Clarity",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": "1019225730",
+      "role": "RETROSPECTIVE_REPORTING",
+      "product_families": [
+        "DEXCOM_CGM_RETROSPECTIVE"
+      ],
+      "priority": "CONTEXT",
+      "url": "https://apps.apple.com/us/app/dexcom-clarity/id1019225730",
+      "mapping_note": "Companion reporting, not an additional patient count."
+    },
+    {
+      "app_key": "eversense365_ios_us",
+      "company": "SENS",
+      "app_name": "Eversense 365",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": "6502610344",
+      "role": "PATIENT",
+      "product_families": [
+        "EVERSENSE_365"
+      ],
+      "priority": "P1",
+      "url": "https://apps.apple.com/us/app/eversense-365/id6502610344",
+      "mapping_note": "Separate current Eversense365 app; the underlying sensor replacement cycle differs from short-wear CGM products."
+    },
+    {
+      "app_key": "eversense_legacy_ios_us",
+      "company": "SENS",
+      "app_name": "Eversense",
+      "store": "APPLE_APP_STORE",
+      "country": "US",
+      "store_app_id": "1019665667",
+      "role": "PATIENT_LEGACY",
+      "product_families": [
+        "EVERSENSE_LEGACY"
+      ],
+      "priority": "VERIFY_HISTORICAL_REGISTRY",
+      "url": "https://apps.apple.com/us/app/eversense/id1019665667",
+      "current_availability": "UNVERIFIED_LIVE_WEB_FETCH_404",
+      "mapping_note": "Official indexed listing exists, but direct live page fetch returned404 in this review. Preserve for provider-history lookup; do not assume currently available."
+    }
+  ],
+  "app_registry_rules": [
+    "Keep patient apps separate from caregiver, reporting, and simulator apps.",
+    "Dexcom Follow, Clarity, LibreLinkUp and simulators are contextual series, not additive patient acquisitions.",
+    "Track app identity, publisher, country, OS, valid-from and valid-to dates, and migration relationships.",
+    "Provider app IDs may differ from Apple store IDs; retain both.",
+    "Use a company-family view alongside individual apps; adding app downloads across migrations does not deduplicate people."
+  ],
+  "accessory_registry_columns": [
+    "asin",
+    "parent_asin",
+    "domain",
+    "brand",
+    "product_title",
+    "compatible_product_family",
+    "compatibility_verified",
+    "multi_family_compatible",
+    "pack_count",
+    "patch_type",
+    "selection_rule",
+    "selection_date",
+    "source_url",
+    "historical_status"
+  ],
+  "accessory_pilot_design": {
+    "query_families": [
+      "Dexcom G6 overpatch",
+      "Dexcom G7 overpatch",
+      "Stelo overpatch",
+      "Libre 2 overpatch",
+      "Libre 3 overpatch",
+      "Lingo overpatch"
+    ],
+    "registry_status": "NO_ASINS_VERIFIED_OR_PURCHASED_IN_THIS_RESEARCH_STEP",
+    "selection": "Review a small pilot across brands, pack sizes, and product families before expanding a predeclared basket; include discontinued/history-bearing items when identifiable.",
+    "main_basket_exclusions": [
+      "unverified compatibility",
+      "shared-family item without attributable allocation",
+      "duplicate variation or duplicated family-level review counts",
+      "sensor or unrelated medical supply mistakenly treated as an accessory"
+    ],
+    "confounders": [
+      "included manufacturer patches",
+      "pack size and replacement frequency",
+      "stockouts",
+      "seasonality and water/sport use",
+      "skin or adhesive problems",
+      "Amazon channel share",
+      "promotions",
+      "app or product migration"
+    ]
+  },
+  "metric_contracts": [
+    {
+      "metric": "app_download_estimate",
+      "kind": "MODELED_PERIOD_FLOW",
+      "unit": "provider_defined_downloads",
+      "aggregation": "Sum non-overlapping daily records into complete months; compare country/OS/definitions consistently.",
+      "forbidden_interpretation": "Unique new patients, retained users, or physical-sensor revenue."
+    },
+    {
+      "metric": "app_rating_count",
+      "kind": "CUMULATIVE_SNAPSHOT",
+      "unit": "ratings",
+      "aggregation": "Snapshot; matched-identity differences only when data are comparable.",
+      "forbidden_interpretation": "Historical downloads or a representative customer sample."
+    },
+    {
+      "metric": "amazon_bought_past_month_lower_bound",
+      "kind": "ROUNDED_PLATFORM_PURCHASE_BADGE",
+      "unit": "reported_purchase_badge_lower_bound",
+      "window": "TRAILING_MONTH_PLATFORM_DEFINED",
+      "aggregation": "Choose comparable dated snapshots for an unchanged basket; never sum overlapping daily badges.",
+      "forbidden_interpretation": "Exact sales units, unique CGM users, calendar-month sales, or Dexcom revenue."
+    },
+    {
+      "metric": "amazon_review_count",
+      "kind": "CUMULATIVE_SNAPSHOT",
+      "unit": "reviews",
+      "aggregation": "Keep child-specific reviews separate from shared non-variation csv counts; deduplicate family-level data.",
+      "forbidden_interpretation": "One review per sale or a stable review-to-sales conversion."
+    },
+    {
+      "metric": "amazon_sales_rank",
+      "kind": "CATEGORY_RELATIVE_ORDINAL",
+      "unit": "rank",
+      "aggregation": "Within fixed category/identity only; preserve category changes and family aggregation.",
+      "forbidden_interpretation": "Cardinal sales units or comparable ranks across categories."
+    },
+    {
+      "metric": "youtube_lifetime_views",
+      "kind": "CUMULATIVE_SNAPSHOT",
+      "unit": "views",
+      "aggregation": "Current attention context with observed_at; not assigned to publication quarter.",
+      "forbidden_interpretation": "Views that occurred in the video publication quarter."
+    },
+    {
+      "metric": "youtube_period_views",
+      "kind": "OWNER_AUTHORIZED_PERIOD_FLOW",
+      "unit": "views",
+      "aggregation": "Sum non-overlapping periods with verified scope and country; preserve rights and definition.",
+      "forbidden_interpretation": "Automatically available for arbitrary competitor channels."
+    }
+  ],
+  "observation_columns": [
+    "source",
+    "source_record_id",
+    "entity_id",
+    "entity_type",
+    "company",
+    "product_family",
+    "country",
+    "store",
+    "metric",
+    "value",
+    "unit",
+    "measurement_type",
+    "period_start",
+    "period_end",
+    "window_type",
+    "observed_at",
+    "available_at",
+    "data_vintage",
+    "coverage_status",
+    "source_url",
+    "rights_status"
+  ],
+  "time_rules": [
+    "available_at is the earliest verifiable research availability, not automatically period_end.",
+    "A historical export retrieved now is a current-vintage retrospective series unless an earlier vintage is documented.",
+    "For a strict historical forecast, require available_at <= forecast_origin and enforce the financial target publication lag.",
+    "Missing, zero, prelaunch, delisted, censored, and out-of-stock remain separate statuses."
+  ],
+  "recommended_next_actions": [
+    {
+      "priority": "P0",
+      "action": "Build and review US patient-app registry, especially G7 shared app and Libre migration; request one provider sample for dates and metrics before subscription."
+    },
+    {
+      "priority": "P0",
+      "action": "Fill the ASIN registry from actual US listings; obtain a small Keepa history sample and inspect coverage, family identities, rolling badges, and update dates."
+    },
+    {
+      "priority": "P1",
+      "action": "Import existing text evidence and review its labels; connect evidence to service burden/retention scenarios without converting comment shares into population rates."
+    },
+    {
+      "priority": "P1",
+      "action": "Use YouTube currently for content/experience context; owner-authorized period data or suitably licensed historical evidence is needed for a quarter-view model."
+    },
+    {
+      "priority": "P1",
+      "action": "Run the joint operating bridge with explicit assumptions and compare incremental predictive accuracy only when aligned history is actually available."
+    }
+  ],
+  "sources": [
+    {
+      "id": "apple_catalog",
+      "title": "Apple iTunes Search API overview",
+      "url": "https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/"
+    },
+    {
+      "id": "apple_metrics",
+      "title": "Apple App Store Connect Analytics metric definitions",
+      "url": "https://developer.apple.com/help/app-store-connect-analytics/reference/metrics-definitions/"
+    },
+    {
+      "id": "apple_access",
+      "title": "App Store Connect workflow",
+      "url": "https://developer.apple.com/help/app-store-connect/get-started/app-store-connect-workflow/"
+    },
+    {
+      "id": "appfigures_estimates",
+      "title": "Appfigures download and revenue estimates API",
+      "url": "https://docs.appfigures.com/reference/estimates/"
+    },
+    {
+      "id": "keepa_product",
+      "title": "Keepa product object",
+      "url": "https://keepa.com/api-docs/product-object.html"
+    },
+    {
+      "id": "keepa_request",
+      "title": "Keepa product request",
+      "url": "https://keepa.com/api-docs/product.html"
+    },
+    {
+      "id": "keepa_billing",
+      "title": "Keepa plans and tokens",
+      "url": "https://keepa.com/api-docs/plans-tokens.html"
+    },
+    {
+      "id": "amazon_badge",
+      "title": "Amazon staff explanation of bought in past month",
+      "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/144c8912-02b6-442a-bb7c-663f5e27125d"
+    },
+    {
+      "id": "amazon_rank",
+      "title": "Amazon Sales Rank FAQ",
+      "url": "https://sellercentral.amazon.com/help/hub/reference/external/G202059240?ld=APNALPADirect"
+    },
+    {
+      "id": "youtube_video",
+      "title": "YouTube video resource",
+      "url": "https://developers.google.com/youtube/data/reference/rest/v3/videos"
+    },
+    {
+      "id": "youtube_analytics",
+      "title": "YouTube Analytics and Reporting introduction",
+      "url": "https://developers.google.com/youtube/reporting/"
+    },
+    {
+      "id": "youtube_retention",
+      "title": "YouTube API developer policies",
+      "url": "https://developers.google.com/youtube/terms/developer-policies/"
+    },
+    {
+      "id": "g7_mapping",
+      "title": "Dexcom confirms shared G7 and G7 15 Day app",
+      "url": "https://www.dexcom.com/en-us/faqs/does-dexcom-g7-15-day-cgm-use-same-phone-app-as-g7"
+    },
+    {
+      "id": "libre_mapping",
+      "title": "Libre by Abbott US App Store listing",
+      "url": "https://apps.apple.com/us/app/libre-by-abbott/id6670330506"
+    },
+    {
+      "id": "follow_listing",
+      "title": "Dexcom Follow US app",
+      "url": "https://apps.apple.com/us/app/dexcom-follow/id6746294350"
+    },
+    {
+      "id": "clarity_listing",
+      "title": "Dexcom Clarity US app",
+      "url": "https://apps.apple.com/us/app/dexcom-clarity/id1019225730"
+    },
+    {
+      "id": "eversense365_listing",
+      "title": "Eversense365 US app",
+      "url": "https://apps.apple.com/us/app/eversense-365/id6502610344"
+    },
+    {
+      "id": "apple_owner_reviews",
+      "title": "Apple owner-authorized customerReviews endpoint",
+      "url": "https://developer.apple.com/documentation/appstoreconnectapi/get-v1-apps-_id_-customerreviews"
+    }
+  ],
+  "apple_review_refresh": {
+    "mode": "OPTIONAL_PUBLIC_LEGACY_FEED_WITHOUT_HISTORY_GUARANTEE",
+    "official_documented_competitor_history_api_verified": false,
+    "ten_pages_500_reviews_official_guarantee_verified": false,
+    "suggested_project_request_cap_pages": 10,
+    "pagination_policy": "This is a local request cap, not a claim about Apple completeness. Stop on empty page, repeated review IDs, malformed response, explicit failure, or no next page. Do not retry indefinitely.",
+    "record_dates": [
+      "observed_at",
+      "feed_updated_at",
+      "entry_updated_at"
+    ],
+    "original_publication_date_policy": "Leave original_published_at null unless the source explicitly supplies and defines it. RSS updated must not be silently renamed to original publication date.",
+    "metrics_policy": "Fetched reviews are a recent visible convenience sample, not all historical reviews or downloads.",
+    "deduplication": [
+      "store",
+      "country",
+      "app_id",
+      "review_id"
+    ],
+    "edits": "Preserve whether content changed and when observed; do not count an edited review as a second user.",
+    "official_owner_alternative": "App Store Connect customerReviews API has createdDate and pagination with maximum200 resources per request, but requires authorized app access.",
+    "source_url": "https://developer.apple.com/documentation/appstoreconnectapi/get-v1-apps-_id_-customerreviews"
+  }
+}

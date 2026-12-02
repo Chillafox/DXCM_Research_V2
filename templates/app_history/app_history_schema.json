@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DXCM app-history normalized import row",
+  "type": "object",
+  "required": [
+    "provider",
+    "provider_app_id",
+    "app_key",
+    "store_app_id",
+    "store",
+    "country",
+    "device_scope",
+    "metric",
+    "period_start",
+    "period_end",
+    "granularity",
+    "value",
+    "unit",
+    "value_status",
+    "measurement_type",
+    "observed_at_utc",
+    "available_at_utc",
+    "vintage_basis",
+    "source_sha256",
+    "source_revision",
+    "permission_status"
+  ],
+  "properties": {
+    "provider": {
+      "type": "string"
+    },
+    "provider_app_id": {
+      "type": "string"
+    },
+    "app_key": {
+      "type": "string"
+    },
+    "store_app_id": {
+      "type": "string"
+    },
+    "store": {
+      "enum": [
+        "APPLE_APP_STORE",
+        "GOOGLE_PLAY"
+      ]
+    },
+    "country": {
+      "const": "US"
+    },
+    "device_scope": {
+      "type": "string"
+    },
+    "device_scope_evidence_reference": {
+      "type": "string"
+    },
+    "metric": {
+      "enum": [
+        "downloads_estimated",
+        "monthly_active_users_estimated"
+      ]
+    },
+    "period_start": {
+      "type": "string"
+    },
+    "period_end": {
+      "type": "string"
+    },
+    "granularity": {
+      "enum": [
+        "DAILY",
+        "MONTHLY"
+      ]
+    },
+    "value": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "unit": {
+      "type": "string"
+    },
+    "value_status": {
+      "enum": [
+        "ESTIMATED",
+        "IDENTITY_UNRESOLVED",
+        "MISSING_RETURNED_NULL",
+        "NOT_AVAILABLE",
+        "NOT_RETURNED",
+        "PRE_LAUNCH",
+        "PROVIDER_ACCESS_UNVERIFIED",
+        "SUPPRESSED"
+      ]
+    },
+    "measurement_type": {
+      "const": "PROVIDER_ESTIMATE"
+    },
+    "observed_at_utc": {
+      "type": "string"
+    },
+    "available_at_utc": {
+      "type": "string"
+    },
+    "provider_release_at_utc": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "vintage_basis": {
+      "enum": [
+        "CURRENT_VINTAGE_RETRIEVAL",
+        "VERIFIED_POINT_IN_TIME"
+      ]
+    },
+    "vintage_evidence_reference": {
+      "type": "string"
+    },
+    "vintage_evidence_sha256": {
+      "type": "string"
+    },
+    "source_sha256": {
+      "type": "string"
+    },
+    "source_hash_basis": {
+      "type": "string"
+    },
+    "source_revision": {
+      "type": "string"
+    },
+    "permission_status": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}
