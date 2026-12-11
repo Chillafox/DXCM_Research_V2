@@ -1,3 +1,7 @@
+> **Data source notice:** This project uses YouTube API Services (YouTube Data API v3).
+> [Privacy Policy](PRIVACY.md) · [Terms of Use](TERMS.md) · [YouTube Terms of Service](https://www.youtube.com/t/terms) · [Google Privacy Policy](https://policies.google.com/privacy)
+
+
 # Can Product Signals Improve a Revenue Forecast?
 
 ## Dexcom Research — V2
